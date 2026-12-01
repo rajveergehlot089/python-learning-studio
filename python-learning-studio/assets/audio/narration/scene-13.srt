@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:02,823
+Welcome to Class 27!
+
+2
+00:00:02,773 --> 00:00:13,567
+Today we explore Python's Built-in Modules — pre-written toolboxes in the Standard Library that you can import directly without installing anything.
+
+3
+00:00:13,567 --> 00:00:26,757
+You can import one module with 'import math' or multiple with 'import time, random', and remember you can always inspect any module with dir(module_name).
+
+4
+00:00:26,757 --> 00:01:00,546
+First, the math module: math.sqrt(16) returns 4.0, math.pow(2, 3) returns 8.0, math.ceil(4.3) always rounds UP to 5, math.floor(4.3) always rounds DOWN to 4, math.fabs(-10) gives 10.0, math.factorial(5) gives 120, and math.pi gives pi.
+
+5
+00:01:00,546 --> 00:01:35,468
+Second, the time module: time.time() gives the numeric epoch timestamp, time.ctime() gives a human-readable date string, time.sleep(secs) pauses execution for that many seconds, time.localtime() gives structured fields like .tm_year, and time.strptime('23-03-2026', '%d-%m-%Y') validates and parses a date string (raising an error if the format doesn't match).
+
+6
+00:01:35,468 --> 00:01:46,718
+Third, the random module: random.randint(1, 100) picks a random integer where BOTH 1 and 100 are inclusive!
+
+7
+00:01:46,718 --> 00:02:08,515
+random.random() gives a float in [0.0, 1.0), random.uniform(20, 100) gives a float in that range (combine with round(val, 2) for clean decimals), and random.choice(seq) picks one random element from a sequence.
+

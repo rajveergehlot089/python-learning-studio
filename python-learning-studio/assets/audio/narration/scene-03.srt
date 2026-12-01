@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:06,078
+Now that we know strings are immutable, let's look at String Methods.
+
+2
+00:00:06,028 --> 00:00:15,989
+Because a string cannot be changed in place, every string method returns a brand-new copy while leaving the original variable untouched.
+
+3
+00:00:15,989 --> 00:00:20,820
+First, let's look at the five case conversion methods.
+
+4
+00:00:20,820 --> 00:00:42,799
+.upper() turns everything into capital letters, .lower() turns everything lowercase, .title() capitalizes the first letter of every word, .capitalize() capitalizes only the very first letter of the whole string, and .swapcase() flips uppercase to lowercase and vice versa.
+
+5
+00:00:42,799 --> 00:00:58,841
+Next, for cleaning and editing text, .strip() removes extra spaces from the beginning and the end of a string while keeping middle spaces intact — super useful when users accidentally type spaces in a form!
+
+6
+00:00:58,841 --> 00:01:04,153
+And .replace(old, new) swaps out matching text.
+
+7
+00:01:04,153 --> 00:01:10,742
+Need to search? .index(sub) returns the index of the first occurrence.
+
+8
+00:01:10,742 --> 00:01:31,393
+Python also gives us validation methods that return True or False: .isalpha() checks if every character is a letter (notice that spaces make it False!), .isdigit() checks if every character is a digit, and .isupper() checks if all cased letters are uppercase.
+
+9
+00:01:31,393 --> 00:01:38,893
+And here is a pro tip from class: you never need to memorize all 47 string methods.
+
+10
+00:01:38,893 --> 00:01:49,062
+Just run dir(str) or dir(word) in Python, and it prints the entire list of available methods for you!
+

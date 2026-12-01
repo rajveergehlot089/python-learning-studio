@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:06,273
+Now let's talk about Dictionaries — Python's equivalent of JavaScript objects!
+
+2
+00:00:06,223 --> 00:00:12,213
+Think of a dictionary as a row of labeled lockers inside curly braces {...
+
+3
+00:00:12,213 --> 00:00:29,049
+Instead of accessing data by numeric position like 0 or 1, you store and fetch data using meaningful key-value pairs, such as 'name': 'Rahul' and 'phone': 9876543210.
+
+4
+00:00:29,049 --> 00:00:36,509
+Remember to put quotes around string keys, though immutable values like True can also be keys.
+
+5
+00:00:36,509 --> 00:00:42,955
+Here is an important interview question: when should you use a List versus a Dictionary?
+
+6
+00:00:42,955 --> 00:00:57,174
+Use a List to store multiple records (like a list of 50 students), and use a Dictionary to store the details of a single entity (like one student's name, roll number, and age).
+
+7
+00:00:57,174 --> 00:01:11,653
+Dictionaries are mutable: access a value with data['name'], update an existing key with data['name'] = 'Aman', or add a brand-new key with data['address'] = 'Jaipur'.
+
+8
+00:01:11,653 --> 00:01:20,468
+When you loop with 'for k in data:', Python iterates over the keys, and you fetch each value with data[k].
+
+9
+00:01:20,468 --> 00:01:25,260
+Finally, from Class 26, how do you remove a key?
+
+10
+00:01:25,260 --> 00:01:28,268
+Using data.pop(key).
+
+11
+00:01:28,268 --> 00:01:39,427
+Watch out: unlike list.pop(), calling data.pop() with no arguments raises a TypeError because a dictionary needs to know which key to remove!
+

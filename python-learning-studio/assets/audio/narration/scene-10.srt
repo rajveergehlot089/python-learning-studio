@@ -1,0 +1,52 @@
+1
+00:00:00,100 --> 00:00:04,581
+Welcome to Class 26, where we meet Tuples!
+
+2
+00:00:04,531 --> 00:00:10,078
+Think of a tuple as a locked glass display case using parentheses (...
+
+3
+00:00:10,078 --> 00:00:20,976
+Like a list, a tuple is ordered, supports positive and negative indexing, can hold mixed data types, and works in a for loop.
+
+4
+00:00:20,976 --> 00:00:30,625
+But unlike a list, a tuple is completely immutable — once created, you cannot change, add, or remove any item.
+
+5
+00:00:30,625 --> 00:00:36,015
+Trying t[0] = 99 raises a TypeError.
+
+6
+00:00:36,015 --> 00:00:40,533
+Why does Python have tuples if we already have lists?
+
+7
+00:00:40,533 --> 00:00:44,036
+Because immutability makes data safe!
+
+8
+00:00:44,036 --> 00:00:53,020
+When a Python function returns multiple values, it packs them into a tuple so they cannot be accidentally modified.
+
+9
+00:00:53,020 --> 00:01:02,747
+Also, if a tuple contains only immutable items, it is hashable, meaning you can even use a tuple as a dictionary key!
+
+10
+00:01:02,747 --> 00:01:10,924
+Because tuples cannot change, they only have two methods: .count(val) and .index(val).
+
+11
+00:01:10,924 --> 00:01:23,697
+Now, watch out for the classic single-element tuple gotcha: writing (5) does NOT create a tuple — Python sees it as the integer 5 inside math parentheses!
+
+12
+00:01:23,697 --> 00:01:28,515
+You must add a trailing comma: (5,) to get <class 'tuple'>.
+
+13
+00:01:28,515 --> 00:01:39,947
+Finally, tuples support packing and unpacking (just like destructuring in JavaScript): a, b, c = (10, 20, 30).
+

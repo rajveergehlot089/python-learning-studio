@@ -1,0 +1,60 @@
+1
+00:00:00,100 --> 00:00:04,125
+Let's start with Strings in Class 23.
+
+2
+00:00:04,075 --> 00:00:14,140
+A string is simply a sequence of characters stored in a fixed order — imagine a row of letter tiles glued onto a wooden board.
+
+3
+00:00:14,140 --> 00:00:21,484
+In Python, you can define a string using single quotes, double quotes, or triple quotes.
+
+4
+00:00:21,484 --> 00:00:36,471
+You can also use two operators directly on strings: the plus operator for concatenation, which joins two strings together, and the star operator for multiplication, so 'hi' times 3 gives 'hihihi'.
+
+5
+00:00:36,471 --> 00:00:41,940
+Because strings are ordered, every character has a fixed index.
+
+6
+00:00:41,940 --> 00:00:51,445
+Positive indexing starts at 0 from the left, so in 'hello', word[0] is 'h' and word[2] is 'l'.
+
+7
+00:00:51,445 --> 00:01:01,341
+Negative indexing starts at -1 from the right, so word[-1] gives 'o' and word[-2] gives 'l'.
+
+8
+00:01:01,341 --> 00:01:03,750
+Need a piece of a string?
+
+9
+00:01:03,750 --> 00:01:11,406
+That's called slicing, and it uses word[start:end:step], working just like range().
+
+10
+00:01:11,406 --> 00:01:29,166
+Remember, start is inclusive, but end is always exclusive — so word[0:4] gives indices 0, 1, 2, and 3, which is 'hell', and word[0:5:2] skips every second character to give 'hlo'.
+
+11
+00:01:29,166 --> 00:01:33,802
+Now here is a golden rule: strings are immutable.
+
+12
+00:01:33,802 --> 00:01:38,580
+Once created, those letter tiles are glued down.
+
+13
+00:01:38,580 --> 00:01:49,257
+If you try word[0] = 'x', Python immediately throws a TypeError saying 'str' object does not support item assignment.
+
+14
+00:01:49,257 --> 00:01:52,395
+Finally, strings are iterable.
+
+15
+00:01:52,395 --> 00:02:04,687
+You can check their length with len(word), loop with an index using range(len(word)), or loop directly over characters with 'for ch in word'.
+

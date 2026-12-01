@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:07,354
+In Class 25, we tested our understanding with six tricky output-prediction quizzes.
+
+2
+00:00:07,304 --> 00:00:14,101
+Let's break down every single one so you never get caught in an exam or interview!
+
+3
+00:00:14,101 --> 00:00:19,088
+Quiz 1: Calling x.upper() without reassigning it.
+
+4
+00:00:19,088 --> 00:00:24,908
+Because strings are immutable, x remains unchanged in lowercase.
+
+5
+00:00:24,908 --> 00:00:33,632
+Quiz 2: Appending to a list while looping over that same list with 'for item in x: x.append(item)'.
+
+6
+00:00:33,632 --> 00:00:40,169
+Every iteration makes the list longer, so the loop never ends — an infinite loop!
+
+7
+00:00:40,169 --> 00:00:48,346
+Quiz 3: 'while False:' — the condition is immediately False, so the loop body runs zero times.
+
+8
+00:00:48,346 --> 00:01:04,401
+Quiz 4: 'while ... else:' — many learners think 'else' means 'if the loop never ran', but in Python, the else block runs once the while condition becomes False normally, as long as you didn't exit via break.
+
+9
+00:01:04,401 --> 00:01:21,028
+Quiz 5: 'while i in x:' vs 'for i in x:' — a for loop automatically creates the variable i, whereas a while loop does not, so 'while i in x:' raises a NameError if i wasn't defined beforehand.
+
+10
+00:01:21,028 --> 00:01:25,117
+Quiz 6: Slicing inside a while loop!
+
+11
+00:01:25,117 --> 00:01:35,937
+If you check "while 'a' in x:" and slice from the front with x = x[1:], 'a' gets removed and the loop terminates.
+
+12
+00:01:35,937 --> 00:01:42,539
+Knowing these six behaviors separates confident Python developers from beginners!
+

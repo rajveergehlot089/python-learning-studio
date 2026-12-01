@@ -1,0 +1,15 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build outputs
+web/dist/
+python-learning-studio/web/dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:09,789
+Now let's build our second mini-project from Class 27: a 3-round Rock, Paper, Scissors game against the computer!
+
+2
+00:00:09,739 --> 00:00:18,945
+First, we set up two score variables: user_point = 0 and bot_point = 0.
+
+3
+00:00:18,945 --> 00:00:31,171
+Next, we create a 3-round loop using 'for r in range(1, 4):' — remember 4 is exclusive, so this runs rounds 1, 2, and 3.
+
+4
+00:00:31,171 --> 00:00:47,252
+Inside each round, we ask the user for their choice ('rock', 'paper', or 'scissor') using input(), and we generate the computer's move with bot_choice = random.choice(['rock', 'paper', 'scissor']).
+
+5
+00:00:47,252 --> 00:00:49,843
+Now comes the round logic.
+
+6
+00:00:49,843 --> 00:00:59,531
+First, check for a draw: if user_choice == bot_choice, print Draw and add zero points.
+
+7
+00:00:59,531 --> 00:01:21,549
+Second, check the three ways the user can win using 'elif': (user == 'rock' and bot == 'scissor') or (user == 'scissor' and bot == 'paper') or (user == 'paper' and bot == 'rock').
+
+8
+00:01:21,549 --> 00:01:27,877
+If any of those are True, increment user_point += 1.
+
+9
+00:01:27,877 --> 00:01:35,677
+Third, in the 'else' branch, the bot wins, so increment bot_point += 1.
+
+10
+00:01:35,677 --> 00:01:47,161
+Once all 3 rounds finish, we print both scores and compare user_point vs bot_point to announce the final winner or a tie.
+
+11
+00:01:47,161 --> 00:01:54,908
+Simple, fun, and a great demonstration of loops, conditionals, and random.choice!
+

@@ -1,0 +1,535 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:03.956
+Namaste and welcome to Python Learning Studio!
+
+00:00:03.906 --> 00:00:15.403
+In our WSB-215 Cohort-09 journey, we have already mastered variables, conditions, loops, and nested loop patterns.
+
+00:00:15.403 --> 00:00:24.023
+Today, we take a massive leap forward into the heart of Python programming: Data Structures and Built-in Modules.
+
+00:00:24.023 --> 00:00:34.596
+Over the next five chapters, we are going to cover everything from Class 23 through Class 27 in a crystal-clear, beginner-first way.
+
+00:00:34.596 --> 00:00:41.250
+Think of data structures as different types of containers in a kitchen or a warehouse.
+
+00:00:41.250 --> 00:00:51.445
+You wouldn't store water in a paper bag, and you wouldn't store a single phone number the same way you store an entire catalog of products.
+
+00:00:51.445 --> 00:01:10.651
+That is why Python gives us five core data structures: Strings for text, Lists for ordered and changeable collections, Dictionaries for labeled key-value records, Tuples for locked and unchangeable data, and Sets for unique collections without duplicates.
+
+00:01:10.651 --> 00:01:27.500
+By the end of this masterclass, you won't just memorize syntax — you will solve classic coding problems like Palindrome checks, Aadhaar number validation, finding the second-largest number in a list, and predicting tricky loop outputs.
+
+00:01:27.500 --> 00:01:42.135
+Even better, we will build two complete command-line mini-projects together: a Menu-Driven Product Manager using a list of dictionaries, and a three-round Rock-Paper-Scissors game powered by Python's random module.
+
+00:01:42.135 --> 00:01:53.671
+Every single line of code we show is verified in Python 3, and we will highlight the exact mistakes beginners make in interviews and real projects.
+
+00:01:53.671 --> 00:02:01.614
+Grab a notebook, keep your focus sharp, and let's dive right into Chapter 1: Python Strings!
+
+00:02:03.000 --> 00:02:07.025
+Let's start with Strings in Class 23.
+
+00:02:06.975 --> 00:02:17.040
+A string is simply a sequence of characters stored in a fixed order — imagine a row of letter tiles glued onto a wooden board.
+
+00:02:17.040 --> 00:02:24.384
+In Python, you can define a string using single quotes, double quotes, or triple quotes.
+
+00:02:24.384 --> 00:02:39.371
+You can also use two operators directly on strings: the plus operator for concatenation, which joins two strings together, and the star operator for multiplication, so 'hi' times 3 gives 'hihihi'.
+
+00:02:39.371 --> 00:02:44.840
+Because strings are ordered, every character has a fixed index.
+
+00:02:44.840 --> 00:02:54.345
+Positive indexing starts at 0 from the left, so in 'hello', word[0] is 'h' and word[2] is 'l'.
+
+00:02:54.345 --> 00:03:04.241
+Negative indexing starts at -1 from the right, so word[-1] gives 'o' and word[-2] gives 'l'.
+
+00:03:04.241 --> 00:03:06.650
+Need a piece of a string?
+
+00:03:06.650 --> 00:03:14.306
+That's called slicing, and it uses word[start:end:step], working just like range().
+
+00:03:14.306 --> 00:03:32.066
+Remember, start is inclusive, but end is always exclusive — so word[0:4] gives indices 0, 1, 2, and 3, which is 'hell', and word[0:5:2] skips every second character to give 'hlo'.
+
+00:03:32.066 --> 00:03:36.702
+Now here is a golden rule: strings are immutable.
+
+00:03:36.702 --> 00:03:41.480
+Once created, those letter tiles are glued down.
+
+00:03:41.480 --> 00:03:52.157
+If you try word[0] = 'x', Python immediately throws a TypeError saying 'str' object does not support item assignment.
+
+00:03:52.157 --> 00:03:55.295
+Finally, strings are iterable.
+
+00:03:55.295 --> 00:04:07.587
+You can check their length with len(word), loop with an index using range(len(word)), or loop directly over characters with 'for ch in word'.
+
+00:04:08.967 --> 00:04:14.945
+Now that we know strings are immutable, let's look at String Methods.
+
+00:04:14.895 --> 00:04:24.856
+Because a string cannot be changed in place, every string method returns a brand-new copy while leaving the original variable untouched.
+
+00:04:24.856 --> 00:04:29.687
+First, let's look at the five case conversion methods.
+
+00:04:29.687 --> 00:04:51.666
+.upper() turns everything into capital letters, .lower() turns everything lowercase, .title() capitalizes the first letter of every word, .capitalize() capitalizes only the very first letter of the whole string, and .swapcase() flips uppercase to lowercase and vice versa.
+
+00:04:51.666 --> 00:05:07.708
+Next, for cleaning and editing text, .strip() removes extra spaces from the beginning and the end of a string while keeping middle spaces intact — super useful when users accidentally type spaces in a form!
+
+00:05:07.708 --> 00:05:13.020
+And .replace(old, new) swaps out matching text.
+
+00:05:13.020 --> 00:05:19.609
+Need to search? .index(sub) returns the index of the first occurrence.
+
+00:05:19.609 --> 00:05:40.260
+Python also gives us validation methods that return True or False: .isalpha() checks if every character is a letter (notice that spaces make it False!), .isdigit() checks if every character is a digit, and .isupper() checks if all cased letters are uppercase.
+
+00:05:40.260 --> 00:05:47.760
+And here is a pro tip from class: you never need to memorize all 47 string methods.
+
+00:05:47.760 --> 00:05:57.929
+Just run dir(str) or dir(word) in Python, and it prints the entire list of available methods for you!
+
+00:05:59.300 --> 00:06:05.721
+Let's put our string skills into action with two classic Class 23 problems!
+
+00:06:05.671 --> 00:06:08.470
+First, the Palindrome Check.
+
+00:06:08.470 --> 00:06:16.387
+A palindrome is a word like 'madam' or 'racecar' that reads the exact same forwards and backwards.
+
+00:06:16.387 --> 00:06:19.746
+How do we reverse a string using a loop?
+
+00:06:19.746 --> 00:06:35.007
+We start a backwards range loop at len(word) - 1, which is the last valid index, stop at -1 (exclusive, so index 0 is included), and step by -1.
+
+00:06:35.007 --> 00:06:41.986
+Inside the loop, we append each character word[i] to an empty string called final.
+
+00:06:41.986 --> 00:06:48.496
+After the loop finishes, we simply compare word == final.
+
+00:06:48.496 --> 00:06:54.746
+If they match, we print 'Yes, palindrome'; otherwise, 'Not a palindrome'.
+
+00:06:54.746 --> 00:06:59.095
+Second, let's build our Aadhaar Number Validator.
+
+00:06:59.095 --> 00:07:12.520
+In India, a valid Aadhaar number has three strict rules: first, it must be exactly 12 characters long, checked with len(aadhaar) == 12.
+
+00:07:12.520 --> 00:07:18.575
+Second, it must contain only digits, checked with aadhaar.isdigit().
+
+00:07:18.575 --> 00:07:28.601
+Third, a real Aadhaar number never starts with '0' or '1', so we check aadhaar[0] not in ['0', '1'].
+
+00:07:28.601 --> 00:07:34.369
+Combining all three with 'and' gives us a clean, rock-solid validator.
+
+00:07:34.369 --> 00:07:45.788
+Notice how combining indexing, len(), .isdigit(), and the 'not in' operator solves a real-world validation problem in just three lines of Python!
+
+00:07:47.167 --> 00:07:50.932
+Welcome to Class 24: Python Lists!
+
+00:07:50.882 --> 00:08:09.671
+If you have used JavaScript before, a Python list is similar to a JS array, though internally Python lists are super flexible and can hold mixed data types in the same variable — numbers, strings, and booleans together inside square brackets.
+
+00:08:09.671 --> 00:08:17.613
+Just watch out for one syntax detail: in Python, True and False are always capitalized!
+
+00:08:17.613 --> 00:08:22.106
+Think of a list like a row of numbered train cars.
+
+00:08:22.106 --> 00:08:32.366
+Just like strings, lists are ordered, so positive indexing starts at 0 and negative indexing starts at -1.
+
+00:08:32.366 --> 00:08:43.955
+Slicing works identically too: li[2:-1] starts at index 2 and stops right before the last element because -1 is exclusive.
+
+00:08:43.955 --> 00:08:50.387
+Now here is the big difference between strings and lists: lists are mutable!
+
+00:08:50.387 --> 00:08:58.434
+You can open any train car and replace its cargo directly, like li[2] = 'hello'.
+
+00:08:58.434 --> 00:09:08.942
+You can also add a new item to the end of the list using li.append('WSCube'), which works just like .push() in JavaScript.
+
+00:09:08.942 --> 00:09:12.080
+Finally, lists are iterable.
+
+00:09:12.080 --> 00:09:25.231
+You can loop directly over values with 'for v in li:', or loop with indices using 'for i in range(len(li)):' whenever you need both the position and the value.
+
+00:09:26.600 --> 00:09:33.529
+In Class 24, we solved six essential list problems plus a homework challenge.
+
+00:09:33.479 --> 00:09:37.125
+Let's walk through the logic of each one.
+
+00:09:37.125 --> 00:09:45.289
+Problem 1: Sum of all elements — start with total = 0 and add each v in the loop.
+
+00:09:45.289 --> 00:09:56.408
+Problem 2: Separate even and odd numbers — check v % 2 == 0 and append to even_li or odd_li.
+
+00:09:56.408 --> 00:10:09.572
+Problem 3: Find maximum and minimum — initialize max_num = li[0] and update whenever v > max_num (and reverse for min_num).
+
+00:10:09.572 --> 00:10:15.614
+Problem 4: Find the Second Maximum — this is a favorite interview question!
+
+00:10:15.614 --> 00:10:23.518
+Whenever a new max_num is found, the old max_num becomes second_max.
+
+00:10:23.518 --> 00:10:32.072
+But what if the second-largest number appears AFTER the largest number, like 200 after 353?
+
+00:10:32.072 --> 00:10:42.177
+That is why we add an elif branch: 'elif v < max_num and v > second_max: second_max = v'.
+
+00:10:42.177 --> 00:10:52.046
+Problem 5: Remove duplicates — create an empty unique list and use 'if n not in unique: unique.append(n)'.
+
+00:10:52.046 --> 00:11:03.570
+Problem 6: Find common values between two lists — loop through list_a and check 'if item in list_b and item not in common:'.
+
+00:11:03.570 --> 00:11:14.963
+And finally, our Homework task: given a list of strings, find the string with the maximum length by comparing len(w) > len(longest).
+
+00:11:14.963 --> 00:11:21.942
+Mastering these seven patterns gives you the foundation for almost any list interview problem!
+
+00:11:23.333 --> 00:11:31.329
+Moving to Class 25, let's explore Python's built-in List Methods and Aggregation Functions.
+
+00:11:31.279 --> 00:11:45.225
+First, adding elements: .append(val) adds a single item to the end — notice that if you pass a list like [40, 50] to .append(), it adds it as a nested list!
+
+00:11:45.225 --> 00:11:51.787
+If you want to add each item individually, use .extend([40, 50]).
+
+00:11:51.787 --> 00:12:01.514
+And to insert at a specific position, use .insert(index, val), which shifts existing items to the right.
+
+00:12:01.514 --> 00:12:09.066
+Next, removing elements: .remove(val) deletes the first occurrence of that value.
+
+00:12:09.066 --> 00:12:19.391
+.pop() removes and returns the last element, while .pop(index) removes and returns the item at that index.
+
+00:12:19.391 --> 00:12:24.274
+Need to wipe the list clean? .clear() empties it to [].
+
+00:12:24.274 --> 00:12:43.219
+For organizing data: .count(val) tells you how many times a value appears, .sort() sorts in ascending order in place, .sort(reverse=True) sorts descending, and .reverse() flips the current order in place.
+
+00:12:43.219 --> 00:12:53.858
+Finally, Python gives us three built-in aggregation functions — aggregation simply means reducing many values down to one summary value.
+
+00:12:53.858 --> 00:12:58.844
+Those are sum(li), min(li), and max(li).
+
+00:12:58.844 --> 00:13:10.107
+Remember, methods like .sort() and .reverse() modify the list directly and return None, so don't write li = li.sort()!
+
+00:13:11.467 --> 00:13:18.721
+In Class 25, we tested our understanding with six tricky output-prediction quizzes.
+
+00:13:18.671 --> 00:13:25.468
+Let's break down every single one so you never get caught in an exam or interview!
+
+00:13:25.468 --> 00:13:30.455
+Quiz 1: Calling x.upper() without reassigning it.
+
+00:13:30.455 --> 00:13:36.275
+Because strings are immutable, x remains unchanged in lowercase.
+
+00:13:36.275 --> 00:13:44.999
+Quiz 2: Appending to a list while looping over that same list with 'for item in x: x.append(item)'.
+
+00:13:44.999 --> 00:13:51.536
+Every iteration makes the list longer, so the loop never ends — an infinite loop!
+
+00:13:51.536 --> 00:13:59.713
+Quiz 3: 'while False:' — the condition is immediately False, so the loop body runs zero times.
+
+00:13:59.713 --> 00:14:15.768
+Quiz 4: 'while ... else:' — many learners think 'else' means 'if the loop never ran', but in Python, the else block runs once the while condition becomes False normally, as long as you didn't exit via break.
+
+00:14:15.768 --> 00:14:32.395
+Quiz 5: 'while i in x:' vs 'for i in x:' — a for loop automatically creates the variable i, whereas a while loop does not, so 'while i in x:' raises a NameError if i wasn't defined beforehand.
+
+00:14:32.395 --> 00:14:36.484
+Quiz 6: Slicing inside a while loop!
+
+00:14:36.484 --> 00:14:47.304
+If you check "while 'a' in x:" and slice from the front with x = x[1:], 'a' gets removed and the loop terminates.
+
+00:14:47.304 --> 00:14:53.906
+Knowing these six behaviors separates confident Python developers from beginners!
+
+00:14:55.267 --> 00:15:01.440
+Now let's talk about Dictionaries — Python's equivalent of JavaScript objects!
+
+00:15:01.390 --> 00:15:07.380
+Think of a dictionary as a row of labeled lockers inside curly braces {...
+
+00:15:07.380 --> 00:15:24.216
+Instead of accessing data by numeric position like 0 or 1, you store and fetch data using meaningful key-value pairs, such as 'name': 'Rahul' and 'phone': 9876543210.
+
+00:15:24.216 --> 00:15:31.676
+Remember to put quotes around string keys, though immutable values like True can also be keys.
+
+00:15:31.676 --> 00:15:38.122
+Here is an important interview question: when should you use a List versus a Dictionary?
+
+00:15:38.122 --> 00:15:52.341
+Use a List to store multiple records (like a list of 50 students), and use a Dictionary to store the details of a single entity (like one student's name, roll number, and age).
+
+00:15:52.341 --> 00:16:06.820
+Dictionaries are mutable: access a value with data['name'], update an existing key with data['name'] = 'Aman', or add a brand-new key with data['address'] = 'Jaipur'.
+
+00:16:06.820 --> 00:16:15.635
+When you loop with 'for k in data:', Python iterates over the keys, and you fetch each value with data[k].
+
+00:16:15.635 --> 00:16:20.427
+Finally, from Class 26, how do you remove a key?
+
+00:16:20.427 --> 00:16:23.435
+Using data.pop(key).
+
+00:16:23.435 --> 00:16:34.594
+Watch out: unlike list.pop(), calling data.pop() with no arguments raises a TypeError because a dictionary needs to know which key to remove!
+
+00:16:36.000 --> 00:16:40.481
+Welcome to Class 26, where we meet Tuples!
+
+00:16:40.431 --> 00:16:45.978
+Think of a tuple as a locked glass display case using parentheses (...
+
+00:16:45.978 --> 00:16:56.876
+Like a list, a tuple is ordered, supports positive and negative indexing, can hold mixed data types, and works in a for loop.
+
+00:16:56.876 --> 00:17:06.525
+But unlike a list, a tuple is completely immutable — once created, you cannot change, add, or remove any item.
+
+00:17:06.525 --> 00:17:11.915
+Trying t[0] = 99 raises a TypeError.
+
+00:17:11.915 --> 00:17:16.433
+Why does Python have tuples if we already have lists?
+
+00:17:16.433 --> 00:17:19.936
+Because immutability makes data safe!
+
+00:17:19.936 --> 00:17:28.920
+When a Python function returns multiple values, it packs them into a tuple so they cannot be accidentally modified.
+
+00:17:28.920 --> 00:17:38.647
+Also, if a tuple contains only immutable items, it is hashable, meaning you can even use a tuple as a dictionary key!
+
+00:17:38.647 --> 00:17:46.824
+Because tuples cannot change, they only have two methods: .count(val) and .index(val).
+
+00:17:46.824 --> 00:17:59.597
+Now, watch out for the classic single-element tuple gotcha: writing (5) does NOT create a tuple — Python sees it as the integer 5 inside math parentheses!
+
+00:17:59.597 --> 00:18:04.415
+You must add a trailing comma: (5,) to get <class 'tuple'>.
+
+00:18:04.415 --> 00:18:15.847
+Finally, tuples support packing and unpacking (just like destructuring in JavaScript): a, b, c = (10, 20, 30).
+
+00:18:17.233 --> 00:18:20.750
+Next in Class 26 is the Set!
+
+00:18:20.700 --> 00:18:30.166
+Imagine a VIP guest list at an event: no person can be listed twice, and the order on the clipboard doesn't matter.
+
+00:18:30.166 --> 00:18:37.484
+In Python, a set uses curly braces {...} and automatically removes any duplicate values.
+
+00:18:37.484 --> 00:18:45.583
+Because sets are unordered, they do NOT support indexing — trying s[0] raises a TypeError.
+
+00:18:45.583 --> 00:18:51.547
+If you ever need index access, convert it to a list first with list(s).
+
+00:18:51.547 --> 00:18:57.953
+Also, adding or removing elements can unpredictably shift the display order.
+
+00:18:57.953 --> 00:19:02.718
+Here is a huge gotcha: how do you create an empty set?
+
+00:19:02.718 --> 00:19:07.940
+Never write {}, because Python reserves {} for an empty dictionary!
+
+00:19:07.940 --> 00:19:11.547
+Always write set() for an empty set.
+
+00:19:11.547 --> 00:19:19.307
+Sets give us handy methods like .add(val), .remove(val), and .clear().
+
+00:19:19.307 --> 00:19:34.008
+Where sets truly shine is in the four mathematical set operations between two sets A and B. Union (A | B or A.union(B)) combines all unique elements from both sets.
+
+00:19:34.008 --> 00:19:39.268
+Intersection (A & B) keeps only elements common to both.
+
+00:19:39.268 --> 00:19:44.593
+Difference (A - B) keeps elements in A that are not in B.
+
+00:19:44.593 --> 00:19:52.484
+And Symmetric Difference (A ^ B) keeps elements in A or B, excluding the ones in both!
+
+00:19:53.867 --> 00:20:04.689
+Now let's combine Lists, Dictionaries, and Loops into our first real CLI Mini-Project from Class 26: a Menu-Driven Product Manager!
+
+00:20:04.639 --> 00:20:13.493
+Remember our interview rule: a List stores multiple records, and a Dictionary stores details of a single entity.
+
+00:20:13.493 --> 00:20:23.024
+So our database is simply li = [], where each item is a dictionary like {'name': name, 'price': price}.
+
+00:20:23.024 --> 00:20:30.615
+To keep the menu running until the user decides to quit, we wrap everything in a 'while True:' loop.
+
+00:20:30.615 --> 00:20:34.001
+Inside, we display four options.
+
+00:20:34.001 --> 00:20:41.892
+Option 1 (Add): ask for name and price, create the dictionary, and call li.append(data).
+
+00:20:41.892 --> 00:20:50.550
+Option 2 (View): loop with 'for i in range(len(li)):' and print each product using an f-string.
+
+00:20:50.550 --> 00:20:57.868
+Notice we print i + 1 as the serial number because humans count from 1, not 0!
+
+00:20:57.868 --> 00:21:12.490
+Option 3 (Remove): ask the user for the integer serial_number, validate that it's between 1 and len(li), and then remove it using li.pop(serial_number - 1).
+
+00:21:12.490 --> 00:21:14.522
+Why minus 1?
+
+00:21:14.522 --> 00:21:18.949
+Because serial number 1 lives at index 0!
+
+00:21:18.949 --> 00:21:24.808
+Option 4 (Exit): execute 'break' to exit the while True loop cleanly.
+
+00:21:24.808 --> 00:21:29.600
+And an else branch catches any invalid menu choice.
+
+00:21:29.600 --> 00:21:34.170
+Clean, practical, and 100% real-world!
+
+00:21:35.533 --> 00:21:38.256
+Welcome to Class 27!
+
+00:21:38.206 --> 00:21:49.000
+Today we explore Python's Built-in Modules — pre-written toolboxes in the Standard Library that you can import directly without installing anything.
+
+00:21:49.000 --> 00:22:02.190
+You can import one module with 'import math' or multiple with 'import time, random', and remember you can always inspect any module with dir(module_name).
+
+00:22:02.190 --> 00:22:35.979
+First, the math module: math.sqrt(16) returns 4.0, math.pow(2, 3) returns 8.0, math.ceil(4.3) always rounds UP to 5, math.floor(4.3) always rounds DOWN to 4, math.fabs(-10) gives 10.0, math.factorial(5) gives 120, and math.pi gives pi.
+
+00:22:35.979 --> 00:23:10.901
+Second, the time module: time.time() gives the numeric epoch timestamp, time.ctime() gives a human-readable date string, time.sleep(secs) pauses execution for that many seconds, time.localtime() gives structured fields like .tm_year, and time.strptime('23-03-2026', '%d-%m-%Y') validates and parses a date string (raising an error if the format doesn't match).
+
+00:23:10.901 --> 00:23:22.151
+Third, the random module: random.randint(1, 100) picks a random integer where BOTH 1 and 100 are inclusive!
+
+00:23:22.151 --> 00:23:43.948
+random.random() gives a float in [0.0, 1.0), random.uniform(20, 100) gives a float in that range (combine with round(val, 2) for clean decimals), and random.choice(seq) picks one random element from a sequence.
+
+00:23:45.333 --> 00:23:55.022
+Now let's build our second mini-project from Class 27: a 3-round Rock, Paper, Scissors game against the computer!
+
+00:23:54.972 --> 00:24:04.178
+First, we set up two score variables: user_point = 0 and bot_point = 0.
+
+00:24:04.178 --> 00:24:16.404
+Next, we create a 3-round loop using 'for r in range(1, 4):' — remember 4 is exclusive, so this runs rounds 1, 2, and 3.
+
+00:24:16.404 --> 00:24:32.485
+Inside each round, we ask the user for their choice ('rock', 'paper', or 'scissor') using input(), and we generate the computer's move with bot_choice = random.choice(['rock', 'paper', 'scissor']).
+
+00:24:32.485 --> 00:24:35.076
+Now comes the round logic.
+
+00:24:35.076 --> 00:24:44.764
+First, check for a draw: if user_choice == bot_choice, print Draw and add zero points.
+
+00:24:44.764 --> 00:25:06.782
+Second, check the three ways the user can win using 'elif': (user == 'rock' and bot == 'scissor') or (user == 'scissor' and bot == 'paper') or (user == 'paper' and bot == 'rock').
+
+00:25:06.782 --> 00:25:13.110
+If any of those are True, increment user_point += 1.
+
+00:25:13.110 --> 00:25:20.910
+Third, in the 'else' branch, the bot wins, so increment bot_point += 1.
+
+00:25:20.910 --> 00:25:32.394
+Once all 3 rounds finish, we print both scores and compare user_point vs bot_point to announce the final winner or a tie.
+
+00:25:32.394 --> 00:25:40.141
+Simple, fun, and a great demonstration of loops, conditionals, and random.choice!
+
+00:25:41.533 --> 00:25:43.553
+Congratulations!
+
+00:25:43.503 --> 00:25:51.433
+You have completed all five classes of Module 13 — Python Data Structures and Built-in Modules.
+
+00:25:51.433 --> 00:25:57.240
+Let's do a quick 60-second mental checklist of everything you now command.
+
+00:25:57.240 --> 00:26:11.641
+Strings ('hello') are ordered and immutable; use slicing, .strip(), .isdigit(), and dir(str) to validate real inputs like Aadhaar numbers and palindromes.
+
+00:26:11.641 --> 00:26:28.229
+Lists ([10, 20]) are ordered and mutable; use .append(), .extend(), .pop(), and aggregation functions sum(), min(), max(), plus patterns like Second Max and removing duplicates with 'not in'.
+
+00:26:28.229 --> 00:26:38.386
+Dictionaries ({'key': 'val'}) store labeled key-value details of a single entity; remember dict.pop(key) requires a key.
+
+00:26:38.386 --> 00:26:48.086
+Tuples ((10, 20)) are ordered and immutable — use (5,) for a single element and unpack values cleanly.
+
+00:26:48.086 --> 00:26:58.281
+Sets ({1, 2, 3}) are unique and unordered — use set() for an empty set and master |, &, -, and ^.
+
+00:26:58.281 --> 00:27:11.615
+Finally, Python's Standard Library modules math, time, and random power real applications from date validation to our Rock-Paper-Scissors game and Product Manager CLI.
+
+00:27:11.615 --> 00:27:19.310
+Head over to the interactive quizzes and the Final Revision Test on the website to lock in your mastery.
+
+00:27:19.310 --> 00:27:24.232
+Keep coding, stay curious, and see you in the next module!

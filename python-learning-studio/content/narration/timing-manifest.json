@@ -1,0 +1,1095 @@
+{
+  "courseTitle": "Python Learning Studio — Complete Python Data Structures & Built-in Modules Masterclass",
+  "fps": 30,
+  "totalScenes": 15,
+  "totalDurationSec": 1627.344,
+  "totalFrames": 49365,
+  "totalVideoSec": 1645.5,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "number": 1,
+      "title": "Cinematic Introduction",
+      "audioFile": "audio/scene-01.mp3",
+      "srtFile": "assets/audio/narration/scene-01.srt",
+      "durationSec": 121.68,
+      "durationFrames": 3687,
+      "startSec": 0.0,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3956,
+          "text": "Namaste and welcome to Python Learning Studio!"
+        },
+        {
+          "startMs": 3906,
+          "endMs": 15403,
+          "text": "In our WSB-215 Cohort-09 journey, we have already mastered variables, conditions, loops, and nested loop patterns."
+        },
+        {
+          "startMs": 15403,
+          "endMs": 24023,
+          "text": "Today, we take a massive leap forward into the heart of Python programming: Data Structures and Built-in Modules."
+        },
+        {
+          "startMs": 24023,
+          "endMs": 34596,
+          "text": "Over the next five chapters, we are going to cover everything from Class 23 through Class 27 in a crystal-clear, beginner-first way."
+        },
+        {
+          "startMs": 34596,
+          "endMs": 41250,
+          "text": "Think of data structures as different types of containers in a kitchen or a warehouse."
+        },
+        {
+          "startMs": 41250,
+          "endMs": 51445,
+          "text": "You wouldn't store water in a paper bag, and you wouldn't store a single phone number the same way you store an entire catalog of products."
+        },
+        {
+          "startMs": 51445,
+          "endMs": 70651,
+          "text": "That is why Python gives us five core data structures: Strings for text, Lists for ordered and changeable collections, Dictionaries for labeled key-value records, Tuples for locked and unchangeable data, and Sets for unique collections without duplicates."
+        },
+        {
+          "startMs": 70651,
+          "endMs": 87500,
+          "text": "By the end of this masterclass, you won't just memorize syntax — you will solve classic coding problems like Palindrome checks, Aadhaar number validation, finding the second-largest number in a list, and predicting tricky loop outputs."
+        },
+        {
+          "startMs": 87500,
+          "endMs": 102135,
+          "text": "Even better, we will build two complete command-line mini-projects together: a Menu-Driven Product Manager using a list of dictionaries, and a three-round Rock-Paper-Scissors game powered by Python's random module."
+        },
+        {
+          "startMs": 102135,
+          "endMs": 113671,
+          "text": "Every single line of code we show is verified in Python 3, and we will highlight the exact mistakes beginners make in interviews and real projects."
+        },
+        {
+          "startMs": 113671,
+          "endMs": 121614,
+          "text": "Grab a notebook, keep your focus sharp, and let's dive right into Chapter 1: Python Strings!"
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "number": 2,
+      "title": "Python Strings",
+      "audioFile": "audio/scene-02.mp3",
+      "srtFile": "assets/audio/narration/scene-02.srt",
+      "durationSec": 124.752,
+      "durationFrames": 3779,
+      "startSec": 122.9,
+      "startFrame": 3687,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4125,
+          "text": "Let's start with Strings in Class 23."
+        },
+        {
+          "startMs": 4075,
+          "endMs": 14140,
+          "text": "A string is simply a sequence of characters stored in a fixed order — imagine a row of letter tiles glued onto a wooden board."
+        },
+        {
+          "startMs": 14140,
+          "endMs": 21484,
+          "text": "In Python, you can define a string using single quotes, double quotes, or triple quotes."
+        },
+        {
+          "startMs": 21484,
+          "endMs": 36471,
+          "text": "You can also use two operators directly on strings: the plus operator for concatenation, which joins two strings together, and the star operator for multiplication, so 'hi' times 3 gives 'hihihi'."
+        },
+        {
+          "startMs": 36471,
+          "endMs": 41940,
+          "text": "Because strings are ordered, every character has a fixed index."
+        },
+        {
+          "startMs": 41940,
+          "endMs": 51445,
+          "text": "Positive indexing starts at 0 from the left, so in 'hello', word[0] is 'h' and word[2] is 'l'."
+        },
+        {
+          "startMs": 51445,
+          "endMs": 61341,
+          "text": "Negative indexing starts at -1 from the right, so word[-1] gives 'o' and word[-2] gives 'l'."
+        },
+        {
+          "startMs": 61341,
+          "endMs": 63750,
+          "text": "Need a piece of a string?"
+        },
+        {
+          "startMs": 63750,
+          "endMs": 71406,
+          "text": "That's called slicing, and it uses word[start:end:step], working just like range()."
+        },
+        {
+          "startMs": 71406,
+          "endMs": 89166,
+          "text": "Remember, start is inclusive, but end is always exclusive — so word[0:4] gives indices 0, 1, 2, and 3, which is 'hell', and word[0:5:2] skips every second character to give 'hlo'."
+        },
+        {
+          "startMs": 89166,
+          "endMs": 93802,
+          "text": "Now here is a golden rule: strings are immutable."
+        },
+        {
+          "startMs": 93802,
+          "endMs": 98580,
+          "text": "Once created, those letter tiles are glued down."
+        },
+        {
+          "startMs": 98580,
+          "endMs": 109257,
+          "text": "If you try word[0] = 'x', Python immediately throws a TypeError saying 'str' object does not support item assignment."
+        },
+        {
+          "startMs": 109257,
+          "endMs": 112395,
+          "text": "Finally, strings are iterable."
+        },
+        {
+          "startMs": 112395,
+          "endMs": 124687,
+          "text": "You can check their length with len(word), loop with an index using range(len(word)), or loop directly over characters with 'for ch in word'."
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "number": 3,
+      "title": "String Methods",
+      "audioFile": "audio/scene-03.mp3",
+      "srtFile": "assets/audio/narration/scene-03.srt",
+      "durationSec": 109.128,
+      "durationFrames": 3310,
+      "startSec": 248.867,
+      "startFrame": 7466,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 6078,
+          "text": "Now that we know strings are immutable, let's look at String Methods."
+        },
+        {
+          "startMs": 6028,
+          "endMs": 15989,
+          "text": "Because a string cannot be changed in place, every string method returns a brand-new copy while leaving the original variable untouched."
+        },
+        {
+          "startMs": 15989,
+          "endMs": 20820,
+          "text": "First, let's look at the five case conversion methods."
+        },
+        {
+          "startMs": 20820,
+          "endMs": 42799,
+          "text": ".upper() turns everything into capital letters, .lower() turns everything lowercase, .title() capitalizes the first letter of every word, .capitalize() capitalizes only the very first letter of the whole string, and .swapcase() flips uppercase to lowercase and vice versa."
+        },
+        {
+          "startMs": 42799,
+          "endMs": 58841,
+          "text": "Next, for cleaning and editing text, .strip() removes extra spaces from the beginning and the end of a string while keeping middle spaces intact — super useful when users accidentally type spaces in a form!"
+        },
+        {
+          "startMs": 58841,
+          "endMs": 64153,
+          "text": "And .replace(old, new) swaps out matching text."
+        },
+        {
+          "startMs": 64153,
+          "endMs": 70742,
+          "text": "Need to search? .index(sub) returns the index of the first occurrence."
+        },
+        {
+          "startMs": 70742,
+          "endMs": 91393,
+          "text": "Python also gives us validation methods that return True or False: .isalpha() checks if every character is a letter (notice that spaces make it False!), .isdigit() checks if every character is a digit, and .isupper() checks if all cased letters are uppercase."
+        },
+        {
+          "startMs": 91393,
+          "endMs": 98893,
+          "text": "And here is a pro tip from class: you never need to memorize all 47 string methods."
+        },
+        {
+          "startMs": 98893,
+          "endMs": 109062,
+          "text": "Just run dir(str) or dir(word) in Python, and it prints the entire list of available methods for you!"
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "number": 4,
+      "title": "Palindrome and Aadhaar Validation",
+      "audioFile": "audio/scene-04.mp3",
+      "srtFile": "assets/audio/narration/scene-04.srt",
+      "durationSec": 106.656,
+      "durationFrames": 3236,
+      "startSec": 359.2,
+      "startFrame": 10776,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 6521,
+          "text": "Let's put our string skills into action with two classic Class 23 problems!"
+        },
+        {
+          "startMs": 6471,
+          "endMs": 9270,
+          "text": "First, the Palindrome Check."
+        },
+        {
+          "startMs": 9270,
+          "endMs": 17187,
+          "text": "A palindrome is a word like 'madam' or 'racecar' that reads the exact same forwards and backwards."
+        },
+        {
+          "startMs": 17187,
+          "endMs": 20546,
+          "text": "How do we reverse a string using a loop?"
+        },
+        {
+          "startMs": 20546,
+          "endMs": 35807,
+          "text": "We start a backwards range loop at len(word) - 1, which is the last valid index, stop at -1 (exclusive, so index 0 is included), and step by -1."
+        },
+        {
+          "startMs": 35807,
+          "endMs": 42786,
+          "text": "Inside the loop, we append each character word[i] to an empty string called final."
+        },
+        {
+          "startMs": 42786,
+          "endMs": 49296,
+          "text": "After the loop finishes, we simply compare word == final."
+        },
+        {
+          "startMs": 49296,
+          "endMs": 55546,
+          "text": "If they match, we print 'Yes, palindrome'; otherwise, 'Not a palindrome'."
+        },
+        {
+          "startMs": 55546,
+          "endMs": 59895,
+          "text": "Second, let's build our Aadhaar Number Validator."
+        },
+        {
+          "startMs": 59895,
+          "endMs": 73320,
+          "text": "In India, a valid Aadhaar number has three strict rules: first, it must be exactly 12 characters long, checked with len(aadhaar) == 12."
+        },
+        {
+          "startMs": 73320,
+          "endMs": 79375,
+          "text": "Second, it must contain only digits, checked with aadhaar.isdigit()."
+        },
+        {
+          "startMs": 79375,
+          "endMs": 89401,
+          "text": "Third, a real Aadhaar number never starts with '0' or '1', so we check aadhaar[0] not in ['0', '1']."
+        },
+        {
+          "startMs": 89401,
+          "endMs": 95169,
+          "text": "Combining all three with 'and' gives us a clean, rock-solid validator."
+        },
+        {
+          "startMs": 95169,
+          "endMs": 106588,
+          "text": "Notice how combining indexing, len(), .isdigit(), and the 'not in' operator solves a real-world validation problem in just three lines of Python!"
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "number": 5,
+      "title": "Python Lists",
+      "audioFile": "audio/scene-05.mp3",
+      "srtFile": "assets/audio/narration/scene-05.srt",
+      "durationSec": 98.232,
+      "durationFrames": 2983,
+      "startSec": 467.067,
+      "startFrame": 14012,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3865,
+          "text": "Welcome to Class 24: Python Lists!"
+        },
+        {
+          "startMs": 3815,
+          "endMs": 22604,
+          "text": "If you have used JavaScript before, a Python list is similar to a JS array, though internally Python lists are super flexible and can hold mixed data types in the same variable — numbers, strings, and booleans together inside square brackets."
+        },
+        {
+          "startMs": 22604,
+          "endMs": 30546,
+          "text": "Just watch out for one syntax detail: in Python, True and False are always capitalized!"
+        },
+        {
+          "startMs": 30546,
+          "endMs": 35039,
+          "text": "Think of a list like a row of numbered train cars."
+        },
+        {
+          "startMs": 35039,
+          "endMs": 45299,
+          "text": "Just like strings, lists are ordered, so positive indexing starts at 0 and negative indexing starts at -1."
+        },
+        {
+          "startMs": 45299,
+          "endMs": 56888,
+          "text": "Slicing works identically too: li[2:-1] starts at index 2 and stops right before the last element because -1 is exclusive."
+        },
+        {
+          "startMs": 56888,
+          "endMs": 63320,
+          "text": "Now here is the big difference between strings and lists: lists are mutable!"
+        },
+        {
+          "startMs": 63320,
+          "endMs": 71367,
+          "text": "You can open any train car and replace its cargo directly, like li[2] = 'hello'."
+        },
+        {
+          "startMs": 71367,
+          "endMs": 81875,
+          "text": "You can also add a new item to the end of the list using li.append('WSCube'), which works just like .push() in JavaScript."
+        },
+        {
+          "startMs": 81875,
+          "endMs": 85013,
+          "text": "Finally, lists are iterable."
+        },
+        {
+          "startMs": 85013,
+          "endMs": 98164,
+          "text": "You can loop directly over values with 'for v in li:', or loop with indices using 'for i in range(len(li)):' whenever you need both the position and the value."
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "number": 6,
+      "title": "List Problem Solving",
+      "audioFile": "audio/scene-06.mp3",
+      "srtFile": "assets/audio/narration/scene-06.srt",
+      "durationSec": 115.512,
+      "durationFrames": 3502,
+      "startSec": 566.5,
+      "startFrame": 16995,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 7029,
+          "text": "In Class 24, we solved six essential list problems plus a homework challenge."
+        },
+        {
+          "startMs": 6979,
+          "endMs": 10625,
+          "text": "Let's walk through the logic of each one."
+        },
+        {
+          "startMs": 10625,
+          "endMs": 18789,
+          "text": "Problem 1: Sum of all elements — start with total = 0 and add each v in the loop."
+        },
+        {
+          "startMs": 18789,
+          "endMs": 29908,
+          "text": "Problem 2: Separate even and odd numbers — check v % 2 == 0 and append to even_li or odd_li."
+        },
+        {
+          "startMs": 29908,
+          "endMs": 43072,
+          "text": "Problem 3: Find maximum and minimum — initialize max_num = li[0] and update whenever v > max_num (and reverse for min_num)."
+        },
+        {
+          "startMs": 43072,
+          "endMs": 49114,
+          "text": "Problem 4: Find the Second Maximum — this is a favorite interview question!"
+        },
+        {
+          "startMs": 49114,
+          "endMs": 57018,
+          "text": "Whenever a new max_num is found, the old max_num becomes second_max."
+        },
+        {
+          "startMs": 57018,
+          "endMs": 65572,
+          "text": "But what if the second-largest number appears AFTER the largest number, like 200 after 353?"
+        },
+        {
+          "startMs": 65572,
+          "endMs": 75677,
+          "text": "That is why we add an elif branch: 'elif v < max_num and v > second_max: second_max = v'."
+        },
+        {
+          "startMs": 75677,
+          "endMs": 85546,
+          "text": "Problem 5: Remove duplicates — create an empty unique list and use 'if n not in unique: unique.append(n)'."
+        },
+        {
+          "startMs": 85546,
+          "endMs": 97070,
+          "text": "Problem 6: Find common values between two lists — loop through list_a and check 'if item in list_b and item not in common:'."
+        },
+        {
+          "startMs": 97070,
+          "endMs": 108463,
+          "text": "And finally, our Homework task: given a list of strings, find the string with the maximum length by comparing len(w) > len(longest)."
+        },
+        {
+          "startMs": 108463,
+          "endMs": 115442,
+          "text": "Mastering these seven patterns gives you the foundation for almost any list interview problem!"
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "number": 7,
+      "title": "List Methods",
+      "audioFile": "audio/scene-07.mp3",
+      "srtFile": "assets/audio/narration/scene-07.srt",
+      "durationSec": 106.92,
+      "durationFrames": 3244,
+      "startSec": 683.233,
+      "startFrame": 20497,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 8096,
+          "text": "Moving to Class 25, let's explore Python's built-in List Methods and Aggregation Functions."
+        },
+        {
+          "startMs": 8046,
+          "endMs": 21992,
+          "text": "First, adding elements: .append(val) adds a single item to the end — notice that if you pass a list like [40, 50] to .append(), it adds it as a nested list!"
+        },
+        {
+          "startMs": 21992,
+          "endMs": 28554,
+          "text": "If you want to add each item individually, use .extend([40, 50])."
+        },
+        {
+          "startMs": 28554,
+          "endMs": 38281,
+          "text": "And to insert at a specific position, use .insert(index, val), which shifts existing items to the right."
+        },
+        {
+          "startMs": 38281,
+          "endMs": 45833,
+          "text": "Next, removing elements: .remove(val) deletes the first occurrence of that value."
+        },
+        {
+          "startMs": 45833,
+          "endMs": 56158,
+          "text": ".pop() removes and returns the last element, while .pop(index) removes and returns the item at that index."
+        },
+        {
+          "startMs": 56158,
+          "endMs": 61041,
+          "text": "Need to wipe the list clean? .clear() empties it to []."
+        },
+        {
+          "startMs": 61041,
+          "endMs": 79986,
+          "text": "For organizing data: .count(val) tells you how many times a value appears, .sort() sorts in ascending order in place, .sort(reverse=True) sorts descending, and .reverse() flips the current order in place."
+        },
+        {
+          "startMs": 79986,
+          "endMs": 90625,
+          "text": "Finally, Python gives us three built-in aggregation functions — aggregation simply means reducing many values down to one summary value."
+        },
+        {
+          "startMs": 90625,
+          "endMs": 95611,
+          "text": "Those are sum(li), min(li), and max(li)."
+        },
+        {
+          "startMs": 95611,
+          "endMs": 106874,
+          "text": "Remember, methods like .sort() and .reverse() modify the list directly and return None, so don't write li = li.sort()!"
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "number": 8,
+      "title": "Loop Output Prediction",
+      "audioFile": "audio/scene-08.mp3",
+      "srtFile": "assets/audio/narration/scene-08.srt",
+      "durationSec": 102.6,
+      "durationFrames": 3114,
+      "startSec": 791.367,
+      "startFrame": 23741,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 7354,
+          "text": "In Class 25, we tested our understanding with six tricky output-prediction quizzes."
+        },
+        {
+          "startMs": 7304,
+          "endMs": 14101,
+          "text": "Let's break down every single one so you never get caught in an exam or interview!"
+        },
+        {
+          "startMs": 14101,
+          "endMs": 19088,
+          "text": "Quiz 1: Calling x.upper() without reassigning it."
+        },
+        {
+          "startMs": 19088,
+          "endMs": 24908,
+          "text": "Because strings are immutable, x remains unchanged in lowercase."
+        },
+        {
+          "startMs": 24908,
+          "endMs": 33632,
+          "text": "Quiz 2: Appending to a list while looping over that same list with 'for item in x: x.append(item)'."
+        },
+        {
+          "startMs": 33632,
+          "endMs": 40169,
+          "text": "Every iteration makes the list longer, so the loop never ends — an infinite loop!"
+        },
+        {
+          "startMs": 40169,
+          "endMs": 48346,
+          "text": "Quiz 3: 'while False:' — the condition is immediately False, so the loop body runs zero times."
+        },
+        {
+          "startMs": 48346,
+          "endMs": 64401,
+          "text": "Quiz 4: 'while ... else:' — many learners think 'else' means 'if the loop never ran', but in Python, the else block runs once the while condition becomes False normally, as long as you didn't exit via break."
+        },
+        {
+          "startMs": 64401,
+          "endMs": 81028,
+          "text": "Quiz 5: 'while i in x:' vs 'for i in x:' — a for loop automatically creates the variable i, whereas a while loop does not, so 'while i in x:' raises a NameError if i wasn't defined beforehand."
+        },
+        {
+          "startMs": 81028,
+          "endMs": 85117,
+          "text": "Quiz 6: Slicing inside a while loop!"
+        },
+        {
+          "startMs": 85117,
+          "endMs": 95937,
+          "text": "If you check \"while 'a' in x:\" and slice from the front with x = x[1:], 'a' gets removed and the loop terminates."
+        },
+        {
+          "startMs": 95937,
+          "endMs": 102539,
+          "text": "Knowing these six behaviors separates confident Python developers from beginners!"
+        }
+      ]
+    },
+    {
+      "id": "scene-09",
+      "number": 9,
+      "title": "Dictionaries",
+      "audioFile": "audio/scene-09.mp3",
+      "srtFile": "assets/audio/narration/scene-09.srt",
+      "durationSec": 99.504,
+      "durationFrames": 3022,
+      "startSec": 895.167,
+      "startFrame": 26855,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 6273,
+          "text": "Now let's talk about Dictionaries — Python's equivalent of JavaScript objects!"
+        },
+        {
+          "startMs": 6223,
+          "endMs": 12213,
+          "text": "Think of a dictionary as a row of labeled lockers inside curly braces {..."
+        },
+        {
+          "startMs": 12213,
+          "endMs": 29049,
+          "text": "Instead of accessing data by numeric position like 0 or 1, you store and fetch data using meaningful key-value pairs, such as 'name': 'Rahul' and 'phone': 9876543210."
+        },
+        {
+          "startMs": 29049,
+          "endMs": 36509,
+          "text": "Remember to put quotes around string keys, though immutable values like True can also be keys."
+        },
+        {
+          "startMs": 36509,
+          "endMs": 42955,
+          "text": "Here is an important interview question: when should you use a List versus a Dictionary?"
+        },
+        {
+          "startMs": 42955,
+          "endMs": 57174,
+          "text": "Use a List to store multiple records (like a list of 50 students), and use a Dictionary to store the details of a single entity (like one student's name, roll number, and age)."
+        },
+        {
+          "startMs": 57174,
+          "endMs": 71653,
+          "text": "Dictionaries are mutable: access a value with data['name'], update an existing key with data['name'] = 'Aman', or add a brand-new key with data['address'] = 'Jaipur'."
+        },
+        {
+          "startMs": 71653,
+          "endMs": 80468,
+          "text": "When you loop with 'for k in data:', Python iterates over the keys, and you fetch each value with data[k]."
+        },
+        {
+          "startMs": 80468,
+          "endMs": 85260,
+          "text": "Finally, from Class 26, how do you remove a key?"
+        },
+        {
+          "startMs": 85260,
+          "endMs": 88268,
+          "text": "Using data.pop(key)."
+        },
+        {
+          "startMs": 88268,
+          "endMs": 99427,
+          "text": "Watch out: unlike list.pop(), calling data.pop() with no arguments raises a TypeError because a dictionary needs to know which key to remove!"
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "number": 10,
+      "title": "Tuples",
+      "audioFile": "audio/scene-10.mp3",
+      "srtFile": "assets/audio/narration/scene-10.srt",
+      "durationSec": 100.032,
+      "durationFrames": 3037,
+      "startSec": 995.9,
+      "startFrame": 29877,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4581,
+          "text": "Welcome to Class 26, where we meet Tuples!"
+        },
+        {
+          "startMs": 4531,
+          "endMs": 10078,
+          "text": "Think of a tuple as a locked glass display case using parentheses (..."
+        },
+        {
+          "startMs": 10078,
+          "endMs": 20976,
+          "text": "Like a list, a tuple is ordered, supports positive and negative indexing, can hold mixed data types, and works in a for loop."
+        },
+        {
+          "startMs": 20976,
+          "endMs": 30625,
+          "text": "But unlike a list, a tuple is completely immutable — once created, you cannot change, add, or remove any item."
+        },
+        {
+          "startMs": 30625,
+          "endMs": 36015,
+          "text": "Trying t[0] = 99 raises a TypeError."
+        },
+        {
+          "startMs": 36015,
+          "endMs": 40533,
+          "text": "Why does Python have tuples if we already have lists?"
+        },
+        {
+          "startMs": 40533,
+          "endMs": 44036,
+          "text": "Because immutability makes data safe!"
+        },
+        {
+          "startMs": 44036,
+          "endMs": 53020,
+          "text": "When a Python function returns multiple values, it packs them into a tuple so they cannot be accidentally modified."
+        },
+        {
+          "startMs": 53020,
+          "endMs": 62747,
+          "text": "Also, if a tuple contains only immutable items, it is hashable, meaning you can even use a tuple as a dictionary key!"
+        },
+        {
+          "startMs": 62747,
+          "endMs": 70924,
+          "text": "Because tuples cannot change, they only have two methods: .count(val) and .index(val)."
+        },
+        {
+          "startMs": 70924,
+          "endMs": 83697,
+          "text": "Now, watch out for the classic single-element tuple gotcha: writing (5) does NOT create a tuple — Python sees it as the integer 5 inside math parentheses!"
+        },
+        {
+          "startMs": 83697,
+          "endMs": 88515,
+          "text": "You must add a trailing comma: (5,) to get <class 'tuple'>."
+        },
+        {
+          "startMs": 88515,
+          "endMs": 99947,
+          "text": "Finally, tuples support packing and unpacking (just like destructuring in JavaScript): a, b, c = (10, 20, 30)."
+        }
+      ]
+    },
+    {
+      "id": "scene-11",
+      "number": 11,
+      "title": "Sets",
+      "audioFile": "audio/scene-11.mp3",
+      "srtFile": "assets/audio/narration/scene-11.srt",
+      "durationSec": 95.424,
+      "durationFrames": 2899,
+      "startSec": 1097.133,
+      "startFrame": 32914,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3617,
+          "text": "Next in Class 26 is the Set!"
+        },
+        {
+          "startMs": 3567,
+          "endMs": 13033,
+          "text": "Imagine a VIP guest list at an event: no person can be listed twice, and the order on the clipboard doesn't matter."
+        },
+        {
+          "startMs": 13033,
+          "endMs": 20351,
+          "text": "In Python, a set uses curly braces {...} and automatically removes any duplicate values."
+        },
+        {
+          "startMs": 20351,
+          "endMs": 28450,
+          "text": "Because sets are unordered, they do NOT support indexing — trying s[0] raises a TypeError."
+        },
+        {
+          "startMs": 28450,
+          "endMs": 34414,
+          "text": "If you ever need index access, convert it to a list first with list(s)."
+        },
+        {
+          "startMs": 34414,
+          "endMs": 40820,
+          "text": "Also, adding or removing elements can unpredictably shift the display order."
+        },
+        {
+          "startMs": 40820,
+          "endMs": 45585,
+          "text": "Here is a huge gotcha: how do you create an empty set?"
+        },
+        {
+          "startMs": 45585,
+          "endMs": 50807,
+          "text": "Never write {}, because Python reserves {} for an empty dictionary!"
+        },
+        {
+          "startMs": 50807,
+          "endMs": 54414,
+          "text": "Always write set() for an empty set."
+        },
+        {
+          "startMs": 54414,
+          "endMs": 62174,
+          "text": "Sets give us handy methods like .add(val), .remove(val), and .clear()."
+        },
+        {
+          "startMs": 62174,
+          "endMs": 76875,
+          "text": "Where sets truly shine is in the four mathematical set operations between two sets A and B. Union (A | B or A.union(B)) combines all unique elements from both sets."
+        },
+        {
+          "startMs": 76875,
+          "endMs": 82135,
+          "text": "Intersection (A & B) keeps only elements common to both."
+        },
+        {
+          "startMs": 82135,
+          "endMs": 87460,
+          "text": "Difference (A - B) keeps elements in A that are not in B."
+        },
+        {
+          "startMs": 87460,
+          "endMs": 95351,
+          "text": "And Symmetric Difference (A ^ B) keeps elements in A or B, excluding the ones in both!"
+        }
+      ]
+    },
+    {
+      "id": "scene-12",
+      "number": 12,
+      "title": "Product Manager Project",
+      "audioFile": "audio/scene-12.mp3",
+      "srtFile": "assets/audio/narration/scene-12.srt",
+      "durationSec": 100.464,
+      "durationFrames": 3050,
+      "startSec": 1193.767,
+      "startFrame": 35813,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 10922,
+          "text": "Now let's combine Lists, Dictionaries, and Loops into our first real CLI Mini-Project from Class 26: a Menu-Driven Product Manager!"
+        },
+        {
+          "startMs": 10872,
+          "endMs": 19726,
+          "text": "Remember our interview rule: a List stores multiple records, and a Dictionary stores details of a single entity."
+        },
+        {
+          "startMs": 19726,
+          "endMs": 29257,
+          "text": "So our database is simply li = [], where each item is a dictionary like {'name': name, 'price': price}."
+        },
+        {
+          "startMs": 29257,
+          "endMs": 36848,
+          "text": "To keep the menu running until the user decides to quit, we wrap everything in a 'while True:' loop."
+        },
+        {
+          "startMs": 36848,
+          "endMs": 40234,
+          "text": "Inside, we display four options."
+        },
+        {
+          "startMs": 40234,
+          "endMs": 48125,
+          "text": "Option 1 (Add): ask for name and price, create the dictionary, and call li.append(data)."
+        },
+        {
+          "startMs": 48125,
+          "endMs": 56783,
+          "text": "Option 2 (View): loop with 'for i in range(len(li)):' and print each product using an f-string."
+        },
+        {
+          "startMs": 56783,
+          "endMs": 64101,
+          "text": "Notice we print i + 1 as the serial number because humans count from 1, not 0!"
+        },
+        {
+          "startMs": 64101,
+          "endMs": 78723,
+          "text": "Option 3 (Remove): ask the user for the integer serial_number, validate that it's between 1 and len(li), and then remove it using li.pop(serial_number - 1)."
+        },
+        {
+          "startMs": 78723,
+          "endMs": 80755,
+          "text": "Why minus 1?"
+        },
+        {
+          "startMs": 80755,
+          "endMs": 85182,
+          "text": "Because serial number 1 lives at index 0!"
+        },
+        {
+          "startMs": 85182,
+          "endMs": 91041,
+          "text": "Option 4 (Exit): execute 'break' to exit the while True loop cleanly."
+        },
+        {
+          "startMs": 91041,
+          "endMs": 95833,
+          "text": "And an else branch catches any invalid menu choice."
+        },
+        {
+          "startMs": 95833,
+          "endMs": 100403,
+          "text": "Clean, practical, and 100% real-world!"
+        }
+      ]
+    },
+    {
+      "id": "scene-13",
+      "number": 13,
+      "title": "Built-in Modules",
+      "audioFile": "audio/scene-13.mp3",
+      "srtFile": "assets/audio/narration/scene-13.srt",
+      "durationSec": 128.592,
+      "durationFrames": 3894,
+      "startSec": 1295.433,
+      "startFrame": 38863,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2823,
+          "text": "Welcome to Class 27!"
+        },
+        {
+          "startMs": 2773,
+          "endMs": 13567,
+          "text": "Today we explore Python's Built-in Modules — pre-written toolboxes in the Standard Library that you can import directly without installing anything."
+        },
+        {
+          "startMs": 13567,
+          "endMs": 26757,
+          "text": "You can import one module with 'import math' or multiple with 'import time, random', and remember you can always inspect any module with dir(module_name)."
+        },
+        {
+          "startMs": 26757,
+          "endMs": 60546,
+          "text": "First, the math module: math.sqrt(16) returns 4.0, math.pow(2, 3) returns 8.0, math.ceil(4.3) always rounds UP to 5, math.floor(4.3) always rounds DOWN to 4, math.fabs(-10) gives 10.0, math.factorial(5) gives 120, and math.pi gives pi."
+        },
+        {
+          "startMs": 60546,
+          "endMs": 95468,
+          "text": "Second, the time module: time.time() gives the numeric epoch timestamp, time.ctime() gives a human-readable date string, time.sleep(secs) pauses execution for that many seconds, time.localtime() gives structured fields like .tm_year, and time.strptime('23-03-2026', '%d-%m-%Y') validates and parses a date string (raising an error if the format doesn't match)."
+        },
+        {
+          "startMs": 95468,
+          "endMs": 106718,
+          "text": "Third, the random module: random.randint(1, 100) picks a random integer where BOTH 1 and 100 are inclusive!"
+        },
+        {
+          "startMs": 106718,
+          "endMs": 128515,
+          "text": "random.random() gives a float in [0.0, 1.0), random.uniform(20, 100) gives a float in that range (combine with round(val, 2) for clean decimals), and random.choice(seq) picks one random element from a sequence."
+        }
+      ]
+    },
+    {
+      "id": "scene-14",
+      "number": 14,
+      "title": "Rock-Paper-Scissors",
+      "audioFile": "audio/scene-14.mp3",
+      "srtFile": "assets/audio/narration/scene-14.srt",
+      "durationSec": 114.984,
+      "durationFrames": 3486,
+      "startSec": 1425.233,
+      "startFrame": 42757,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 9789,
+          "text": "Now let's build our second mini-project from Class 27: a 3-round Rock, Paper, Scissors game against the computer!"
+        },
+        {
+          "startMs": 9739,
+          "endMs": 18945,
+          "text": "First, we set up two score variables: user_point = 0 and bot_point = 0."
+        },
+        {
+          "startMs": 18945,
+          "endMs": 31171,
+          "text": "Next, we create a 3-round loop using 'for r in range(1, 4):' — remember 4 is exclusive, so this runs rounds 1, 2, and 3."
+        },
+        {
+          "startMs": 31171,
+          "endMs": 47252,
+          "text": "Inside each round, we ask the user for their choice ('rock', 'paper', or 'scissor') using input(), and we generate the computer's move with bot_choice = random.choice(['rock', 'paper', 'scissor'])."
+        },
+        {
+          "startMs": 47252,
+          "endMs": 49843,
+          "text": "Now comes the round logic."
+        },
+        {
+          "startMs": 49843,
+          "endMs": 59531,
+          "text": "First, check for a draw: if user_choice == bot_choice, print Draw and add zero points."
+        },
+        {
+          "startMs": 59531,
+          "endMs": 81549,
+          "text": "Second, check the three ways the user can win using 'elif': (user == 'rock' and bot == 'scissor') or (user == 'scissor' and bot == 'paper') or (user == 'paper' and bot == 'rock')."
+        },
+        {
+          "startMs": 81549,
+          "endMs": 87877,
+          "text": "If any of those are True, increment user_point += 1."
+        },
+        {
+          "startMs": 87877,
+          "endMs": 95677,
+          "text": "Third, in the 'else' branch, the bot wins, so increment bot_point += 1."
+        },
+        {
+          "startMs": 95677,
+          "endMs": 107161,
+          "text": "Once all 3 rounds finish, we print both scores and compare user_point vs bot_point to announce the final winner or a tie."
+        },
+        {
+          "startMs": 107161,
+          "endMs": 114908,
+          "text": "Simple, fun, and a great demonstration of loops, conditionals, and random.choice!"
+        }
+      ]
+    },
+    {
+      "id": "scene-15",
+      "number": 15,
+      "title": "Final Recap & Course Completion",
+      "audioFile": "audio/scene-15.mp3",
+      "srtFile": "assets/audio/narration/scene-15.srt",
+      "durationSec": 102.864,
+      "durationFrames": 3122,
+      "startSec": 1541.433,
+      "startFrame": 46243,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2120,
+          "text": "Congratulations!"
+        },
+        {
+          "startMs": 2070,
+          "endMs": 10000,
+          "text": "You have completed all five classes of Module 13 — Python Data Structures and Built-in Modules."
+        },
+        {
+          "startMs": 10000,
+          "endMs": 15807,
+          "text": "Let's do a quick 60-second mental checklist of everything you now command."
+        },
+        {
+          "startMs": 15807,
+          "endMs": 30208,
+          "text": "Strings ('hello') are ordered and immutable; use slicing, .strip(), .isdigit(), and dir(str) to validate real inputs like Aadhaar numbers and palindromes."
+        },
+        {
+          "startMs": 30208,
+          "endMs": 46796,
+          "text": "Lists ([10, 20]) are ordered and mutable; use .append(), .extend(), .pop(), and aggregation functions sum(), min(), max(), plus patterns like Second Max and removing duplicates with 'not in'."
+        },
+        {
+          "startMs": 46796,
+          "endMs": 56953,
+          "text": "Dictionaries ({'key': 'val'}) store labeled key-value details of a single entity; remember dict.pop(key) requires a key."
+        },
+        {
+          "startMs": 56953,
+          "endMs": 66653,
+          "text": "Tuples ((10, 20)) are ordered and immutable — use (5,) for a single element and unpack values cleanly."
+        },
+        {
+          "startMs": 66653,
+          "endMs": 76848,
+          "text": "Sets ({1, 2, 3}) are unique and unordered — use set() for an empty set and master |, &, -, and ^."
+        },
+        {
+          "startMs": 76848,
+          "endMs": 90182,
+          "text": "Finally, Python's Standard Library modules math, time, and random power real applications from date validation to our Rock-Paper-Scissors game and Product Manager CLI."
+        },
+        {
+          "startMs": 90182,
+          "endMs": 97877,
+          "text": "Head over to the interactive quizzes and the Final Revision Test on the website to lock in your mastery."
+        },
+        {
+          "startMs": 97877,
+          "endMs": 102799,
+          "text": "Keep coding, stay curious, and see you in the next module!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+1
+00:00:00,100 --> 00:00:07,029
+In Class 24, we solved six essential list problems plus a homework challenge.
+
+2
+00:00:06,979 --> 00:00:10,625
+Let's walk through the logic of each one.
+
+3
+00:00:10,625 --> 00:00:18,789
+Problem 1: Sum of all elements — start with total = 0 and add each v in the loop.
+
+4
+00:00:18,789 --> 00:00:29,908
+Problem 2: Separate even and odd numbers — check v % 2 == 0 and append to even_li or odd_li.
+
+5
+00:00:29,908 --> 00:00:43,072
+Problem 3: Find maximum and minimum — initialize max_num = li[0] and update whenever v > max_num (and reverse for min_num).
+
+6
+00:00:43,072 --> 00:00:49,114
+Problem 4: Find the Second Maximum — this is a favorite interview question!
+
+7
+00:00:49,114 --> 00:00:57,018
+Whenever a new max_num is found, the old max_num becomes second_max.
+
+8
+00:00:57,018 --> 00:01:05,572
+But what if the second-largest number appears AFTER the largest number, like 200 after 353?
+
+9
+00:01:05,572 --> 00:01:15,677
+That is why we add an elif branch: 'elif v < max_num and v > second_max: second_max = v'.
+
+10
+00:01:15,677 --> 00:01:25,546
+Problem 5: Remove duplicates — create an empty unique list and use 'if n not in unique: unique.append(n)'.
+
+11
+00:01:25,546 --> 00:01:37,070
+Problem 6: Find common values between two lists — loop through list_a and check 'if item in list_b and item not in common:'.
+
+12
+00:01:37,070 --> 00:01:48,463
+And finally, our Homework task: given a list of strings, find the string with the maximum length by comparing len(w) > len(longest).
+
+13
+00:01:48,463 --> 00:01:55,442
+Mastering these seven patterns gives you the foundation for almost any list interview problem!
+

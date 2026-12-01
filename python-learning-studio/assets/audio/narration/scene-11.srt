@@ -1,0 +1,56 @@
+1
+00:00:00,100 --> 00:00:03,617
+Next in Class 26 is the Set!
+
+2
+00:00:03,567 --> 00:00:13,033
+Imagine a VIP guest list at an event: no person can be listed twice, and the order on the clipboard doesn't matter.
+
+3
+00:00:13,033 --> 00:00:20,351
+In Python, a set uses curly braces {...} and automatically removes any duplicate values.
+
+4
+00:00:20,351 --> 00:00:28,450
+Because sets are unordered, they do NOT support indexing — trying s[0] raises a TypeError.
+
+5
+00:00:28,450 --> 00:00:34,414
+If you ever need index access, convert it to a list first with list(s).
+
+6
+00:00:34,414 --> 00:00:40,820
+Also, adding or removing elements can unpredictably shift the display order.
+
+7
+00:00:40,820 --> 00:00:45,585
+Here is a huge gotcha: how do you create an empty set?
+
+8
+00:00:45,585 --> 00:00:50,807
+Never write {}, because Python reserves {} for an empty dictionary!
+
+9
+00:00:50,807 --> 00:00:54,414
+Always write set() for an empty set.
+
+10
+00:00:54,414 --> 00:01:02,174
+Sets give us handy methods like .add(val), .remove(val), and .clear().
+
+11
+00:01:02,174 --> 00:01:16,875
+Where sets truly shine is in the four mathematical set operations between two sets A and B. Union (A | B or A.union(B)) combines all unique elements from both sets.
+
+12
+00:01:16,875 --> 00:01:22,135
+Intersection (A & B) keeps only elements common to both.
+
+13
+00:01:22,135 --> 00:01:27,460
+Difference (A - B) keeps elements in A that are not in B.
+
+14
+00:01:27,460 --> 00:01:35,351
+And Symmetric Difference (A ^ B) keeps elements in A or B, excluding the ones in both!
+

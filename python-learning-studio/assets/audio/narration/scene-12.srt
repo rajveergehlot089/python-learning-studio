@@ -1,0 +1,56 @@
+1
+00:00:00,100 --> 00:00:10,922
+Now let's combine Lists, Dictionaries, and Loops into our first real CLI Mini-Project from Class 26: a Menu-Driven Product Manager!
+
+2
+00:00:10,872 --> 00:00:19,726
+Remember our interview rule: a List stores multiple records, and a Dictionary stores details of a single entity.
+
+3
+00:00:19,726 --> 00:00:29,257
+So our database is simply li = [], where each item is a dictionary like {'name': name, 'price': price}.
+
+4
+00:00:29,257 --> 00:00:36,848
+To keep the menu running until the user decides to quit, we wrap everything in a 'while True:' loop.
+
+5
+00:00:36,848 --> 00:00:40,234
+Inside, we display four options.
+
+6
+00:00:40,234 --> 00:00:48,125
+Option 1 (Add): ask for name and price, create the dictionary, and call li.append(data).
+
+7
+00:00:48,125 --> 00:00:56,783
+Option 2 (View): loop with 'for i in range(len(li)):' and print each product using an f-string.
+
+8
+00:00:56,783 --> 00:01:04,101
+Notice we print i + 1 as the serial number because humans count from 1, not 0!
+
+9
+00:01:04,101 --> 00:01:18,723
+Option 3 (Remove): ask the user for the integer serial_number, validate that it's between 1 and len(li), and then remove it using li.pop(serial_number - 1).
+
+10
+00:01:18,723 --> 00:01:20,755
+Why minus 1?
+
+11
+00:01:20,755 --> 00:01:25,182
+Because serial number 1 lives at index 0!
+
+12
+00:01:25,182 --> 00:01:31,041
+Option 4 (Exit): execute 'break' to exit the while True loop cleanly.
+
+13
+00:01:31,041 --> 00:01:35,833
+And an else branch catches any invalid menu choice.
+
+14
+00:01:35,833 --> 00:01:40,403
+Clean, practical, and 100% real-world!
+

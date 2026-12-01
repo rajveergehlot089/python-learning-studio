@@ -1,0 +1,505 @@
+{
+  "metadata": {
+    "title": "Python Learning Studio — Complete Python Data Structures & Built-in Modules Masterclass",
+    "cohort": "WSB-215 Cohort-09",
+    "milestone": "Milestone 07",
+    "module": "Week 1 Module 13",
+    "totalChapters": 5,
+    "totalScenes": 15,
+    "language": "Python 3"
+  },
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "number": 1,
+      "classDate": "23-Nov-2026",
+      "title": "Python Strings & String Methods",
+      "subtitle": "Quotes, Indexing, Slicing, Immutability, Methods, Palindrome & Aadhaar Validation",
+      "simpleExplanation": "A string in Python is a sequence of characters stored in a fixed order — like a row of letter tiles glued onto a board. You can read any tile by its position (positive index from 0 on the left, or negative index from -1 on the right), slice out a section, or loop through every character. However, because strings are immutable (locked), you cannot swap a single tile in place; every string method returns a brand-new string copy.",
+      "syntaxExamples": [
+        {
+          "label": "Quotes & Operators",
+          "code": "s = 'hello'\nprint(s + ' world')  # hello world\nprint('hi' * 3)     # hihihi"
+        },
+        {
+          "label": "Indexing & Slicing",
+          "code": "word = 'hello'\nprint(word[0], word[-1])  # h o\nprint(word[0:4])          # hell\nprint(word[0:5:2])        # hlo"
+        },
+        {
+          "label": "Common String Methods",
+          "code": "msg = '  python  '\nprint(msg.strip().upper())  # PYTHON\nprint('12345'.isdigit())    # True"
+        }
+      ],
+      "code": "word = \"madam\"\nfinal = \"\"\n\nfor i in range(len(word) - 1, -1, -1):\n    final += word[i]\n\nif word == final:\n    print(\"Yes, palindrome\")\nelse:\n    print(\"Not a palindrome\")",
+      "expectedOutput": "Yes, palindrome",
+      "lineByLineExplanation": [
+        { "line": "word = \"madam\"", "explanation": "Stores the target word in a string variable." },
+        { "line": "final = \"\"", "explanation": "Initializes an empty string to build the reversed word." },
+        { "line": "for i in range(len(word) - 1, -1, -1):", "explanation": "Loops backwards from the last valid index (4) down to 0 (since -1 is exclusive)." },
+        { "line": "    final += word[i]", "explanation": "Concatenates each character from right to left into final." },
+        { "line": "if word == final:", "explanation": "Compares the original string with the reversed string for equality." }
+      ],
+      "commonMistakes": [
+        "Trying to mutate a character in place like word[0] = 'x', which raises TypeError: 'str' object does not support item assignment.",
+        "Calling word.upper() without reassigning it (word = word.upper()) and expecting word to change.",
+        "Forgetting that slice end index is exclusive: word[0:4] returns indices 0, 1, 2, 3 ('hell'), not index 4."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c1-t1",
+          "title": "Aadhaar Number Validation (In-Class Exercise)",
+          "prompt": "Write a condition to validate that an Aadhaar string is exactly 12 characters long, contains only digits, and does not start with '0' or '1'.",
+          "solution": "aadhaar = \"234567890123\"\nif len(aadhaar) == 12 and aadhaar.isdigit() and aadhaar[0] not in ['0', '1']:\n    print(\"Valid Aadhaar Number\")\nelse:\n    print(\"Invalid Aadhaar Number\")"
+        },
+        {
+          "id": "c1-t2",
+          "title": "Supplementary Example: Count Vowels in a String",
+          "prompt": "Loop over a string and count how many vowels (a, e, i, o, u) it contains.",
+          "solution": "text = \"Python Programming\"\ncount = 0\nfor ch in text.lower():\n    if ch in \"aeiou\":\n        count += 1\nprint(\"Vowels:\", count)"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c1-q1",
+          "type": "output-prediction",
+          "question": "What is the output of:\nword = \"hello\"\nprint(word[0:5:2])",
+          "options": ["hel", "hlo", "elo", "hl"],
+          "correctIndex": 1,
+          "explanation": "Slicing [0:5:2] starts at index 0 ('h'), steps by 2 to index 2 ('l'), and steps by 2 to index 4 ('o'), producing 'hlo'."
+        },
+        {
+          "id": "c1-q2",
+          "type": "find-the-error",
+          "question": "What happens when you run:\nword = \"hello\"\nword[0] = \"H\"\nprint(word)",
+          "options": [
+            "Prints 'Hello'",
+            "Prints 'hello'",
+            "Raises TypeError: 'str' object does not support item assignment",
+            "Raises IndexError"
+          ],
+          "correctIndex": 2,
+          "explanation": "Strings in Python are immutable. You cannot modify a character at an index in place; doing so raises a TypeError."
+        },
+        {
+          "id": "c1-q3",
+          "type": "mcq",
+          "question": "Which expression checks if the first character of aadhaar is NOT '0' or '1'?",
+          "options": [
+            "aadhaar[0] not in ['0', '1']",
+            "aadhaar[1] != '0'",
+            "aadhaar.isalpha()",
+            "aadhaar[-1] not in '01'"
+          ],
+          "correctIndex": 0,
+          "explanation": "Index 0 is the first character, and 'not in [\"0\", \"1\"]' ensures it is neither '0' nor '1'."
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "number": 2,
+      "classDate": "24-Nov-2026",
+      "title": "Python Lists: Properties, Iteration & Problem Solving",
+      "subtitle": "Ordered & Mutable Sequences, Mixed Types, Slicing & 6 Core Coding Exercises",
+      "simpleExplanation": "A Python list is like a row of numbered train cars ([...]). Each car has an index starting at 0, can hold any type of cargo (numbers, strings, booleans), and unlike strings, you can swap or add cargo anytime because lists are mutable. Think of lists as Python's flexible version of JavaScript arrays.",
+      "syntaxExamples": [
+        {
+          "label": "Mixed Types & Mutability",
+          "code": "li = [10, 20, 30, 'hello', True]\nli[2] = 'hello'\nli.append('WSCube')"
+        },
+        {
+          "label": "Slicing & Iteration",
+          "code": "print(li[2:-1])\nfor v in li:\n    print(v)"
+        }
+      ],
+      "code": "li = [1, 2, 3, 87, 353, 200]\nmax_num = li[0]\nsecond_max = li[0]\n\nfor v in li:\n    if v > max_num:\n        second_max = max_num\n        max_num = v\n    elif v < max_num and v > second_max:\n        second_max = v\n\nprint(\"Max:\", max_num)\nprint(\"Second Max:\", second_max)",
+      "expectedOutput": "Max: 353\nSecond Max: 200",
+      "lineByLineExplanation": [
+        { "line": "max_num = li[0]", "explanation": "Assumes the first element is the largest so far." },
+        { "line": "second_max = li[0]", "explanation": "Initializes second_max to the first element as a baseline." },
+        { "line": "if v > max_num:", "explanation": "When a new maximum is found, demote the old max_num to second_max before updating max_num." },
+        { "line": "elif v < max_num and v > second_max:", "explanation": "Handles the critical edge case where the second largest number appears AFTER the largest number (like 200 after 353)." }
+      ],
+      "commonMistakes": [
+        "Forgetting the elif branch in Second Max — if 200 comes after 353, without elif it would be ignored and second_max would stay 87.",
+        "Writing true/false in lowercase like JavaScript instead of capitalized True/False in Python.",
+        "Assuming li[2:-1] includes the last element; negative end index -1 is still exclusive."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c2-t1",
+          "title": "Remove Duplicates (In-Class Exercise 5)",
+          "prompt": "Given li = [1, 2, 3, 1, 2, 5], build a new list unique with duplicates removed using 'not in'.",
+          "solution": "li = [1, 2, 3, 1, 2, 5]\nunique = []\nfor n in li:\n    if n not in unique:\n        unique.append(n)\nprint(unique)"
+        },
+        {
+          "id": "c2-t2",
+          "title": "Find Common Values (In-Class Exercise 6)",
+          "prompt": "Given two lists a = [10, 20, 30, 40] and b = [30, 40, 50], print the common elements.",
+          "solution": "a = [10, 20, 30, 40]\nb = [30, 40, 50]\ncommon = []\nfor item in a:\n    if item in b and item not in common:\n        common.append(item)\nprint(common)"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c2-q1",
+          "type": "output-prediction",
+          "question": "What is the output of:\nli = [10, 20, 30, \"hello\", True]\nprint(li[2:-1])",
+          "options": ["[30, 'hello', True]", "[30, 'hello']", "[20, 30, 'hello']", "['hello', True]"],
+          "correctIndex": 1,
+          "explanation": "Index 2 is 30 and index -1 is True (exclusive), so slicing stops right before True and returns [30, 'hello']."
+        },
+        {
+          "id": "c2-q2",
+          "type": "mcq",
+          "question": "In the Second Maximum problem, why do we need `elif v < max_num and v > second_max:`?",
+          "options": [
+            "To sort the list automatically",
+            "To catch a second-largest value that appears after the maximum value",
+            "To remove duplicate numbers",
+            "To avoid IndexError"
+          ],
+          "correctIndex": 1,
+          "explanation": "If the largest number appears before the second largest (e.g., [353, 200]), the 'if v > max_num' branch won't trigger for 200, so the elif branch updates second_max."
+        },
+        {
+          "id": "c2-q3",
+          "type": "find-the-error",
+          "question": "Spot the syntax error in this Python list:\nflags = [true, false, \"ok\"]",
+          "options": [
+            "Strings cannot be mixed with booleans",
+            "true and false must be capitalized as True and False",
+            "Lists use curly braces {}",
+            "No error"
+          ],
+          "correctIndex": 1,
+          "explanation": "Python booleans are capitalized: True and False."
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "number": 3,
+      "classDate": "25-Nov-2026",
+      "title": "List Methods, Loop Quizzes & Dictionaries Intro",
+      "subtitle": "append vs extend, pop/remove/sort, sum/min/max, 6 Loop Gotchas & Key-Value Dictionaries",
+      "simpleExplanation": "Today bridges two big ideas: mastering list manipulation methods and avoiding tricky loop bugs, then introducing Dictionaries. A dictionary is like a row of labeled lockers ({'name': 'Rahul'}) — instead of remembering locker number 0 or 1, you open it by its label (key). In interviews, remember: Lists store multiple records, while Dictionaries store details of a single entity.",
+      "syntaxExamples": [
+        {
+          "label": "append vs extend",
+          "code": "a = [1, 2]; a.append([3, 4])  # [1, 2, [3, 4]]\nb = [1, 2]; b.extend([3, 4])  # [1, 2, 3, 4]"
+        },
+        {
+          "label": "Dictionary CRUD",
+          "code": "data = {'name': 'Rahul', 'phone': 9876543210}\ndata['name'] = 'Aman'\ndata['address'] = 'Jaipur'"
+        }
+      ],
+      "code": "data = {\n    \"name\": \"Rahul\",\n    \"phone\": 9876543210,\n    True: \"active\"\n}\n\ndata[\"name\"] = \"Aman\"\ndata[\"address\"] = \"Jaipur\"\n\nfor k in data:\n    print(k, \"->\", data[k])",
+      "expectedOutput": "name -> Aman\nphone -> 9876543210\nTrue -> active\naddress -> Jaipur",
+      "lineByLineExplanation": [
+        { "line": "data = {\"name\": \"Rahul\", ...}", "explanation": "Creates a dictionary with string keys and even a boolean key True." },
+        { "line": "data[\"name\"] = \"Aman\"", "explanation": "Updates the existing 'name' key because dictionaries are mutable." },
+        { "line": "data[\"address\"] = \"Jaipur\"", "explanation": "Adds a brand-new key-value pair since 'address' did not exist." },
+        { "line": "for k in data:", "explanation": "Looping directly over a dictionary iterates over its keys." }
+      ],
+      "commonMistakes": [
+        "Appending to a list while iterating over that same list in a for loop, which causes an infinite loop.",
+        "Using while i in x without defining i first, which raises a NameError.",
+        "Confusing .append([4, 5]) (adds a nested list) with .extend([4, 5]) (adds 4 and 5 individually)."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c3-t1",
+          "title": "Homework: Longest String in a List",
+          "prompt": "Given words = ['python', 'java', 'javascript', 'c', 'sql'], find the string with the maximum length.",
+          "solution": "words = ['python', 'java', 'javascript', 'c', 'sql']\nlongest = words[0]\nfor w in words:\n    if len(w) > len(longest):\n        longest = w\nprint(longest)"
+        },
+        {
+          "id": "c3-t2",
+          "title": "Supplementary Example: Student Marks Total",
+          "prompt": "Use sum(), min(), and max() on marks = [78, 92, 65, 88].",
+          "solution": "marks = [78, 92, 65, 88]\nprint('Total:', sum(marks), 'Min:', min(marks), 'Max:', max(marks))"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c3-q1",
+          "type": "output-prediction",
+          "question": "What is printed?\nx = \"hello\"\nx.upper()\nprint(x)",
+          "options": ["HELLO", "hello", "Hello", "TypeError"],
+          "correctIndex": 1,
+          "explanation": "Strings are immutable. x.upper() returns a new uppercase string, but since it wasn't assigned back to x, x remains 'hello'."
+        },
+        {
+          "id": "c3-q2",
+          "type": "output-prediction",
+          "question": "What happens in:\nx = [1, 2]\nfor i in x:\n    x.append(i)",
+          "options": [
+            "List becomes [1, 2, 1, 2]",
+            "Infinite loop",
+            "Raises ValueError",
+            "List stays [1, 2]"
+          ],
+          "correctIndex": 1,
+          "explanation": "Appending to x during each iteration makes the list grow endlessly, so the for loop never reaches the end."
+        },
+        {
+          "id": "c3-q3",
+          "type": "mcq",
+          "question": "When does the `else` block in a `while ... else:` loop execute?",
+          "options": [
+            "Only when break is called",
+            "When the while condition becomes False normally without break",
+            "On every iteration",
+            "Never"
+          ],
+          "correctIndex": 1,
+          "explanation": "The else block of a while loop runs once when the loop condition turns False normally (without hitting a break statement)."
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "number": 4,
+      "classDate": "26-Nov-2026",
+      "title": "Dictionary .pop(), Tuples, Sets & CLI Product Manager",
+      "subtitle": "Immutable Tuples, Unique Sets & Set Math, and Building a Menu-Driven App",
+      "simpleExplanation": "Today completes our data structures toolkit. A Tuple is like a locked glass display case ((10, 20)): ordered and readable, but unchangeable — great when functions return multiple values safely. A Set is like a VIP guest list ({1, 2, 3}): no duplicates allowed and no fixed order. Finally, we combine a List of Dictionaries inside a while True loop to build a real Product Manager CLI app.",
+      "syntaxExamples": [
+        {
+          "label": "Single-Element Tuple & Unpacking",
+          "code": "t = (5,)       # <class 'tuple'>\na, b = (10, 20)"
+        },
+        {
+          "label": "Empty Set vs Dict & Set Operations",
+          "code": "s = set()      # empty set ({} is a dict!)\nA = {1, 2, 3}; B = {3, 4}\nprint(A | B, A & B, A - B, A ^ B)"
+        }
+      ],
+      "code": "A = {1, 2, 3, 4, 5}\nB = {4, 5, 6, 7, 8}\n\nprint(\"Union:\", A | B)\nprint(\"Intersection:\", A & B)\nprint(\"Difference:\", A - B)\nprint(\"Symmetric Diff:\", A ^ B)",
+      "expectedOutput": "Union: {1, 2, 3, 4, 5, 6, 7, 8}\nIntersection: {4, 5}\nDifference: {1, 2, 3}\nSymmetric Diff: {1, 2, 3, 6, 7, 8}",
+      "lineByLineExplanation": [
+        { "line": "A | B", "explanation": "Union: combines all unique elements from both sets." },
+        { "line": "A & B", "explanation": "Intersection: keeps only elements present in both A and B." },
+        { "line": "A - B", "explanation": "Difference: elements in A that are NOT in B." },
+        { "line": "A ^ B", "explanation": "Symmetric Difference: elements in A or B, excluding elements in both." }
+      ],
+      "commonMistakes": [
+        "Writing {} expecting an empty set — {} creates an empty dict; use set() for an empty set.",
+        "Writing (5) expecting a 1-element tuple — without a trailing comma (5,), Python treats it as an int.",
+        "Calling dict.pop() without a key argument — unlike list.pop(), dict.pop() requires a key and raises TypeError if empty.",
+        "In the Product Manager, forgetting to subtract 1 from the 1-based serial number: li.pop(serial_number - 1)."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c4-t1",
+          "title": "Product Manager Remove Logic (In-Class Mini-Project)",
+          "prompt": "Given li = [{'name': 'Laptop', 'price': '55000'}, {'name': 'Mouse', 'price': '800'}], remove item at 1-based serial_number = 1.",
+          "solution": "li = [{'name': 'Laptop', 'price': '55000'}, {'name': 'Mouse', 'price': '800'}]\nserial_number = 1\nif 1 <= serial_number <= len(li):\n    li.pop(serial_number - 1)\nprint(li)"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c4-q1",
+          "type": "mcq",
+          "question": "What is the type of `x = (5)` in Python?",
+          "options": ["tuple", "int", "list", "set"],
+          "correctIndex": 1,
+          "explanation": "Without a trailing comma, parentheses around a single value are just grouping, so (5) is an int. Use (5,) for a 1-element tuple."
+        },
+        {
+          "id": "c4-q2",
+          "type": "find-the-error",
+          "question": "What happens if you run:\nd = {\"a\": 1, \"b\": 2}\nd.pop()",
+          "options": [
+            "Removes 'b'",
+            "Removes 'a'",
+            "Raises TypeError: pop expected at least 1 argument, got 0",
+            "Returns None"
+          ],
+          "correctIndex": 2,
+          "explanation": "Unlike list.pop(), dict.pop() requires a key argument such as d.pop('b')."
+        },
+        {
+          "id": "c4-q3",
+          "type": "mcq",
+          "question": "How do you create an empty set in Python?",
+          "options": ["{}", "set()", "[]", "()"],
+          "correctIndex": 1,
+          "explanation": "{} creates an empty dictionary. To create an empty set, you must call set()."
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "number": 5,
+      "classDate": "27-Nov-2026",
+      "title": "Built-in Modules (math, time, random) & Rock-Paper-Scissors",
+      "subtitle": "Standard Library Imports, Inclusive vs Exclusive Ranges & 3-Round CLI Game",
+      "simpleExplanation": "Python comes with a built-in toolbox called the Standard Library. Instead of writing square-root math, date parsers, or random number generators from scratch, you simply import modules like math, time, and random. We wrap up the week by building a 3-round Rock-Paper-Scissors game using random.choice() and a for loop.",
+      "syntaxExamples": [
+        {
+          "label": "math, time, random",
+          "code": "import math, time, random\nprint(math.ceil(4.3), math.floor(4.3))  # 5 4\nprint(random.randint(1, 100))           # both 1 and 100 inclusive"
+        }
+      ],
+      "code": "import random\n\nrandom.seed(10)\nuser_point = 0\nbot_point = 0\nchoices = [\"rock\", \"paper\", \"scissor\"]\ndemo_user = [\"rock\", \"paper\", \"scissor\"]\n\nfor r in range(1, 4):\n    user_choice = demo_user[r - 1]\n    bot_choice = random.choice(choices)\n    if user_choice == bot_choice:\n        pass\n    elif (\n        (user_choice == \"rock\" and bot_choice == \"scissor\")\n        or (user_choice == \"scissor\" and bot_choice == \"paper\")\n        or (user_choice == \"paper\" and bot_choice == \"rock\")\n    ):\n        user_point += 1\n    else:\n        bot_point += 1\n\nprint(f\"You: {user_point} | Bot: {bot_point}\")",
+      "expectedOutput": "You: 3 | Bot: 0",
+      "lineByLineExplanation": [
+        { "line": "for r in range(1, 4):", "explanation": "Runs exactly 3 rounds (1, 2, 3) because 4 is exclusive." },
+        { "line": "bot_choice = random.choice(choices)", "explanation": "Picks one random move from ['rock', 'paper', 'scissor']." },
+        { "line": "if user_choice == bot_choice:", "explanation": "Checks for a draw first so neither player gets a point." },
+        { "line": "elif (...):", "explanation": "Checks all 3 winning combinations for the user and increments user_point." }
+      ],
+      "commonMistakes": [
+        "Thinking random.randint(1, 10) excludes 10 — unlike range(1, 10), randint(a, b) is inclusive of BOTH a and b.",
+        "Writing range(1, 3) for 3 rounds — that only runs 2 rounds (1 and 2); use range(1, 4).",
+        "Mismatching spelling between 'scissor' and 'scissors' in the choices list and win conditions."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c5-t1",
+          "title": "Validate a Date String with time.strptime",
+          "prompt": "Parse '23-03-2026' using time.strptime and print the year.",
+          "solution": "import time\ndt = time.strptime('23-03-2026', '%d-%m-%Y')\nprint(dt.tm_year)"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c5-q1",
+          "type": "mcq",
+          "question": "Which range of integers can `random.randint(1, 5)` return?",
+          "options": ["1, 2, 3, 4", "1, 2, 3, 4, 5", "0, 1, 2, 3, 4", "2, 3, 4"],
+          "correctIndex": 1,
+          "explanation": "random.randint(a, b) includes BOTH endpoints a and b."
+        },
+        {
+          "id": "c5-q2",
+          "type": "output-prediction",
+          "question": "What does `math.ceil(4.1)` and `math.floor(4.9)` return?",
+          "options": ["4 and 5", "5 and 4", "4 and 4", "5 and 5"],
+          "correctIndex": 1,
+          "explanation": "math.ceil() always rounds UP to the nearest integer (5), and math.floor() always rounds DOWN (4)."
+        },
+        {
+          "id": "c5-q3",
+          "type": "mcq",
+          "question": "Which module function pauses program execution for a given number of seconds?",
+          "options": ["time.ctime()", "time.sleep(secs)", "time.localtime()", "math.fabs()"],
+          "correctIndex": 1,
+          "explanation": "time.sleep(secs) pauses execution for the specified number of seconds."
+        }
+      ]
+    }
+  ],
+  "finalRevisionTest": [
+    {
+      "id": "final-1",
+      "classRef": "Class 23",
+      "type": "mcq",
+      "question": "Which built-in function lists all methods and attributes available on a string or module?",
+      "options": ["list()", "dir()", "help_all()", "methods()"],
+      "correctIndex": 1,
+      "explanation": "dir(str) or dir(math) returns a list of all available attributes and methods."
+    },
+    {
+      "id": "final-2",
+      "classRef": "Class 23",
+      "type": "output-prediction",
+      "question": "What does `'  hi  '.strip()` return?",
+      "options": ["'hi'", "'  hi'", "'hi  '", "'h i'"],
+      "correctIndex": 0,
+      "explanation": ".strip() removes leading and trailing whitespace while leaving middle spaces untouched."
+    },
+    {
+      "id": "final-3",
+      "classRef": "Class 24",
+      "type": "mcq",
+      "question": "Which operator checks if an element is NOT already in a list when removing duplicates?",
+      "options": ["!in", "not in", "exclude", "notin"],
+      "correctIndex": 1,
+      "explanation": "Python uses the two-word membership operator 'not in' (e.g., if n not in unique:)."
+    },
+    {
+      "id": "final-4",
+      "classRef": "Class 25",
+      "type": "output-prediction",
+      "question": "What is the result of:\nli = [1, 2]\nli.append([3, 4])\nprint(len(li))",
+      "options": ["4", "3", "2", "Error"],
+      "correctIndex": 1,
+      "explanation": ".append([3, 4]) adds the entire list [3, 4] as a single nested element, so len(li) becomes 3."
+    },
+    {
+      "id": "final-5",
+      "classRef": "Class 25",
+      "type": "mcq",
+      "question": "In an interview, how do you distinguish when to use a List vs a Dictionary?",
+      "options": [
+        "List is for numbers; Dict is for strings",
+        "List stores multiple records; Dict stores details of a single entity",
+        "List is immutable; Dict is ordered",
+        "They are identical"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lists hold a collection of multiple records (e.g., many products), while a Dictionary holds key-value details of one entity (e.g., one product's name and price)."
+    },
+    {
+      "id": "final-6",
+      "classRef": "Class 25",
+      "type": "output-prediction",
+      "question": "What is the output of:\ns = 'ab'\nwhile 'a' in s:\n    s = s[1:]\nprint(repr(s))",
+      "options": ["'b'", "''", "'ab'", "Infinite loop"],
+      "correctIndex": 0,
+      "explanation": "s[1:] drops 'a' from the front, leaving 'b'. Then 'a' in 'b' is False, so the loop terminates and prints 'b'."
+    },
+    {
+      "id": "final-7",
+      "classRef": "Class 26",
+      "type": "mcq",
+      "question": "Which of the following is TRUE about Python tuples?",
+      "options": [
+        "They are mutable",
+        "They are unordered",
+        "They are immutable and can be used as dictionary keys if elements are immutable",
+        "They have .append() and .remove() methods"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tuples are ordered, immutable, and hashable (when their elements are immutable), and only have .count() and .index()."
+    },
+    {
+      "id": "final-8",
+      "classRef": "Class 26",
+      "type": "output-prediction",
+      "question": "Given A = {1, 2, 3} and B = {3, 4, 5}, what is `A ^ B`?",
+      "options": ["{3}", "{1, 2, 3, 4, 5}", "{1, 2, 4, 5}", "{1, 2}"],
+      "correctIndex": 2,
+      "explanation": "A ^ B is symmetric difference: elements in A or B, but not in both (so 3 is excluded)."
+    },
+    {
+      "id": "final-9",
+      "classRef": "Class 26",
+      "type": "mcq",
+      "question": "In the Product Manager project, why do we pass `serial_number - 1` to `li.pop()`?",
+      "options": [
+        "Because pop() only accepts negative numbers",
+        "Because users see 1-based serial numbers while Python lists are 0-indexed",
+        "To remove two items at once",
+        "To avoid KeyError"
+      ],
+      "correctIndex": 1,
+      "explanation": "The View menu displays i + 1 (1, 2, 3...), so subtracting 1 converts the user's serial number back to the 0-based list index."
+    },
+    {
+      "id": "final-10",
+      "classRef": "Class 27",
+      "type": "output-prediction",
+      "question": "What does `round(random.uniform(20, 100), 2)` produce?",
+      "options": [
+        "An integer between 20 and 100",
+        "A floating-point number between 20 and 100 rounded to 2 decimal places",
+        "A string",
+        "A tuple of 2 numbers"
+      ],
+      "correctIndex": 1,
+      "explanation": "random.uniform(20, 100) generates a float in [20, 100], and round(..., 2) formats it to 2 decimal places."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:03,956
+Namaste and welcome to Python Learning Studio!
+
+2
+00:00:03,906 --> 00:00:15,403
+In our WSB-215 Cohort-09 journey, we have already mastered variables, conditions, loops, and nested loop patterns.
+
+3
+00:00:15,403 --> 00:00:24,023
+Today, we take a massive leap forward into the heart of Python programming: Data Structures and Built-in Modules.
+
+4
+00:00:24,023 --> 00:00:34,596
+Over the next five chapters, we are going to cover everything from Class 23 through Class 27 in a crystal-clear, beginner-first way.
+
+5
+00:00:34,596 --> 00:00:41,250
+Think of data structures as different types of containers in a kitchen or a warehouse.
+
+6
+00:00:41,250 --> 00:00:51,445
+You wouldn't store water in a paper bag, and you wouldn't store a single phone number the same way you store an entire catalog of products.
+
+7
+00:00:51,445 --> 00:01:10,651
+That is why Python gives us five core data structures: Strings for text, Lists for ordered and changeable collections, Dictionaries for labeled key-value records, Tuples for locked and unchangeable data, and Sets for unique collections without duplicates.
+
+8
+00:01:10,651 --> 00:01:27,500
+By the end of this masterclass, you won't just memorize syntax — you will solve classic coding problems like Palindrome checks, Aadhaar number validation, finding the second-largest number in a list, and predicting tricky loop outputs.
+
+9
+00:01:27,500 --> 00:01:42,135
+Even better, we will build two complete command-line mini-projects together: a Menu-Driven Product Manager using a list of dictionaries, and a three-round Rock-Paper-Scissors game powered by Python's random module.
+
+10
+00:01:42,135 --> 00:01:53,671
+Every single line of code we show is verified in Python 3, and we will highlight the exact mistakes beginners make in interviews and real projects.
+
+11
+00:01:53,671 --> 00:02:01,614
+Grab a notebook, keep your focus sharp, and let's dive right into Chapter 1: Python Strings!
+

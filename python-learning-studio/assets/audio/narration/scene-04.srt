@@ -1,0 +1,56 @@
+1
+00:00:00,100 --> 00:00:06,521
+Let's put our string skills into action with two classic Class 23 problems!
+
+2
+00:00:06,471 --> 00:00:09,270
+First, the Palindrome Check.
+
+3
+00:00:09,270 --> 00:00:17,187
+A palindrome is a word like 'madam' or 'racecar' that reads the exact same forwards and backwards.
+
+4
+00:00:17,187 --> 00:00:20,546
+How do we reverse a string using a loop?
+
+5
+00:00:20,546 --> 00:00:35,807
+We start a backwards range loop at len(word) - 1, which is the last valid index, stop at -1 (exclusive, so index 0 is included), and step by -1.
+
+6
+00:00:35,807 --> 00:00:42,786
+Inside the loop, we append each character word[i] to an empty string called final.
+
+7
+00:00:42,786 --> 00:00:49,296
+After the loop finishes, we simply compare word == final.
+
+8
+00:00:49,296 --> 00:00:55,546
+If they match, we print 'Yes, palindrome'; otherwise, 'Not a palindrome'.
+
+9
+00:00:55,546 --> 00:00:59,895
+Second, let's build our Aadhaar Number Validator.
+
+10
+00:00:59,895 --> 00:01:13,320
+In India, a valid Aadhaar number has three strict rules: first, it must be exactly 12 characters long, checked with len(aadhaar) == 12.
+
+11
+00:01:13,320 --> 00:01:19,375
+Second, it must contain only digits, checked with aadhaar.isdigit().
+
+12
+00:01:19,375 --> 00:01:29,401
+Third, a real Aadhaar number never starts with '0' or '1', so we check aadhaar[0] not in ['0', '1'].
+
+13
+00:01:29,401 --> 00:01:35,169
+Combining all three with 'and' gives us a clean, rock-solid validator.
+
+14
+00:01:35,169 --> 00:01:46,588
+Notice how combining indexing, len(), .isdigit(), and the 'not in' operator solves a real-world validation problem in just three lines of Python!
+

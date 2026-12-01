@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:08,096
+Moving to Class 25, let's explore Python's built-in List Methods and Aggregation Functions.
+
+2
+00:00:08,046 --> 00:00:21,992
+First, adding elements: .append(val) adds a single item to the end — notice that if you pass a list like [40, 50] to .append(), it adds it as a nested list!
+
+3
+00:00:21,992 --> 00:00:28,554
+If you want to add each item individually, use .extend([40, 50]).
+
+4
+00:00:28,554 --> 00:00:38,281
+And to insert at a specific position, use .insert(index, val), which shifts existing items to the right.
+
+5
+00:00:38,281 --> 00:00:45,833
+Next, removing elements: .remove(val) deletes the first occurrence of that value.
+
+6
+00:00:45,833 --> 00:00:56,158
+.pop() removes and returns the last element, while .pop(index) removes and returns the item at that index.
+
+7
+00:00:56,158 --> 00:01:01,041
+Need to wipe the list clean? .clear() empties it to [].
+
+8
+00:01:01,041 --> 00:01:19,986
+For organizing data: .count(val) tells you how many times a value appears, .sort() sorts in ascending order in place, .sort(reverse=True) sorts descending, and .reverse() flips the current order in place.
+
+9
+00:01:19,986 --> 00:01:30,625
+Finally, Python gives us three built-in aggregation functions — aggregation simply means reducing many values down to one summary value.
+
+10
+00:01:30,625 --> 00:01:35,611
+Those are sum(li), min(li), and max(li).
+
+11
+00:01:35,611 --> 00:01:46,874
+Remember, methods like .sort() and .reverse() modify the list directly and return None, so don't write li = li.sort()!
+

@@ -1,0 +1,135 @@
+# Class 23-Nov-2026 — Python Strings & String Methods
+
+**Course:** WSB-215 Full Stack Development Cohort-09  
+**Module:** Milestone 07 | Programming with Python — Week 1 Module 13  
+**Video:** `GMT20261123-114742_Recording_1920x1080 (1)` (43:39)
+
+---
+
+## 1. Introduction to Data Structures & Strings
+- After covering loops and nested loops (patterns), the course moves into **data structures** (`string`, `list`, `tuple`, `set`, `dictionary`).
+- A **string** is a sequence of characters stored in a specific order.
+- **Ways to define a string:**
+  - Single quotes: `'hello'`
+  - Double quotes: `"hello"`
+  - Triple quotes: `'''hello'''` or `"""hello"""`
+
+---
+
+## 2. Core Properties & Behaviors of Strings
+
+### A. Concatenation (`+`) & Multiplication (`*`)
+- **Concatenation (`+`):** Joins two strings together.
+- **Multiplication (`*`):** Multiplying a string by an integer repeats and joins it that many times (e.g., `"hi" * 3` → `"hihihi"`).
+
+### B. Ordered & Indexing
+- Strings are **ordered** — every character has a fixed index starting from `0`.
+- **Positive Indexing:** Starts at `0` from the left (`word[0]` gives the first character).
+- **Negative Indexing:** Starts at `-1` from the right (`word[-1]` gives the last character, `word[-2]` the second-to-last, etc.).
+
+```python
+word = "hello"
+print(word[0])   # 'h'
+print(word[2])   # 'l'
+print(word[-1])  # 'o'
+print(word[-2])  # 'l'
+```
+
+### C. Slicing
+- **Slicing** extracts a portion (substring) of a string using indices without modifying the original string.
+- **Syntax:** `word[start : end : step]` (works like `range(start, end, step)`).
+  - `start`: starting index (inclusive).
+  - `end`: stopping index (exclusive — goes up to `end - 1`).
+  - `step`: optional skip/increment (defaults to `1`).
+
+```python
+word = "hello"
+print(word[0:4])    # 'hell' (indices 0, 1, 2, 3)
+print(word[0:5])    # 'hello'
+print(word[0:5:2])  # 'hlo' (skips every other character)
+```
+
+### D. Immutability
+- Strings are **immutable** — once created, you cannot change individual characters in place.
+- Trying to reassign an index (e.g., `word[0] = "x"`) raises a `TypeError`:
+  > `TypeError: 'str' object does not support item assignment`
+
+### E. Iterability (Looping Over Strings)
+- **`len(word)`** returns the number of characters in the string.
+- **1. Index-based loop (using `range`):** Useful when you need both the index and the character.
+  ```python
+  for i in range(len(word)):
+      print(i, word[i])
+  ```
+- **2. Direct iteration:** Loops directly over each character.
+  ```python
+  for ch in word:
+      print(ch)
+  ```
+
+---
+
+## 3. Practice Problem: Palindrome Check
+To check whether a string is a palindrome (reads the same forwards and backwards):
+1. Reverse the string using a backwards `range` loop:
+   - Start at `len(word) - 1` (last valid index).
+   - Stop at `-1` (exclusive, so `0` is included).
+   - Step by `-1`.
+2. Append each character to a `final` string variable.
+3. Compare `word == final`.
+
+```python
+word = "madam"
+final = ""
+
+for i in range(len(word) - 1, -1, -1):
+    final += word[i]
+
+if word == final:
+    print("Yes, palindrome")
+else:
+    print("Not a palindrome")
+```
+
+---
+
+## 4. String Methods
+Because strings are **immutable**, string methods **return a new copy** and do not modify the original string.
+
+### Case Conversion Methods
+| Method | Behavior |
+| :--- | :--- |
+| `.upper()` | Converts all characters to uppercase |
+| `.lower()` | Converts all characters to lowercase |
+| `.title()` | Capitalizes the first letter of every word |
+| `.capitalize()` | Capitalizes only the first letter of the string |
+| `.swapcase()` | Converts uppercase to lowercase and lowercase to uppercase |
+
+### Whitespace & Replacement
+| Method | Behavior |
+| :--- | :--- |
+| `.strip()` | Removes leading and trailing spaces (keeps middle spaces unchanged) |
+| `.replace(old, new)` | Replaces occurrences of `old` with `new` |
+
+### Searching
+| Method | Behavior |
+| :--- | :--- |
+| `.index(sub)` | Returns the index of the first occurrence of `sub` |
+
+### Validation / Check Methods (Return `True` or `False`)
+| Method | Behavior |
+| :--- | :--- |
+| `.isalpha()` | `True` if all characters are alphabets (spaces/digits make it `False`) |
+| `.isdigit()` | `True` if all characters are digits (spaces make it `False`) |
+| `.isupper()` | `True` if all cased characters are uppercase |
+
+### Discovering All Methods
+- Use `dir(str)` (or `dir(word)`) to list all available methods on strings instead of memorizing them.
+
+---
+
+## 5. In-Class Exercise: Aadhaar Number Validation
+Validate a user-entered Aadhaar number using string properties and methods:
+- Must be **exactly 12 characters** long (`len(aadhaar) == 12`).
+- Must contain **only digits** (`aadhaar.isdigit()`).
+- First digit (`aadhaar[0]`) **must not** be `'0'` or `'1'` (checked using the `not in` membership operator, e.g., `aadhaar[0] not in ['0', '1']` or `aadhaar[0] not in "01"`).

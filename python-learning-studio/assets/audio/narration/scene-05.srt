@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:03,865
+Welcome to Class 24: Python Lists!
+
+2
+00:00:03,815 --> 00:00:22,604
+If you have used JavaScript before, a Python list is similar to a JS array, though internally Python lists are super flexible and can hold mixed data types in the same variable — numbers, strings, and booleans together inside square brackets.
+
+3
+00:00:22,604 --> 00:00:30,546
+Just watch out for one syntax detail: in Python, True and False are always capitalized!
+
+4
+00:00:30,546 --> 00:00:35,039
+Think of a list like a row of numbered train cars.
+
+5
+00:00:35,039 --> 00:00:45,299
+Just like strings, lists are ordered, so positive indexing starts at 0 and negative indexing starts at -1.
+
+6
+00:00:45,299 --> 00:00:56,888
+Slicing works identically too: li[2:-1] starts at index 2 and stops right before the last element because -1 is exclusive.
+
+7
+00:00:56,888 --> 00:01:03,320
+Now here is the big difference between strings and lists: lists are mutable!
+
+8
+00:01:03,320 --> 00:01:11,367
+You can open any train car and replace its cargo directly, like li[2] = 'hello'.
+
+9
+00:01:11,367 --> 00:01:21,875
+You can also add a new item to the end of the list using li.append('WSCube'), which works just like .push() in JavaScript.
+
+10
+00:01:21,875 --> 00:01:25,013
+Finally, lists are iterable.
+
+11
+00:01:25,013 --> 00:01:38,164
+You can loop directly over values with 'for v in li:', or loop with indices using 'for i in range(len(li)):' whenever you need both the position and the value.
+
