@@ -38,6 +38,16 @@ export function VideoPlayerView({
   const [activeSceneIdx, setActiveSceneIdx] = useState(0);
   const [searchQuery, setSearchQuery] = useState('');
   const [videoError, setVideoError] = useState(false);
+  const [videoSource, setVideoSource] = useState<'masterclass' | string>('masterclass');
+
+  const activeVideoSrc =
+    videoSource === 'masterclass'
+      ? '/video/backend-masterclass-1080p.mp4'
+      : `/video/chapters/${videoSource}.mp4`;
+  const activeVttSrc =
+    videoSource === 'masterclass'
+      ? '/video/backend-masterclass.vtt'
+      : `/video/chapters/${videoSource}.vtt`;
 
   useEffect(() => {
     const vid = videoRef.current;
@@ -171,8 +181,9 @@ export function VideoPlayerView({
             </div>
           ) : (
             <video
+              key={activeVideoSrc}
               ref={videoRef}
-              src="/video/backend-masterclass-1080p.mp4"
+              src={activeVideoSrc}
               onLoadedMetadata={handleLoadedMetadata}
               onTimeUpdate={handleTimeUpdate}
               onPlay={() => setIsPlaying(true)}
@@ -183,7 +194,7 @@ export function VideoPlayerView({
             >
               <track
                 kind="captions"
-                src="/video/backend-masterclass.vtt"
+                src={activeVttSrc}
                 srcLang="en"
                 label="English"
                 default
@@ -202,6 +213,50 @@ export function VideoPlayerView({
               gap: 10,
             }}
           >
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 8,
+                flexWrap: 'wrap',
+              }}
+            >
+              <label
+                htmlFor="backend-video-select"
+                style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}
+              >
+                Video Mode:
+              </label>
+              <select
+                id="backend-video-select"
+                value={videoSource}
+                onChange={(e) => {
+                  setVideoSource(e.target.value);
+                  setVideoError(false);
+                  setIsPlaying(false);
+                  if (e.target.value !== 'masterclass') {
+                    const idx = scenes.findIndex((s) => s.id === e.target.value);
+                    if (idx >= 0) setActiveSceneIdx(idx);
+                  }
+                }}
+                style={{
+                  padding: '5px 10px',
+                  borderRadius: 6,
+                  border: '1px solid var(--border-subtle)',
+                  background: 'var(--bg-elevated)',
+                  color: 'var(--text-primary)',
+                  fontSize: '0.82rem',
+                  fontWeight: 600,
+                }}
+              >
+                <option value="masterclass">Full Masterclass (All 17 Chapters)</option>
+                {scenes.map((s) => (
+                  <option key={s.id} value={s.id}>
+                    Separate Video {String(s.number).padStart(2, '0')}: {s.title}
+                  </option>
+                ))}
+              </select>
+            </div>
             <input
               type="range"
               aria-label="Seek video"
