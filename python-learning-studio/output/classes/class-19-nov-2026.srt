@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:05,115
+Welcome to Class 19-Nov-2026!
+
+2
+00:00:05,065 --> 00:00:10,507
+Today we master repetition with Python's two loops: 'for' and 'while'.
+
+3
+00:00:10,507 --> 00:00:21,028
+Use a 'for' loop when you know how many times to repeat or are iterating over a sequence, powered by range(start, stop, step).
+
+4
+00:00:21,028 --> 00:00:36,483
+Remember that range(10) starts at 0 and stops at 9 (one step before stop), and a negative step like range(5, 0, -1) counts backwards from 5 down to 1.
+
+5
+00:00:36,483 --> 00:00:49,283
+Use a 'while' loop when repeating as long as a condition stays True — and remember Python has no ++ operator, so always write count += 1!
+
+6
+00:00:49,283 --> 00:00:58,463
+Using a while loop, we built a Factorial calculator by multiplying fact *= count from 1 up to num.
+
+7
+00:00:58,463 --> 00:01:07,187
+Next, we learned 'break' (stops the loop immediately) and 'continue' (skips the rest of the current iteration).
+
+8
+00:01:07,187 --> 00:01:18,203
+Watch out for a classic while-loop trap: if you put 'continue' BEFORE count += 1, the counter never increments and your loop runs forever!
+
+9
+00:01:18,203 --> 00:01:33,385
+Finally, Python lets you attach an 'else:' block to both for and while loops — that else block runs ONLY if the loop finishes normally without hitting break, which makes checking Prime Numbers super clean!

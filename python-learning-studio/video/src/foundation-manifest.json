@@ -1,0 +1,306 @@
+{
+  "collectionTitle": "Module 13 Foundation Classes (16–20 Nov 2026)",
+  "fps": 30,
+  "classes": [
+    {
+      "id": "class-16-nov-2026",
+      "number": 1,
+      "title": "Python Setup, Data Types, Type Conversion & input()",
+      "audioFile": "audio/foundation/class-16-nov-2026.mp3",
+      "audioDurationSec": 110.832,
+      "durationFrames": 3361,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 11625,
+          "text": "Namaste and welcome to Class 16-Nov-2026 — the very first Python session of WSB-215 Cohort-09!"
+        },
+        {
+          "startMs": 11575,
+          "endMs": 21145,
+          "text": "Today we discover why Python is used across Data Analytics, Data Science, AI model training, and Web Backends."
+        },
+        {
+          "startMs": 21145,
+          "endMs": 36263,
+          "text": "After installing Python with 'Add python.exe to PATH' and verifying 'python --version', we set up VS Code with the Python and Python Debugger extensions and create our first dot-py file."
+        },
+        {
+          "startMs": 36263,
+          "endMs": 42513,
+          "text": "Our first built-in function is print(), which displays output in the terminal."
+        },
+        {
+          "startMs": 42513,
+          "endMs": 54530,
+          "text": "Remember Python's golden rule of syntax: instead of curly braces, Python uses indentation to define blocks — stray leading spaces raise an IndentationError!"
+        },
+        {
+          "startMs": 54530,
+          "endMs": 70898,
+          "text": "Next we explore core data types: numbers (int and float), strings (defined with single, double, or triple quotes for multi-line text), and booleans (capitalized True as 1 and False as 0)."
+        },
+        {
+          "startMs": 70898,
+          "endMs": 80846,
+          "text": "Unlike JavaScript, adding a string and a number with plus raises a TypeError, though multiplying a string by an integer repeats it!"
+        },
+        {
+          "startMs": 80846,
+          "endMs": 88723,
+          "text": "Use type() to inspect any value, and use int(), str(), and bool() to convert types."
+        },
+        {
+          "startMs": 88723,
+          "endMs": 97798,
+          "text": "Remember that 0 and empty string '' are falsy, while any non-zero number or non-empty string converts to True."
+        },
+        {
+          "startMs": 97798,
+          "endMs": 110768,
+          "text": "Finally, input() lets us read user input — and because input() always returns a string, we wrap it in int(input()) to build a working two-number calculator!"
+        }
+      ]
+    },
+    {
+      "id": "class-17-nov-2026",
+      "number": 2,
+      "title": "Python Operators: Arithmetic, Relational, Logical & Membership",
+      "audioFile": "audio/foundation/class-17-nov-2026.mp3",
+      "audioDurationSec": 114.264,
+      "durationFrames": 3464,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 5128,
+          "text": "Welcome to Class 17-Nov-2026!"
+        },
+        {
+          "startMs": 5078,
+          "endMs": 10078,
+          "text": "Today we master all five operator families in Python."
+        },
+        {
+          "startMs": 10078,
+          "endMs": 34908,
+          "text": "First, Arithmetic operators: alongside plus, minus, multiply, and float division (/), Python gives us floor division (//) which rounds down to the nearest integer (so 20 // 3 is 6), modulus (%) for remainder, and double-star (**) for powers (so 2 ** 3 is 8)."
+        },
+        {
+          "startMs": 34908,
+          "endMs": 45729,
+          "text": "Second, Assignment operators like +=, -=, *=, and //= update a variable in place."
+        },
+        {
+          "startMs": 45729,
+          "endMs": 54869,
+          "text": "Third, Relational or Comparison operators: ==, !=, >, <, >=, and <=."
+        },
+        {
+          "startMs": 54869,
+          "endMs": 66119,
+          "text": "Watch out for a huge difference from JavaScript: in Python, 10 == '10' is False because Python checks both value and type!"
+        },
+        {
+          "startMs": 66119,
+          "endMs": 75299,
+          "text": "The only special case is True == 1 and False == 0, which are True."
+        },
+        {
+          "startMs": 75299,
+          "endMs": 90429,
+          "text": "And when comparing strings with < or >, Python compares character-by-character using ASCII values via ord() — so 'a' (97) is greater than 'Z' (90) — not by string length!"
+        },
+        {
+          "startMs": 90429,
+          "endMs": 102812,
+          "text": "Fourth, Logical operators use plain English words: 'and' requires all conditions True, 'or' requires at least one True, and 'not' flips True to False."
+        },
+        {
+          "startMs": 102812,
+          "endMs": 114205,
+          "text": "Fifth, Membership operators 'in' and 'not in' check if a substring or element exists (case-sensitively), just like .includes() in JavaScript!"
+        }
+      ]
+    },
+    {
+      "id": "class-18-nov-2026",
+      "number": 3,
+      "title": "Conditional Statements: if, elif, else, Nested if & pass",
+      "audioFile": "audio/foundation/class-18-nov-2026.mp3",
+      "audioDurationSec": 93.024,
+      "durationFrames": 2827,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4958,
+          "text": "Welcome to Class 18-Nov-2026!"
+        },
+        {
+          "startMs": 4908,
+          "endMs": 9661,
+          "text": "Today we control program flow using Conditional Statements."
+        },
+        {
+          "startMs": 9661,
+          "endMs": 22578,
+          "text": "Instead of JavaScript's curly braces and 'else if', Python uses 'if', 'elif', and 'else' with a colon at the end of the condition line and consistent indentation below it."
+        },
+        {
+          "startMs": 22578,
+          "endMs": 35078,
+          "text": "When we check user login credentials, remember to keep the stored password as a string if you are comparing it directly with input(), because input() returns a string."
+        },
+        {
+          "startMs": 35078,
+          "endMs": 45651,
+          "text": "With if-elif-else chains, we can classify temperature into Hot (>= 45), Moderate (>= 25), or Cold."
+        },
+        {
+          "startMs": 45651,
+          "endMs": 57708,
+          "text": "We also use Nested if statements — placing an inner if/else check inside an outer if block — such as verifying email first and password second."
+        },
+        {
+          "startMs": 57708,
+          "endMs": 61588,
+          "text": "Need to leave an if block empty temporarily?"
+        },
+        {
+          "startMs": 61588,
+          "endMs": 63893,
+          "text": "Use the 'pass' keyword!"
+        },
+        {
+          "startMs": 63893,
+          "endMs": 73203,
+          "text": "Never confuse 'pass' with 'continue': 'pass' is an empty-block placeholder, while 'continue' only works inside loops."
+        },
+        {
+          "startMs": 73203,
+          "endMs": 92968,
+          "text": "Finally, we applied conditionals to four class exercises: a 5-subject marks percentage and grade calculator (validating 0 to 100), finding the greatest of three numbers, validating website URLs with 'in' and 'not in', and a CLI calculator!"
+        }
+      ]
+    },
+    {
+      "id": "class-19-nov-2026",
+      "number": 4,
+      "title": "Loops (for, range, while), break/continue & Prime Check",
+      "audioFile": "audio/foundation/class-19-nov-2026.mp3",
+      "audioDurationSec": 93.456,
+      "durationFrames": 2840,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 5115,
+          "text": "Welcome to Class 19-Nov-2026!"
+        },
+        {
+          "startMs": 5065,
+          "endMs": 10507,
+          "text": "Today we master repetition with Python's two loops: 'for' and 'while'."
+        },
+        {
+          "startMs": 10507,
+          "endMs": 21028,
+          "text": "Use a 'for' loop when you know how many times to repeat or are iterating over a sequence, powered by range(start, stop, step)."
+        },
+        {
+          "startMs": 21028,
+          "endMs": 36483,
+          "text": "Remember that range(10) starts at 0 and stops at 9 (one step before stop), and a negative step like range(5, 0, -1) counts backwards from 5 down to 1."
+        },
+        {
+          "startMs": 36483,
+          "endMs": 49283,
+          "text": "Use a 'while' loop when repeating as long as a condition stays True — and remember Python has no ++ operator, so always write count += 1!"
+        },
+        {
+          "startMs": 49283,
+          "endMs": 58463,
+          "text": "Using a while loop, we built a Factorial calculator by multiplying fact *= count from 1 up to num."
+        },
+        {
+          "startMs": 58463,
+          "endMs": 67187,
+          "text": "Next, we learned 'break' (stops the loop immediately) and 'continue' (skips the rest of the current iteration)."
+        },
+        {
+          "startMs": 67187,
+          "endMs": 78203,
+          "text": "Watch out for a classic while-loop trap: if you put 'continue' BEFORE count += 1, the counter never increments and your loop runs forever!"
+        },
+        {
+          "startMs": 78203,
+          "endMs": 93385,
+          "text": "Finally, Python lets you attach an 'else:' block to both for and while loops — that else block runs ONLY if the loop finishes normally without hitting break, which makes checking Prime Numbers super clean!"
+        }
+      ]
+    },
+    {
+      "id": "class-20-nov-2026",
+      "number": 5,
+      "title": "3-Attempt Login (while...else), Nested Loops & Star Patterns",
+      "audioFile": "audio/foundation/class-20-nov-2026.mp3",
+      "audioDurationSec": 90.744,
+      "durationFrames": 2758,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4932,
+          "text": "Welcome to Class 20-Nov-2026!"
+        },
+        {
+          "startMs": 4882,
+          "endMs": 12304,
+          "text": "Today we combine while...else and nested loops to build real logic and visual star patterns."
+        },
+        {
+          "startMs": 12304,
+          "endMs": 21041,
+          "text": "First, our 3-Attempt Login System: we set attempts = 3 and loop 'while attempts > 0:'."
+        },
+        {
+          "startMs": 21041,
+          "endMs": 26523,
+          "text": "If the password matches, we print 'Login successfully' and break."
+        },
+        {
+          "startMs": 26523,
+          "endMs": 32994,
+          "text": "Otherwise, we subtract attempts -= 1 and show remaining attempts."
+        },
+        {
+          "startMs": 32994,
+          "endMs": 41588,
+          "text": "If all 3 attempts fail without a break, the loop's else block automatically runs and prints 'Account disabled'!"
+        },
+        {
+          "startMs": 41588,
+          "endMs": 50091,
+          "text": "Next, we explore Nested Loops — placing an inner loop (columns) inside an outer loop (rows)."
+        },
+        {
+          "startMs": 50091,
+          "endMs": 54921,
+          "text": "By default, print() moves to a new line every time."
+        },
+        {
+          "startMs": 54921,
+          "endMs": 64453,
+          "text": "Passing end=' ' keeps stars on the same row, and a bare print() at the end of the inner loop jumps to the next line."
+        },
+        {
+          "startMs": 64453,
+          "endMs": 90677,
+          "text": "Using this technique, we built five classic patterns: a Rectangle, a Half Pyramid where columns depend on the current row r, a Right-Aligned Triangle using a third loop for (rows - r) spaces, a Centered Pyramid using (2 * r - 1) stars per row, and a Hollow Square using 'if r in (1, 4) or c in (1, 4):'!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:05,128
+Welcome to Class 17-Nov-2026!
+
+2
+00:00:05,078 --> 00:00:10,078
+Today we master all five operator families in Python.
+
+3
+00:00:10,078 --> 00:00:34,908
+First, Arithmetic operators: alongside plus, minus, multiply, and float division (/), Python gives us floor division (//) which rounds down to the nearest integer (so 20 // 3 is 6), modulus (%) for remainder, and double-star (**) for powers (so 2 ** 3 is 8).
+
+4
+00:00:34,908 --> 00:00:45,729
+Second, Assignment operators like +=, -=, *=, and //= update a variable in place.
+
+5
+00:00:45,729 --> 00:00:54,869
+Third, Relational or Comparison operators: ==, !=, >, <, >=, and <=.
+
+6
+00:00:54,869 --> 00:01:06,119
+Watch out for a huge difference from JavaScript: in Python, 10 == '10' is False because Python checks both value and type!
+
+7
+00:01:06,119 --> 00:01:15,299
+The only special case is True == 1 and False == 0, which are True.
+
+8
+00:01:15,299 --> 00:01:30,429
+And when comparing strings with < or >, Python compares character-by-character using ASCII values via ord() — so 'a' (97) is greater than 'Z' (90) — not by string length!
+
+9
+00:01:30,429 --> 00:01:42,812
+Fourth, Logical operators use plain English words: 'and' requires all conditions True, 'or' requires at least one True, and 'not' flips True to False.
+
+10
+00:01:42,812 --> 00:01:54,205
+Fifth, Membership operators 'in' and 'not in' check if a substring or element exists (case-sensitively), just like .includes() in JavaScript!

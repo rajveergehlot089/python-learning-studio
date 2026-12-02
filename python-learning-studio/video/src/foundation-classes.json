@@ -1,0 +1,80 @@
+{
+  "collectionTitle": "Module 13 Foundation Classes (16–20 Nov 2026)",
+  "classes": [
+    {
+      "id": "class-16-nov-2026",
+      "number": 1,
+      "title": "Python Setup, Data Types, Type Conversion & input()",
+      "classRef": "Class 16-Nov-2026",
+      "narration": "Namaste and welcome to Class 16-Nov-2026 — the very first Python session of WSB-215 Cohort-09! Today we discover why Python is used across Data Analytics, Data Science, AI model training, and Web Backends. After installing Python with 'Add python.exe to PATH' and verifying 'python --version', we set up VS Code with the Python and Python Debugger extensions and create our first dot-py file. Our first built-in function is print(), which displays output in the terminal. Remember Python's golden rule of syntax: instead of curly braces, Python uses indentation to define blocks — stray leading spaces raise an IndentationError! Next we explore core data types: numbers (int and float), strings (defined with single, double, or triple quotes for multi-line text), and booleans (capitalized True as 1 and False as 0). Unlike JavaScript, adding a string and a number with plus raises a TypeError, though multiplying a string by an integer repeats it! Use type() to inspect any value, and use int(), str(), and bool() to convert types. Remember that 0 and empty string '' are falsy, while any non-zero number or non-empty string converts to True. Finally, input() lets us read user input — and because input() always returns a string, we wrap it in int(input()) to build a working two-number calculator!",
+      "codeSnippet": "print(\"hi\" + \" there\", \"|\", \"hi\" * 3)\nprint(type(\"24\"), type(24), type(True))\nprint(int(\"24\") + 6, int(True), int(False))\nprint(bool(0), bool(\"\"), bool(-5), bool(\"False\"))\n\nnum1, num2 = 12, 8\nprint(\"Sum:\", num1 + num2)",
+      "expectedOutput": "hi there | hihihi\n<class 'str'> <class 'int'> <class 'bool'>\n30 1 0\nFalse False True True\nSum: 20",
+      "keyTakeaways": [
+        "Python uses indentation instead of {} to define code blocks.",
+        "Booleans are capitalized (True=1, False=0); 0 and '' are falsy.",
+        "input() always returns a string — wrap with int() for math."
+      ],
+      "commonMistake": "Adding a string and an integer directly ('24' + 6) like JavaScript — Python raises TypeError instead of concatenating."
+    },
+    {
+      "id": "class-17-nov-2026",
+      "number": 2,
+      "title": "Python Operators: Arithmetic, Relational, Logical & Membership",
+      "classRef": "Class 17-Nov-2026",
+      "narration": "Welcome to Class 17-Nov-2026! Today we master all five operator families in Python. First, Arithmetic operators: alongside plus, minus, multiply, and float division (/), Python gives us floor division (//) which rounds down to the nearest integer (so 20 // 3 is 6), modulus (%) for remainder, and double-star (**) for powers (so 2 ** 3 is 8). Second, Assignment operators like +=, -=, *=, and //= update a variable in place. Third, Relational or Comparison operators: ==, !=, >, <, >=, and <=. Watch out for a huge difference from JavaScript: in Python, 10 == '10' is False because Python checks both value and type! The only special case is True == 1 and False == 0, which are True. And when comparing strings with < or >, Python compares character-by-character using ASCII values via ord() — so 'a' (97) is greater than 'Z' (90) — not by string length! Fourth, Logical operators use plain English words: 'and' requires all conditions True, 'or' requires at least one True, and 'not' flips True to False. Fifth, Membership operators 'in' and 'not in' check if a substring or element exists (case-sensitively), just like .includes() in JavaScript!",
+      "codeSnippet": "print(10 + 3, 20 // 3, 10 % 3, 2 ** 3)\nprint(10 == \"10\", True == 1, ord(\"a\"), ord(\"Z\"))\n\nage, voter_id = 18, False\nprint(\"and:\", age >= 18 and voter_id, \"| or:\", age >= 18 or voter_id)\nprint(\"in:\", \"e\" in \"Hello\", \"| 'O':\", \"O\" in \"Hello\")",
+      "expectedOutput": "13 6 1 8\nFalse True 97 90\nand: False | or: True\nin: True | 'O': False",
+      "keyTakeaways": [
+        "Floor division // rounds down; ** computes exponents.",
+        "== checks both value and type; strings compare by ASCII ord() value.",
+        "Use and, or, not for logic and in / not in (case-sensitive) for membership."
+      ],
+      "commonMistake": "Assuming 'a' < 'b' compares string length, or expecting '10' == 10 to be True like JavaScript."
+    },
+    {
+      "id": "class-18-nov-2026",
+      "number": 3,
+      "title": "Conditional Statements: if, elif, else, Nested if & pass",
+      "classRef": "Class 18-Nov-2026",
+      "narration": "Welcome to Class 18-Nov-2026! Today we control program flow using Conditional Statements. Instead of JavaScript's curly braces and 'else if', Python uses 'if', 'elif', and 'else' with a colon at the end of the condition line and consistent indentation below it. When we check user login credentials, remember to keep the stored password as a string if you are comparing it directly with input(), because input() returns a string. With if-elif-else chains, we can classify temperature into Hot (>= 45), Moderate (>= 25), or Cold. We also use Nested if statements — placing an inner if/else check inside an outer if block — such as verifying email first and password second. Need to leave an if block empty temporarily? Use the 'pass' keyword! Never confuse 'pass' with 'continue': 'pass' is an empty-block placeholder, while 'continue' only works inside loops. Finally, we applied conditionals to four class exercises: a 5-subject marks percentage and grade calculator (validating 0 to 100), finding the greatest of three numbers, validating website URLs with 'in' and 'not in', and a CLI calculator!",
+      "codeSnippet": "temp = 32.0\nif temp >= 45:\n    print(\"Hot\")\nelif temp >= 25:\n    print(\"Moderate\")\nelse:\n    print(\"Cold\")\n\nurl = \"https://example.com\"\nprint(\"Valid URL:\", \"http\" in url and \".com\" in url and \" \" not in url)",
+      "expectedOutput": "Moderate\nValid URL: True",
+      "keyTakeaways": [
+        "Use if / elif / else with colons and consistent indentation.",
+        "pass leaves a block empty; continue is only for loops.",
+        "Combine 'in' and 'not in' with logical 'and' for URL and input validation."
+      ],
+      "commonMistake": "Comparing integer password 1234 directly against input() string '1234', which always evaluates to False."
+    },
+    {
+      "id": "class-19-nov-2026",
+      "number": 4,
+      "title": "Loops (for, range, while), break/continue & Prime Check",
+      "classRef": "Class 19-Nov-2026",
+      "narration": "Welcome to Class 19-Nov-2026! Today we master repetition with Python's two loops: 'for' and 'while'. Use a 'for' loop when you know how many times to repeat or are iterating over a sequence, powered by range(start, stop, step). Remember that range(10) starts at 0 and stops at 9 (one step before stop), and a negative step like range(5, 0, -1) counts backwards from 5 down to 1. Use a 'while' loop when repeating as long as a condition stays True — and remember Python has no ++ operator, so always write count += 1! Using a while loop, we built a Factorial calculator by multiplying fact *= count from 1 up to num. Next, we learned 'break' (stops the loop immediately) and 'continue' (skips the rest of the current iteration). Watch out for a classic while-loop trap: if you put 'continue' BEFORE count += 1, the counter never increments and your loop runs forever! Finally, Python lets you attach an 'else:' block to both for and while loops — that else block runs ONLY if the loop finishes normally without hitting break, which makes checking Prime Numbers super clean!",
+      "codeSnippet": "print(\"Reverse:\", list(range(5, 0, -1)))\n\nfact, c = 1, 1\nwhile c <= 5:\n    fact *= c\n    c += 1\nprint(\"Factorial 5:\", fact)\n\nnum = 7\nfor d in range(2, num):\n    if num % d == 0:\n        print(num, \"is not prime\")\n        break\nelse:\n    print(num, \"is prime\")",
+      "expectedOutput": "Reverse: [5, 4, 3, 2, 1]\nFactorial 5: 120\n7 is prime",
+      "keyTakeaways": [
+        "range(start, stop, step) has an exclusive stop; use step -1 for reverse.",
+        "Python has no ++ operator; use count += 1 in while loops.",
+        "for...else / while...else runs only when the loop completes without break."
+      ],
+      "commonMistake": "Placing continue before count += 1 in a while loop, freezing the counter in an infinite loop."
+    },
+    {
+      "id": "class-20-nov-2026",
+      "number": 5,
+      "title": "3-Attempt Login (while...else), Nested Loops & Star Patterns",
+      "classRef": "Class 20-Nov-2026",
+      "narration": "Welcome to Class 20-Nov-2026! Today we combine while...else and nested loops to build real logic and visual star patterns. First, our 3-Attempt Login System: we set attempts = 3 and loop 'while attempts > 0:'. If the password matches, we print 'Login successfully' and break. Otherwise, we subtract attempts -= 1 and show remaining attempts. If all 3 attempts fail without a break, the loop's else block automatically runs and prints 'Account disabled'! Next, we explore Nested Loops — placing an inner loop (columns) inside an outer loop (rows). By default, print() moves to a new line every time. Passing end=' ' keeps stars on the same row, and a bare print() at the end of the inner loop jumps to the next line. Using this technique, we built five classic patterns: a Rectangle, a Half Pyramid where columns depend on the current row r, a Right-Aligned Triangle using a third loop for (rows - r) spaces, a Centered Pyramid using (2 * r - 1) stars per row, and a Hollow Square using 'if r in (1, 4) or c in (1, 4):'!",
+      "codeSnippet": "for r in range(1, 5):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))\n\nprint(\"--- Hollow Square ---\")\nfor r in range(1, 5):\n    for c in range(1, 5):\n        print(\"*\" if r in (1, 4) or c in (1, 4) else \" \", end=\" \")\n    print()",
+      "expectedOutput": "   *\n  ***\n *****\n*******\n--- Hollow Square ---\n* * * * \n*     * \n*     * \n* * * * ",
+      "keyTakeaways": [
+        "while...else cleanly handles 'all attempts exhausted' in a 3-attempt login.",
+        "print(..., end=' ') stays on the same line; bare print() starts a new row.",
+        "Centered pyramid uses (rows - r) spaces and (2 * r - 1) stars."
+      ],
+      "commonMistake": "Forgetting the bare print() after the inner column loop, causing all rows to print on a single line."
+    }
+  ]
+}

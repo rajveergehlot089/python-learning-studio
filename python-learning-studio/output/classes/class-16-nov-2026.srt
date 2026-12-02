@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:11,625
+Namaste and welcome to Class 16-Nov-2026 — the very first Python session of WSB-215 Cohort-09!
+
+2
+00:00:11,575 --> 00:00:21,145
+Today we discover why Python is used across Data Analytics, Data Science, AI model training, and Web Backends.
+
+3
+00:00:21,145 --> 00:00:36,263
+After installing Python with 'Add python.exe to PATH' and verifying 'python --version', we set up VS Code with the Python and Python Debugger extensions and create our first dot-py file.
+
+4
+00:00:36,263 --> 00:00:42,513
+Our first built-in function is print(), which displays output in the terminal.
+
+5
+00:00:42,513 --> 00:00:54,530
+Remember Python's golden rule of syntax: instead of curly braces, Python uses indentation to define blocks — stray leading spaces raise an IndentationError!
+
+6
+00:00:54,530 --> 00:01:10,898
+Next we explore core data types: numbers (int and float), strings (defined with single, double, or triple quotes for multi-line text), and booleans (capitalized True as 1 and False as 0).
+
+7
+00:01:10,898 --> 00:01:20,846
+Unlike JavaScript, adding a string and a number with plus raises a TypeError, though multiplying a string by an integer repeats it!
+
+8
+00:01:20,846 --> 00:01:28,723
+Use type() to inspect any value, and use int(), str(), and bool() to convert types.
+
+9
+00:01:28,723 --> 00:01:37,798
+Remember that 0 and empty string '' are falsy, while any non-zero number or non-empty string converts to True.
+
+10
+00:01:37,798 --> 00:01:50,768
+Finally, input() lets us read user input — and because input() always returns a string, we wrap it in int(input()) to build a working two-number calculator!

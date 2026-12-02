@@ -14,6 +14,7 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { scenesData } from '../data/courseData';
+import foundationClassesJson from '../data/foundation-classes.json';
 
 interface VideoPlayerViewProps {
   savedTime: number;
@@ -53,9 +54,21 @@ export function VideoPlayerView({
   );
   const [searchQuery, setSearchQuery] = useState('');
   const [rightTab, setRightTab] = useState<'chapters' | 'transcript'>('chapters');
+  const [videoSourceId, setVideoSourceId] = useState<'masterclass' | string>('masterclass');
+
+  const foundationClasses = foundationClassesJson.classes;
+  const activeFoundation = foundationClasses.find((c) => c.id === videoSourceId) ?? null;
+
+  const activeVideoSrc = activeFoundation
+    ? `/video/classes/${activeFoundation.id}.mp4`
+    : '/video/python-masterclass-1080p.mp4';
+  const activeVttSrc = activeFoundation
+    ? `/video/classes/${activeFoundation.id}.vtt`
+    : '/video/python-masterclass.vtt';
 
   const scenes = scenesData.scenes;
   const activeScene = scenes[activeSceneIdx] ?? scenes[0];
+  const displayItem = activeFoundation ?? activeScene;
 
   const sceneStartTimes = useMemo(() => {
     const total = duration > 0 ? duration : scenes.length * 60;
@@ -202,6 +215,34 @@ export function VideoPlayerView({
         )}
       </div>
 
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+        <button
+          type="button"
+          className={`btn btn-sm ${videoSourceId === 'masterclass' ? 'btn-primary' : ''}`}
+          onClick={() => {
+            setVideoSourceId('masterclass');
+            setVideoError(false);
+            setIsPlaying(false);
+          }}
+        >
+          Full Masterclass (23 Nov – 01 Dec)
+        </button>
+        {foundationClasses.map((fc) => (
+          <button
+            key={fc.id}
+            type="button"
+            className={`btn btn-sm ${videoSourceId === fc.id ? 'btn-primary' : ''}`}
+            onClick={() => {
+              setVideoSourceId(fc.id);
+              setVideoError(false);
+              setIsPlaying(false);
+            }}
+          >
+            {fc.classRef}
+          </button>
+        ))}
+      </div>
+
       <div className="video-layout">
         {/* Left: Video Player + Active Scene Details */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
@@ -243,9 +284,10 @@ export function VideoPlayerView({
               </div>
             ) : (
               <video
+                key={activeVideoSrc}
                 ref={videoRef}
                 className="video-element"
-                src="/video/python-masterclass-1080p.mp4"
+                src={activeVideoSrc}
                 preload="metadata"
                 onLoadedMetadata={handleLoadedMetadata}
                 onTimeUpdate={handleTimeUpdate}
@@ -256,7 +298,7 @@ export function VideoPlayerView({
               >
                 <track
                   kind="captions"
-                  src="/video/python-masterclass.vtt"
+                  src={activeVttSrc}
                   srcLang="en"
                   label="English"
                   default
@@ -396,14 +438,14 @@ export function VideoPlayerView({
             <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 10, marginBottom: 12 }}>
               <div>
                 <span className="badge badge-accent" style={{ marginRight: 8 }}>
-                  Scene {activeScene.number} / {scenes.length}
+                  {activeFoundation ? `Class Video ${activeFoundation.number} / 5` : `Scene ${activeScene.number} / ${scenes.length}`}
                 </span>
-                <span className="badge">{activeScene.classRef}</span>
+                <span className="badge">{displayItem.classRef}</span>
               </div>
               <button
                 type="button"
                 className="btn btn-sm btn-primary"
-                onClick={() => onOpenInPlayground(activeScene.codeSnippet)}
+                onClick={() => onOpenInPlayground(displayItem.codeSnippet)}
               >
                 <Code2 size={14} />
                 <span>Open Scene Code in Playground</span>
@@ -411,11 +453,11 @@ export function VideoPlayerView({
             </div>
 
             <h2 style={{ fontSize: '1.2rem', fontWeight: 700, margin: '0 0 10px' }}>
-              {activeScene.title}
+              {displayItem.title}
             </h2>
 
             <pre className="code-block" style={{ marginBottom: 12 }}>
-              {activeScene.codeSnippet}
+              {displayItem.codeSnippet}
             </pre>
 
             <div

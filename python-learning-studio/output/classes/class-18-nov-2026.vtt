@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:04.958
+Welcome to Class 18-Nov-2026!
+
+00:00:04.908 --> 00:00:09.661
+Today we control program flow using Conditional Statements.
+
+00:00:09.661 --> 00:00:22.578
+Instead of JavaScript's curly braces and 'else if', Python uses 'if', 'elif', and 'else' with a colon at the end of the condition line and consistent indentation below it.
+
+00:00:22.578 --> 00:00:35.078
+When we check user login credentials, remember to keep the stored password as a string if you are comparing it directly with input(), because input() returns a string.
+
+00:00:35.078 --> 00:00:45.651
+With if-elif-else chains, we can classify temperature into Hot (>= 45), Moderate (>= 25), or Cold.
+
+00:00:45.651 --> 00:00:57.708
+We also use Nested if statements — placing an inner if/else check inside an outer if block — such as verifying email first and password second.
+
+00:00:57.708 --> 00:01:01.588
+Need to leave an if block empty temporarily?
+
+00:01:01.588 --> 00:01:03.893
+Use the 'pass' keyword!
+
+00:01:03.893 --> 00:01:13.203
+Never confuse 'pass' with 'continue': 'pass' is an empty-block placeholder, while 'continue' only works inside loops.
+
+00:01:13.203 --> 00:01:32.968
+Finally, we applied conditionals to four class exercises: a 5-subject marks percentage and grade calculator (validating 0 to 100), finding the greatest of three numbers, validating website URLs with 'in' and 'not in', and a CLI calculator!
