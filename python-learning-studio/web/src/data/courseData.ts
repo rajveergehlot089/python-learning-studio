@@ -21,6 +21,12 @@ export const CHAPTER_VISUALIZERS: Record<string, { id: VisualizerId; label: stri
     { id: 'modules', label: 'math / time / random Lab' },
     { id: 'rps', label: 'Rock-Paper-Scissors Arena' },
   ],
+  'chapter-6': [{ id: 'functions', label: 'Functions & Lambdas Lab' }],
+  'chapter-7': [{ id: 'files-exceptions', label: 'Exceptions & File Modes Lab' }],
+  'chapter-8': [
+    { id: 'product-manager', label: 'Product Manager CLI Sim' },
+    { id: 'oops', label: 'OOPs Class & Object Lab' },
+  ],
 };
 
 export const PLAYGROUND_EXAMPLES: PlaygroundExample[] = scenesData.scenes.map((scene) => {

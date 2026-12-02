@@ -8,6 +8,9 @@ import { SetsVisualizer } from './visualizers/SetsVisualizer';
 import { ModulesVisualizer } from './visualizers/ModulesVisualizer';
 import { ProductManagerVisualizer } from './visualizers/ProductManagerVisualizer';
 import { RpsVisualizer } from './visualizers/RpsVisualizer';
+import { FunctionsVisualizer } from './visualizers/FunctionsVisualizer';
+import { FilesExceptionsVisualizer } from './visualizers/FilesExceptionsVisualizer';
+import { OopsVisualizer } from './visualizers/OopsVisualizer';
 
 interface VisualizersViewProps {
   activeVisualizer: VisualizerId;
@@ -23,6 +26,9 @@ const VIZ_META: { id: VisualizerId; title: string; subtitle: string }[] = [
   { id: 'modules', title: '6. Built-in Modules', subtitle: 'Live math, time & random module demonstrations' },
   { id: 'product-manager', title: '7. Product Manager', subtitle: 'Live list-of-dicts state & serial_number - 1 pop mapping' },
   { id: 'rps', title: '8. Rock-Paper-Scissors', subtitle: 'Playable 3-round match against random.choice() bot' },
+  { id: 'functions', title: '9. Functions & Lambdas', subtitle: '5 argument types (*args, **kwargs) & lambda/map/filter pipeline' },
+  { id: 'files-exceptions', title: '10. Exceptions & Files', subtitle: 'try/except error simulator & w/a/r file mode explorer' },
+  { id: 'oops', title: '11. OOPs & self', subtitle: 'Instantiate Car objects, attributes & self method binding' },
 ];
 
 export function VisualizersView({
@@ -40,7 +46,7 @@ export function VisualizersView({
     >
       <div>
         <span className="badge badge-accent" style={{ marginBottom: 6 }}>
-          8 Interactive Concept Labs
+          11 Interactive Concept Labs
         </span>
         <h1 className="section-title" style={{ margin: 0, fontSize: '1.5rem' }}>
           Animated Concept Visualizers
@@ -80,6 +86,9 @@ export function VisualizersView({
         {activeVisualizer === 'modules' && <ModulesVisualizer />}
         {activeVisualizer === 'product-manager' && <ProductManagerVisualizer />}
         {activeVisualizer === 'rps' && <RpsVisualizer />}
+        {activeVisualizer === 'functions' && <FunctionsVisualizer />}
+        {activeVisualizer === 'files-exceptions' && <FilesExceptionsVisualizer />}
+        {activeVisualizer === 'oops' && <OopsVisualizer />}
       </div>
     </motion.div>
   );

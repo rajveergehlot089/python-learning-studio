@@ -14,6 +14,7 @@ import {
   Terminal,
 } from 'lucide-react';
 import { CHAPTER_VISUALIZERS, courseData } from '../data/courseData';
+import { CHAPTER_TEACHING_EXTRAS } from '../data/teachingExtras';
 import type { ProgressState, VisualizerId } from '../types/course';
 
 interface ChapterViewProps {
@@ -38,6 +39,7 @@ export function ChapterView({
   onOpenQuiz,
 }: ChapterViewProps) {
   const [openSolutions, setOpenSolutions] = useState<Record<string, boolean>>({});
+  const [openHints, setOpenHints] = useState<Record<string, boolean>>({});
 
   const chapters = courseData.chapters;
   const currentIdx = Math.max(
@@ -45,11 +47,15 @@ export function ChapterView({
     chapters.findIndex((c) => c.id === activeChapterId),
   );
   const chapter = chapters[currentIdx] ?? chapters[0];
+  const teachingExtra = CHAPTER_TEACHING_EXTRAS[chapter.id];
   const isCompleted = progress.completedChapters.includes(chapter.id);
   const visualizers = CHAPTER_VISUALIZERS[chapter.id] ?? [];
 
   const toggleSolution = (taskId: string) => {
     setOpenSolutions((prev) => ({ ...prev, [taskId]: !prev[taskId] }));
+  };
+  const toggleHint = (taskId: string) => {
+    setOpenHints((prev) => ({ ...prev, [taskId]: !prev[taskId] }));
   };
 
   return (
@@ -329,6 +335,14 @@ export function ChapterView({
                     <button
                       type="button"
                       className="btn btn-sm"
+                      onClick={() => toggleHint(task.id)}
+                    >
+                      <Lightbulb size={14} />
+                      <span>{openHints[task.id] ? 'Hide Hint' : 'Show Hint'}</span>
+                    </button>
+                    <button
+                      type="button"
+                      className="btn btn-sm"
                       onClick={() => toggleSolution(task.id)}
                     >
                       {isOpen ? <EyeOff size={14} /> : <Eye size={14} />}
@@ -343,6 +357,20 @@ export function ChapterView({
                       <span>Try in Playground</span>
                     </button>
                   </div>
+                  {openHints[task.id] && teachingExtra && (
+                    <div
+                      style={{
+                        marginTop: 10,
+                        padding: '10px 12px',
+                        borderRadius: 'var(--radius-sm)',
+                        background: 'var(--amber-soft)',
+                        fontSize: '0.86rem',
+                        color: 'var(--text-primary)',
+                      }}
+                    >
+                      <strong>Hint:</strong> {teachingExtra.hintFallback}
+                    </div>
+                  )}
                   {isOpen && (
                     <pre className="code-block" style={{ marginTop: 12 }}>
                       {task.solution}
@@ -353,6 +381,28 @@ export function ChapterView({
             })}
           </div>
         </div>
+
+        {teachingExtra && (
+          <div className="card card-pad" style={{ display: 'grid', gap: 14 }}>
+            <div>
+              <h3 style={{ margin: '0 0 6px', fontSize: '0.96rem', display: 'flex', alignItems: 'center', gap: 8 }}>
+                <Lightbulb size={16} color="var(--amber)" />
+                <span>{teachingExtra.analogyTitle}</span>
+              </h3>
+              <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
+                {teachingExtra.analogyText}
+              </p>
+            </div>
+            <div>
+              <h3 style={{ margin: '0 0 8px', fontSize: '0.96rem' }}>Quick Revision</h3>
+              <ul style={{ margin: 0, paddingLeft: 18, display: 'grid', gap: 6, fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                {teachingExtra.quickRevision.map((pt, i) => (
+                  <li key={i}>{pt}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        )}
 
         {/* Footer Navigation */}
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 12 }}>

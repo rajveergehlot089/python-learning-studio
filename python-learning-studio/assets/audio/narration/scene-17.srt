@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:02,589
+Welcome to Class 30!
+
+2
+00:00:02,539 --> 00:00:09,609
+Today we tackle two pillars of real-world software: Exception Handling and File Handling.
+
+3
+00:00:09,609 --> 00:00:19,830
+Normally, when Python hits a runtime error like converting 'abc' with int() or dividing by zero, the whole program crashes.
+
+4
+00:00:19,830 --> 00:00:26,731
+Using try and except — Python's version of try/catch — we catch errors gracefully.
+
+5
+00:00:26,731 --> 00:00:38,216
+We can catch specific errors like ValueError and ZeroDivisionError, or catch any runtime error with 'except Exception as e:' to inspect the message.
+
+6
+00:00:38,216 --> 00:00:42,668
+Remember, SyntaxError cannot be caught at runtime!
+
+7
+00:00:42,668 --> 00:00:53,164
+Next, File Handling lets our scripts create, read, and update files on disk using open(path, mode) and close().
+
+8
+00:00:53,164 --> 00:01:03,580
+Use 'w' mode to write (it creates the file or overwrites existing content), 'a' mode to append to the end, and 'r' mode to read.
+
+9
+00:01:03,580 --> 00:01:10,507
+Even better, use 'with open(...) as file:' so Python closes the file automatically!
+
+10
+00:01:10,507 --> 00:01:29,713
+And when storing structured data like our product list, import the json module: json.dump(data, file, indent=4) saves formatted JSON, and json.load(file) reads it right back into Python lists and dictionaries.
+

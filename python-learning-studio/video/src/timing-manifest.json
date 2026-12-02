@@ -1,10 +1,10 @@
 {
-  "courseTitle": "Python Learning Studio — Complete Python Data Structures & Built-in Modules Masterclass",
+  "courseTitle": "Python Learning Studio — Complete Python Masterclass (Classes 23 Nov – 01 Dec 2026)",
   "fps": 30,
-  "totalScenes": 15,
-  "totalDurationSec": 1627.344,
-  "totalFrames": 49365,
-  "totalVideoSec": 1645.5,
+  "totalScenes": 19,
+  "totalDurationSec": 1977.744,
+  "totalFrames": 60024,
+  "totalVideoSec": 2000.8,
   "scenes": [
     {
       "id": "scene-01",
@@ -1026,13 +1026,255 @@
     {
       "id": "scene-15",
       "number": 15,
-      "title": "Final Recap & Course Completion",
+      "title": "Python Functions & 5 Argument Types",
       "audioFile": "audio/scene-15.mp3",
       "srtFile": "assets/audio/narration/scene-15.srt",
-      "durationSec": 102.864,
-      "durationFrames": 3122,
+      "durationSec": 104.064,
+      "durationFrames": 3158,
       "startSec": 1541.433,
       "startFrame": 46243,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2810,
+          "text": "Welcome to Class 28!"
+        },
+        {
+          "startMs": 2760,
+          "endMs": 11809,
+          "text": "Now that we can store data and use built-in modules, let's learn how to organize reusable code with Functions."
+        },
+        {
+          "startMs": 11809,
+          "endMs": 22161,
+          "text": "Python has built-in functions like print(), input(), and int(), and user-defined functions that we create using the def keyword."
+        },
+        {
+          "startMs": 22161,
+          "endMs": 32721,
+          "text": "One crucial difference from JavaScript: Python does NOT hoist functions — you must define a function before you call it, or you get a NameError."
+        },
+        {
+          "startMs": 32721,
+          "endMs": 36914,
+          "text": "To send a result back, use the return keyword."
+        },
+        {
+          "startMs": 36914,
+          "endMs": 52069,
+          "text": "Remember two things about return: it immediately exits the function so any code after it won't run, and returning multiple values like return 'Aman', 20, 'Jaipur' automatically packs them into a tuple."
+        },
+        {
+          "startMs": 52069,
+          "endMs": 57213,
+          "text": "Next, let's master the five types of arguments in Python."
+        },
+        {
+          "startMs": 57213,
+          "endMs": 62799,
+          "text": "First, Positional arguments match parameters strictly by order."
+        },
+        {
+          "startMs": 62799,
+          "endMs": 71705,
+          "text": "Second, Default arguments like gmail='Not found' provide a fallback when the caller omits that value."
+        },
+        {
+          "startMs": 71705,
+          "endMs": 83906,
+          "text": "Third, Keyword arguments let you pass values by name in any order, such as gmail='mohit@gmail.com', name='Mohit'."
+        },
+        {
+          "startMs": 83906,
+          "endMs": 93776,
+          "text": "Fourth, Arbitrary positional arguments use a single star, *data, to collect any number of values into a tuple."
+        },
+        {
+          "startMs": 93776,
+          "endMs": 103984,
+          "text": "Fifth, Arbitrary keyword arguments use double stars, **data, to collect key-value pairs directly into a dictionary!"
+        }
+      ]
+    },
+    {
+      "id": "scene-16",
+      "number": 16,
+      "title": "Advanced Functions: lambda, map, filter & zip",
+      "audioFile": "audio/scene-16.mp3",
+      "srtFile": "assets/audio/narration/scene-16.srt",
+      "durationSec": 77.4,
+      "durationFrames": 2359,
+      "startSec": 1646.7,
+      "startFrame": 49401,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 9490,
+          "text": "In the second half of Class 28, we explored four powerful functional tools: lambda, map, filter, and zip."
+        },
+        {
+          "startMs": 9440,
+          "endMs": 23580,
+          "text": "First, a lambda function is a compact, single-line anonymous function written as lambda x, y: x + y — perfect for quick operations without writing a full def block."
+        },
+        {
+          "startMs": 23580,
+          "endMs": 31666,
+          "text": "Second, map(func, iterable) applies a function to every element of a list, tuple, or string."
+        },
+        {
+          "startMs": 31666,
+          "endMs": 44804,
+          "text": "Just like in JavaScript, it transforms each item, but in Python, map() returns a lazy map object, so we wrap it in list() or tuple() to see the results."
+        },
+        {
+          "startMs": 44804,
+          "endMs": 55989,
+          "text": "Third, filter(func, iterable) tests each element against a True/False condition and keeps only the elements that pass — again wrapped in list()."
+        },
+        {
+          "startMs": 55989,
+          "endMs": 67239,
+          "text": "Fourth, zip(iter1, iter2) pairs elements from two iterables side by side into tuples, like zipping student names with their scores."
+        },
+        {
+          "startMs": 67239,
+          "endMs": 77343,
+          "text": "Together with our 7-option function-based Product Manager assignment, these four tools make your Python code concise and expressive!"
+        }
+      ]
+    },
+    {
+      "id": "scene-17",
+      "number": 17,
+      "title": "Exception Handling & File/JSON Handling",
+      "audioFile": "audio/scene-17.mp3",
+      "srtFile": "assets/audio/narration/scene-17.srt",
+      "durationSec": 89.784,
+      "durationFrames": 2730,
+      "startSec": 1725.333,
+      "startFrame": 51760,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2589,
+          "text": "Welcome to Class 30!"
+        },
+        {
+          "startMs": 2539,
+          "endMs": 9609,
+          "text": "Today we tackle two pillars of real-world software: Exception Handling and File Handling."
+        },
+        {
+          "startMs": 9609,
+          "endMs": 19830,
+          "text": "Normally, when Python hits a runtime error like converting 'abc' with int() or dividing by zero, the whole program crashes."
+        },
+        {
+          "startMs": 19830,
+          "endMs": 26731,
+          "text": "Using try and except — Python's version of try/catch — we catch errors gracefully."
+        },
+        {
+          "startMs": 26731,
+          "endMs": 38216,
+          "text": "We can catch specific errors like ValueError and ZeroDivisionError, or catch any runtime error with 'except Exception as e:' to inspect the message."
+        },
+        {
+          "startMs": 38216,
+          "endMs": 42668,
+          "text": "Remember, SyntaxError cannot be caught at runtime!"
+        },
+        {
+          "startMs": 42668,
+          "endMs": 53164,
+          "text": "Next, File Handling lets our scripts create, read, and update files on disk using open(path, mode) and close()."
+        },
+        {
+          "startMs": 53164,
+          "endMs": 63580,
+          "text": "Use 'w' mode to write (it creates the file or overwrites existing content), 'a' mode to append to the end, and 'r' mode to read."
+        },
+        {
+          "startMs": 63580,
+          "endMs": 70507,
+          "text": "Even better, use 'with open(...) as file:' so Python closes the file automatically!"
+        },
+        {
+          "startMs": 70507,
+          "endMs": 89713,
+          "text": "And when storing structured data like our product list, import the json module: json.dump(data, file, indent=4) saves formatted JSON, and json.load(file) reads it right back into Python lists and dictionaries."
+        }
+      ]
+    },
+    {
+      "id": "scene-18",
+      "number": 18,
+      "title": "Persistent JSON & OOPs Fundamentals",
+      "audioFile": "audio/scene-18.mp3",
+      "srtFile": "assets/audio/narration/scene-18.srt",
+      "durationSec": 93.912,
+      "durationFrames": 2854,
+      "startSec": 1816.333,
+      "startFrame": 54490,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3188,
+          "text": "Welcome to Class 1st December!"
+        },
+        {
+          "startMs": 3138,
+          "endMs": 31145,
+          "text": "We begin by upgrading our Product Manager with persistent JSON storage using two clean functions: load_data() wraps json.load() inside try/except so if data.json doesn't exist yet, it safely returns an empty list [], and save_data(data) writes the updated list back using json.dump(data, file, indent=4)."
+        },
+        {
+          "startMs": 31145,
+          "endMs": 40299,
+          "text": "Then we enter one of the most important topics in all of software engineering: Object-Oriented Programming, or OOPs!"
+        },
+        {
+          "startMs": 40299,
+          "endMs": 49205,
+          "text": "As projects grow to manage Customers, Products, and Orders, keeping flat functions in one file gets messy."
+        },
+        {
+          "startMs": 49205,
+          "endMs": 59010,
+          "text": "OOPs solves this by grouping related data and behavior inside a Class — a blueprint or template created with the class keyword."
+        },
+        {
+          "startMs": 59010,
+          "endMs": 66132,
+          "text": "In fact, Python's int, float, bool, and str are all built-in classes!"
+        },
+        {
+          "startMs": 66132,
+          "endMs": 73984,
+          "text": "When we create obj = Car(), obj is an Object (an instance of the Car class)."
+        },
+        {
+          "startMs": 73984,
+          "endMs": 80807,
+          "text": "Inside a class, variables are called Attributes, and functions are called Methods."
+        },
+        {
+          "startMs": 80807,
+          "endMs": 93841,
+          "text": "Every instance method must take 'self' as its first parameter — self represents the current instance, letting you access self.name or call self.greet() cleanly!"
+        }
+      ]
+    },
+    {
+      "id": "scene-19",
+      "number": 19,
+      "title": "Final Recap & Course Completion",
+      "audioFile": "audio/scene-19.mp3",
+      "srtFile": "assets/audio/narration/scene-19.srt",
+      "durationSec": 88.104,
+      "durationFrames": 2680,
+      "startSec": 1911.467,
+      "startFrame": 57344,
       "captions": [
         {
           "startMs": 100,
@@ -1041,53 +1283,48 @@
         },
         {
           "startMs": 2070,
-          "endMs": 10000,
-          "text": "You have completed all five classes of Module 13 — Python Data Structures and Built-in Modules."
+          "endMs": 10130,
+          "text": "You have completed all eight classes of Module 13 — from Python Data Structures all the way to OOPs!"
         },
         {
-          "startMs": 10000,
-          "endMs": 15807,
-          "text": "Let's do a quick 60-second mental checklist of everything you now command."
+          "startMs": 10130,
+          "endMs": 15156,
+          "text": "Let's do a quick mental checklist of everything you now command."
         },
         {
-          "startMs": 15807,
-          "endMs": 30208,
-          "text": "Strings ('hello') are ordered and immutable; use slicing, .strip(), .isdigit(), and dir(str) to validate real inputs like Aadhaar numbers and palindromes."
+          "startMs": 15156,
+          "endMs": 25273,
+          "text": "Strings are ordered and immutable; Lists are ordered and mutable with methods like append, extend, pop, and sort."
         },
         {
-          "startMs": 30208,
-          "endMs": 46796,
-          "text": "Lists ([10, 20]) are ordered and mutable; use .append(), .extend(), .pop(), and aggregation functions sum(), min(), max(), plus patterns like Second Max and removing duplicates with 'not in'."
+          "startMs": 25273,
+          "endMs": 37031,
+          "text": "Dictionaries store key-value pairs; Tuples lock ordered data; Sets enforce unique values with union, intersection, difference, and symmetric difference."
         },
         {
-          "startMs": 46796,
-          "endMs": 56953,
-          "text": "Dictionaries ({'key': 'val'}) store labeled key-value details of a single entity; remember dict.pop(key) requires a key."
+          "startMs": 37031,
+          "endMs": 45039,
+          "text": "Built-in modules math, time, and random power real logic like our 3-round Rock-Paper-Scissors game."
         },
         {
-          "startMs": 56953,
-          "endMs": 66653,
-          "text": "Tuples ((10, 20)) are ordered and immutable — use (5,) for a single element and unpack values cleanly."
+          "startMs": 45039,
+          "endMs": 57447,
+          "text": "Functions with def, return, *args, **kwargs, plus lambda, map, filter, and zip make your code modular and expressive."
         },
         {
-          "startMs": 66653,
-          "endMs": 76848,
-          "text": "Sets ({1, 2, 3}) are unique and unordered — use set() for an empty set and master |, &, -, and ^."
+          "startMs": 57447,
+          "endMs": 69453,
+          "text": "Exception handling with try/except and File/JSON handling with open(), json.load(), and json.dump() keep your apps crash-proof and persistent."
         },
         {
-          "startMs": 76848,
-          "endMs": 90182,
-          "text": "Finally, Python's Standard Library modules math, time, and random power real applications from date validation to our Rock-Paper-Scissors game and Product Manager CLI."
+          "startMs": 69453,
+          "endMs": 78645,
+          "text": "And OOPs classes, objects, attributes, methods, and self prepare you for building scalable real-world applications."
         },
         {
-          "startMs": 90182,
-          "endMs": 97877,
-          "text": "Head over to the interactive quizzes and the Final Revision Test on the website to lock in your mastery."
-        },
-        {
-          "startMs": 97877,
-          "endMs": 102799,
-          "text": "Keep coding, stay curious, and see you in the next module!"
+          "startMs": 78645,
+          "endMs": 88033,
+          "text": "Head over to the interactive visualizers, Python playground, and Final Revision Test on the website to lock in your mastery!"
         }
       ]
     }

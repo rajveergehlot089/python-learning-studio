@@ -1,44 +1,48 @@
 1
-00:00:00,100 --> 00:00:02,120
-Congratulations!
+00:00:00,100 --> 00:00:02,810
+Welcome to Class 28!
 
 2
-00:00:02,070 --> 00:00:10,000
-You have completed all five classes of Module 13 — Python Data Structures and Built-in Modules.
+00:00:02,760 --> 00:00:11,809
+Now that we can store data and use built-in modules, let's learn how to organize reusable code with Functions.
 
 3
-00:00:10,000 --> 00:00:15,807
-Let's do a quick 60-second mental checklist of everything you now command.
+00:00:11,809 --> 00:00:22,161
+Python has built-in functions like print(), input(), and int(), and user-defined functions that we create using the def keyword.
 
 4
-00:00:15,807 --> 00:00:30,208
-Strings ('hello') are ordered and immutable; use slicing, .strip(), .isdigit(), and dir(str) to validate real inputs like Aadhaar numbers and palindromes.
+00:00:22,161 --> 00:00:32,721
+One crucial difference from JavaScript: Python does NOT hoist functions — you must define a function before you call it, or you get a NameError.
 
 5
-00:00:30,208 --> 00:00:46,796
-Lists ([10, 20]) are ordered and mutable; use .append(), .extend(), .pop(), and aggregation functions sum(), min(), max(), plus patterns like Second Max and removing duplicates with 'not in'.
+00:00:32,721 --> 00:00:36,914
+To send a result back, use the return keyword.
 
 6
-00:00:46,796 --> 00:00:56,953
-Dictionaries ({'key': 'val'}) store labeled key-value details of a single entity; remember dict.pop(key) requires a key.
+00:00:36,914 --> 00:00:52,069
+Remember two things about return: it immediately exits the function so any code after it won't run, and returning multiple values like return 'Aman', 20, 'Jaipur' automatically packs them into a tuple.
 
 7
-00:00:56,953 --> 00:01:06,653
-Tuples ((10, 20)) are ordered and immutable — use (5,) for a single element and unpack values cleanly.
+00:00:52,069 --> 00:00:57,213
+Next, let's master the five types of arguments in Python.
 
 8
-00:01:06,653 --> 00:01:16,848
-Sets ({1, 2, 3}) are unique and unordered — use set() for an empty set and master |, &, -, and ^.
+00:00:57,213 --> 00:01:02,799
+First, Positional arguments match parameters strictly by order.
 
 9
-00:01:16,848 --> 00:01:30,182
-Finally, Python's Standard Library modules math, time, and random power real applications from date validation to our Rock-Paper-Scissors game and Product Manager CLI.
+00:01:02,799 --> 00:01:11,705
+Second, Default arguments like gmail='Not found' provide a fallback when the caller omits that value.
 
 10
-00:01:30,182 --> 00:01:37,877
-Head over to the interactive quizzes and the Final Revision Test on the website to lock in your mastery.
+00:01:11,705 --> 00:01:23,906
+Third, Keyword arguments let you pass values by name in any order, such as gmail='mohit@gmail.com', name='Mohit'.
 
 11
-00:01:37,877 --> 00:01:42,799
-Keep coding, stay curious, and see you in the next module!
+00:01:23,906 --> 00:01:33,776
+Fourth, Arbitrary positional arguments use a single star, *data, to collect any number of values into a tuple.
+
+12
+00:01:33,776 --> 00:01:43,984
+Fifth, Arbitrary keyword arguments use double stars, **data, to collect key-value pairs directly into a dictionary!
 

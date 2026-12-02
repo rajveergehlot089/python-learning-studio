@@ -667,45 +667,193 @@ Once all 3 rounds finish, we print both scores and compare user_point vs bot_poi
 Simple, fun, and a great demonstration of loops, conditionals, and random.choice!
 
 168
-00:25:41,533 --> 00:25:43,553
-Congratulations!
+00:25:41,533 --> 00:25:44,243
+Welcome to Class 28!
 
 169
-00:25:43,503 --> 00:25:51,433
-You have completed all five classes of Module 13 — Python Data Structures and Built-in Modules.
+00:25:44,193 --> 00:25:53,242
+Now that we can store data and use built-in modules, let's learn how to organize reusable code with Functions.
 
 170
-00:25:51,433 --> 00:25:57,240
-Let's do a quick 60-second mental checklist of everything you now command.
+00:25:53,242 --> 00:26:03,594
+Python has built-in functions like print(), input(), and int(), and user-defined functions that we create using the def keyword.
 
 171
-00:25:57,240 --> 00:26:11,641
-Strings ('hello') are ordered and immutable; use slicing, .strip(), .isdigit(), and dir(str) to validate real inputs like Aadhaar numbers and palindromes.
+00:26:03,594 --> 00:26:14,154
+One crucial difference from JavaScript: Python does NOT hoist functions — you must define a function before you call it, or you get a NameError.
 
 172
-00:26:11,641 --> 00:26:28,229
-Lists ([10, 20]) are ordered and mutable; use .append(), .extend(), .pop(), and aggregation functions sum(), min(), max(), plus patterns like Second Max and removing duplicates with 'not in'.
+00:26:14,154 --> 00:26:18,347
+To send a result back, use the return keyword.
 
 173
-00:26:28,229 --> 00:26:38,386
-Dictionaries ({'key': 'val'}) store labeled key-value details of a single entity; remember dict.pop(key) requires a key.
+00:26:18,347 --> 00:26:33,502
+Remember two things about return: it immediately exits the function so any code after it won't run, and returning multiple values like return 'Aman', 20, 'Jaipur' automatically packs them into a tuple.
 
 174
-00:26:38,386 --> 00:26:48,086
-Tuples ((10, 20)) are ordered and immutable — use (5,) for a single element and unpack values cleanly.
+00:26:33,502 --> 00:26:38,646
+Next, let's master the five types of arguments in Python.
 
 175
-00:26:48,086 --> 00:26:58,281
-Sets ({1, 2, 3}) are unique and unordered — use set() for an empty set and master |, &, -, and ^.
+00:26:38,646 --> 00:26:44,232
+First, Positional arguments match parameters strictly by order.
 
 176
-00:26:58,281 --> 00:27:11,615
-Finally, Python's Standard Library modules math, time, and random power real applications from date validation to our Rock-Paper-Scissors game and Product Manager CLI.
+00:26:44,232 --> 00:26:53,138
+Second, Default arguments like gmail='Not found' provide a fallback when the caller omits that value.
 
 177
-00:27:11,615 --> 00:27:19,310
-Head over to the interactive quizzes and the Final Revision Test on the website to lock in your mastery.
+00:26:53,138 --> 00:27:05,339
+Third, Keyword arguments let you pass values by name in any order, such as gmail='mohit@gmail.com', name='Mohit'.
 
 178
-00:27:19,310 --> 00:27:24,232
-Keep coding, stay curious, and see you in the next module!
+00:27:05,339 --> 00:27:15,209
+Fourth, Arbitrary positional arguments use a single star, *data, to collect any number of values into a tuple.
+
+179
+00:27:15,209 --> 00:27:25,417
+Fifth, Arbitrary keyword arguments use double stars, **data, to collect key-value pairs directly into a dictionary!
+
+180
+00:27:26,800 --> 00:27:36,190
+In the second half of Class 28, we explored four powerful functional tools: lambda, map, filter, and zip.
+
+181
+00:27:36,140 --> 00:27:50,280
+First, a lambda function is a compact, single-line anonymous function written as lambda x, y: x + y — perfect for quick operations without writing a full def block.
+
+182
+00:27:50,280 --> 00:27:58,366
+Second, map(func, iterable) applies a function to every element of a list, tuple, or string.
+
+183
+00:27:58,366 --> 00:28:11,504
+Just like in JavaScript, it transforms each item, but in Python, map() returns a lazy map object, so we wrap it in list() or tuple() to see the results.
+
+184
+00:28:11,504 --> 00:28:22,689
+Third, filter(func, iterable) tests each element against a True/False condition and keeps only the elements that pass — again wrapped in list().
+
+185
+00:28:22,689 --> 00:28:33,939
+Fourth, zip(iter1, iter2) pairs elements from two iterables side by side into tuples, like zipping student names with their scores.
+
+186
+00:28:33,939 --> 00:28:44,043
+Together with our 7-option function-based Product Manager assignment, these four tools make your Python code concise and expressive!
+
+187
+00:28:45,433 --> 00:28:47,922
+Welcome to Class 30!
+
+188
+00:28:47,872 --> 00:28:54,942
+Today we tackle two pillars of real-world software: Exception Handling and File Handling.
+
+189
+00:28:54,942 --> 00:29:05,163
+Normally, when Python hits a runtime error like converting 'abc' with int() or dividing by zero, the whole program crashes.
+
+190
+00:29:05,163 --> 00:29:12,064
+Using try and except — Python's version of try/catch — we catch errors gracefully.
+
+191
+00:29:12,064 --> 00:29:23,549
+We can catch specific errors like ValueError and ZeroDivisionError, or catch any runtime error with 'except Exception as e:' to inspect the message.
+
+192
+00:29:23,549 --> 00:29:28,001
+Remember, SyntaxError cannot be caught at runtime!
+
+193
+00:29:28,001 --> 00:29:38,497
+Next, File Handling lets our scripts create, read, and update files on disk using open(path, mode) and close().
+
+194
+00:29:38,497 --> 00:29:48,913
+Use 'w' mode to write (it creates the file or overwrites existing content), 'a' mode to append to the end, and 'r' mode to read.
+
+195
+00:29:48,913 --> 00:29:55,840
+Even better, use 'with open(...) as file:' so Python closes the file automatically!
+
+196
+00:29:55,840 --> 00:30:15,046
+And when storing structured data like our product list, import the json module: json.dump(data, file, indent=4) saves formatted JSON, and json.load(file) reads it right back into Python lists and dictionaries.
+
+197
+00:30:16,433 --> 00:30:19,521
+Welcome to Class 1st December!
+
+198
+00:30:19,471 --> 00:30:47,478
+We begin by upgrading our Product Manager with persistent JSON storage using two clean functions: load_data() wraps json.load() inside try/except so if data.json doesn't exist yet, it safely returns an empty list [], and save_data(data) writes the updated list back using json.dump(data, file, indent=4).
+
+199
+00:30:47,478 --> 00:30:56,632
+Then we enter one of the most important topics in all of software engineering: Object-Oriented Programming, or OOPs!
+
+200
+00:30:56,632 --> 00:31:05,538
+As projects grow to manage Customers, Products, and Orders, keeping flat functions in one file gets messy.
+
+201
+00:31:05,538 --> 00:31:15,343
+OOPs solves this by grouping related data and behavior inside a Class — a blueprint or template created with the class keyword.
+
+202
+00:31:15,343 --> 00:31:22,465
+In fact, Python's int, float, bool, and str are all built-in classes!
+
+203
+00:31:22,465 --> 00:31:30,317
+When we create obj = Car(), obj is an Object (an instance of the Car class).
+
+204
+00:31:30,317 --> 00:31:37,140
+Inside a class, variables are called Attributes, and functions are called Methods.
+
+205
+00:31:37,140 --> 00:31:50,174
+Every instance method must take 'self' as its first parameter — self represents the current instance, letting you access self.name or call self.greet() cleanly!
+
+206
+00:31:51,567 --> 00:31:53,587
+Congratulations!
+
+207
+00:31:53,537 --> 00:32:01,597
+You have completed all eight classes of Module 13 — from Python Data Structures all the way to OOPs!
+
+208
+00:32:01,597 --> 00:32:06,623
+Let's do a quick mental checklist of everything you now command.
+
+209
+00:32:06,623 --> 00:32:16,740
+Strings are ordered and immutable; Lists are ordered and mutable with methods like append, extend, pop, and sort.
+
+210
+00:32:16,740 --> 00:32:28,498
+Dictionaries store key-value pairs; Tuples lock ordered data; Sets enforce unique values with union, intersection, difference, and symmetric difference.
+
+211
+00:32:28,498 --> 00:32:36,506
+Built-in modules math, time, and random power real logic like our 3-round Rock-Paper-Scissors game.
+
+212
+00:32:36,506 --> 00:32:48,914
+Functions with def, return, *args, **kwargs, plus lambda, map, filter, and zip make your code modular and expressive.
+
+213
+00:32:48,914 --> 00:33:00,920
+Exception handling with try/except and File/JSON handling with open(), json.load(), and json.dump() keep your apps crash-proof and persistent.
+
+214
+00:33:00,920 --> 00:33:10,112
+And OOPs classes, objects, attributes, methods, and self prepare you for building scalable real-world applications.
+
+215
+00:33:10,112 --> 00:33:19,500
+Head over to the interactive visualizers, Python playground, and Final Revision Test on the website to lock in your mastery!

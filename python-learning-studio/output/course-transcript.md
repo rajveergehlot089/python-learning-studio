@@ -1,9 +1,9 @@
-# Python Learning Studio — Complete Python Data Structures & Built-in Modules Masterclass
+# Python Learning Studio — Complete Python Masterclass (Classes 23 Nov – 01 Dec 2026)
 
 - **Voice:** `en-IN-PrabhatNeural` (rate `-4%`)
-- **Total Scenes:** 15
-- **Total Audio Runtime:** 1627.34s (27.12 min)
-- **Total Video Timeline (with 1.2s scene padding):** 1645.50s (27.43 min)
+- **Total Scenes:** 19
+- **Total Audio Runtime:** 1977.74s (32.96 min)
+- **Total Video Timeline (with 1.2s scene padding):** 2000.80s (33.35 min)
 
 ---
 
@@ -350,25 +350,140 @@ print(f"You: {user_point} | Bot: {bot_point}")
 
 ---
 
-## Scene 15: Final Recap & Course Completion
-*Classes 23–27 Recap | Start: `00:25:41.433` | Audio Duration: `102.864s` | Frames: `3122`*
+## Scene 15: Python Functions & 5 Argument Types
+*Class 28-Nov-2026 | Start: `00:25:41.433` | Audio Duration: `104.064s` | Frames: `3158`*
 
-Congratulations! You have completed all five classes of Module 13 — Python Data Structures and Built-in Modules. Let's do a quick 60-second mental checklist of everything you now command. Strings ('hello') are ordered and immutable; use slicing, .strip(), .isdigit(), and dir(str) to validate real inputs like Aadhaar numbers and palindromes. Lists ([10, 20]) are ordered and mutable; use .append(), .extend(), .pop(), and aggregation functions sum(), min(), max(), plus patterns like Second Max and removing duplicates with 'not in'. Dictionaries ({'key': 'val'}) store labeled key-value details of a single entity; remember dict.pop(key) requires a key. Tuples ((10, 20)) are ordered and immutable — use (5,) for a single element and unpack values cleanly. Sets ({1, 2, 3}) are unique and unordered — use set() for an empty set and master |, &, -, and ^. Finally, Python's Standard Library modules math, time, and random power real applications from date validation to our Rock-Paper-Scissors game and Product Manager CLI. Head over to the interactive quizzes and the Final Revision Test on the website to lock in your mastery. Keep coding, stay curious, and see you in the next module!
+Welcome to Class 28! Now that we can store data and use built-in modules, let's learn how to organize reusable code with Functions. Python has built-in functions like print(), input(), and int(), and user-defined functions that we create using the def keyword. One crucial difference from JavaScript: Python does NOT hoist functions — you must define a function before you call it, or you get a NameError. To send a result back, use the return keyword. Remember two things about return: it immediately exits the function so any code after it won't run, and returning multiple values like return 'Aman', 20, 'Jaipur' automatically packs them into a tuple. Next, let's master the five types of arguments in Python. First, Positional arguments match parameters strictly by order. Second, Default arguments like gmail='Not found' provide a fallback when the caller omits that value. Third, Keyword arguments let you pass values by name in any order, such as gmail='mohit@gmail.com', name='Mohit'. Fourth, Arbitrary positional arguments use a single star, *data, to collect any number of values into a tuple. Fifth, Arbitrary keyword arguments use double stars, **data, to collect key-value pairs directly into a dictionary!
 
 ```python
-# Quick Reference Summary
-s = "madam"          # str: ordered, immutable
-li = [1, 2, 3]       # list: ordered, mutable
-d = {"a": 1}         # dict: key-value, mutable
-t = (5,)             # tuple: ordered, immutable
-st = set()           # set: unique, unordered
+def user_details(name, gmail="Not found"):
+    return name, gmail
+
+print(user_details("Adnan", "a@gmail.com"))
+print(user_details("Rahul"))
+print(user_details(gmail="m@gmail.com", name="Mohit"))
+
+def pack(*args, **kwargs):
+    print("Tuple:", args, "| Dict:", kwargs)
+
+pack(10, 20, role="admin")
 ```
 
 **Key Takeaways:**
-- Choose str for text, list for ordered collections, dict for labeled records.
-- Choose tuple for locked data and set for unique elements.
-- Practice with the chapter quizzes and Final Revision Test.
+- Define functions with def before calling them (no hoisting in Python).
+- return exits the function immediately and packs multiple values into a tuple.
+- *args collects extra positional values as a tuple; **kwargs collects keyword pairs as a dict.
 
-**Common Mistake:** Confusing {} (empty dict) with set() (empty set), or (5) (int) with (5,) (1-element tuple).
+**Common Mistake:** Calling a function above its def block (NameError), or forgetting that **kwargs requires keyword=value pairs.
+
+---
+
+## Scene 16: Advanced Functions: lambda, map, filter & zip
+*Class 28-Nov-2026 | Start: `00:27:26.700` | Audio Duration: `77.400s` | Frames: `2359`*
+
+In the second half of Class 28, we explored four powerful functional tools: lambda, map, filter, and zip. First, a lambda function is a compact, single-line anonymous function written as lambda x, y: x + y — perfect for quick operations without writing a full def block. Second, map(func, iterable) applies a function to every element of a list, tuple, or string. Just like in JavaScript, it transforms each item, but in Python, map() returns a lazy map object, so we wrap it in list() or tuple() to see the results. Third, filter(func, iterable) tests each element against a True/False condition and keeps only the elements that pass — again wrapped in list(). Fourth, zip(iter1, iter2) pairs elements from two iterables side by side into tuples, like zipping student names with their scores. Together with our 7-option function-based Product Manager assignment, these four tools make your Python code concise and expressive!
+
+```python
+add = lambda x, y: x + y
+print("Lambda:", add(10, 20))
+
+nums = [1, 2, 3, 4, 5]
+print("Map:", list(map(lambda n: n * 2, nums)))
+print("Filter:", list(filter(lambda n: n % 2 == 0, nums)))
+
+names = ["Aman", "Mohit"]
+scores = [85, 92]
+print("Zip:", list(zip(names, scores)))
+```
+
+**Key Takeaways:**
+- lambda creates a one-line inline function without def.
+- map() transforms every element; filter() keeps elements where the condition is True.
+- Wrap map(), filter(), and zip() in list() to materialize the result.
+
+**Common Mistake:** Printing map(...) or filter(...) directly and seeing a memory object instead of wrapping it with list().
+
+---
+
+## Scene 17: Exception Handling & File/JSON Handling
+*Class 30-Nov-2026 | Start: `00:28:45.333` | Audio Duration: `89.784s` | Frames: `2730`*
+
+Welcome to Class 30! Today we tackle two pillars of real-world software: Exception Handling and File Handling. Normally, when Python hits a runtime error like converting 'abc' with int() or dividing by zero, the whole program crashes. Using try and except — Python's version of try/catch — we catch errors gracefully. We can catch specific errors like ValueError and ZeroDivisionError, or catch any runtime error with 'except Exception as e:' to inspect the message. Remember, SyntaxError cannot be caught at runtime! Next, File Handling lets our scripts create, read, and update files on disk using open(path, mode) and close(). Use 'w' mode to write (it creates the file or overwrites existing content), 'a' mode to append to the end, and 'r' mode to read. Even better, use 'with open(...) as file:' so Python closes the file automatically! And when storing structured data like our product list, import the json module: json.dump(data, file, indent=4) saves formatted JSON, and json.load(file) reads it right back into Python lists and dictionaries.
+
+```python
+try:
+    num = int("abc")
+    print(10 / num)
+except ValueError:
+    print("Invalid integer!")
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+
+import json
+data = [{"name": "Aman", "age": 20}]
+text = json.dumps(data, indent=2)
+print(json.loads(text))
+```
+
+**Key Takeaways:**
+- try / except prevents runtime crashes from ValueError, ZeroDivisionError, or FileNotFoundError.
+- 'w' overwrites, 'a' appends, and 'r' reads; 'with open()' auto-closes files.
+- json.dump() writes structured Python data; json.load() reads it back.
+
+**Common Mistake:** Opening an existing file in 'w' mode expecting to add lines — 'w' erases the old content; use 'a' to append.
+
+---
+
+## Scene 18: Persistent JSON & OOPs Fundamentals
+*Class 01-Dec-2026 | Start: `00:30:16.333` | Audio Duration: `93.912s` | Frames: `2854`*
+
+Welcome to Class 1st December! We begin by upgrading our Product Manager with persistent JSON storage using two clean functions: load_data() wraps json.load() inside try/except so if data.json doesn't exist yet, it safely returns an empty list [], and save_data(data) writes the updated list back using json.dump(data, file, indent=4). Then we enter one of the most important topics in all of software engineering: Object-Oriented Programming, or OOPs! As projects grow to manage Customers, Products, and Orders, keeping flat functions in one file gets messy. OOPs solves this by grouping related data and behavior inside a Class — a blueprint or template created with the class keyword. In fact, Python's int, float, bool, and str are all built-in classes! When we create obj = Car(), obj is an Object (an instance of the Car class). Inside a class, variables are called Attributes, and functions are called Methods. Every instance method must take 'self' as its first parameter — self represents the current instance, letting you access self.name or call self.greet() cleanly!
+
+```python
+class Car:
+    name = "Swift"
+
+    def greet(self):
+        print("Hello from Car!")
+
+    def show(self):
+        self.greet()
+        print("Car name:", self.name)
+
+obj = Car()
+obj.show()
+```
+
+**Key Takeaways:**
+- load_data() + save_data() with try/except makes JSON storage crash-proof.
+- A Class is a blueprint; an Object (obj = Car()) is a concrete instance.
+- Every class method must accept self as its first parameter to access attributes and methods.
+
+**Common Mistake:** Forgetting self in def show(self): — calling obj.show() then raises TypeError: takes 0 positional arguments but 1 was given.
+
+---
+
+## Scene 19: Final Recap & Course Completion
+*Classes 23 Nov – 01 Dec Recap | Start: `00:31:51.467` | Audio Duration: `88.104s` | Frames: `2680`*
+
+Congratulations! You have completed all eight classes of Module 13 — from Python Data Structures all the way to OOPs! Let's do a quick mental checklist of everything you now command. Strings are ordered and immutable; Lists are ordered and mutable with methods like append, extend, pop, and sort. Dictionaries store key-value pairs; Tuples lock ordered data; Sets enforce unique values with union, intersection, difference, and symmetric difference. Built-in modules math, time, and random power real logic like our 3-round Rock-Paper-Scissors game. Functions with def, return, *args, **kwargs, plus lambda, map, filter, and zip make your code modular and expressive. Exception handling with try/except and File/JSON handling with open(), json.load(), and json.dump() keep your apps crash-proof and persistent. And OOPs classes, objects, attributes, methods, and self prepare you for building scalable real-world applications. Head over to the interactive visualizers, Python playground, and Final Revision Test on the website to lock in your mastery!
+
+```python
+# 8-Class Mastery Summary
+s = "madam"              # str: ordered, immutable
+li = [1, 2, 3]           # list: ordered, mutable
+d = {"a": 1}             # dict: key-value, mutable
+t = (5,)                 # tuple: ordered, immutable
+st = set()               # set: unique, unordered
+fn = lambda x: x * 2     # functions & lambdas
+class App: pass          # OOPs blueprint
+```
+
+**Key Takeaways:**
+- Mastered all 5 core data structures + math, time, random modules.
+- Mastered functions (*args/**kwargs/lambda/map/filter/zip) and try/except.
+- Mastered Text/JSON file persistence and OOPs (class, object, self).
+
+**Common Mistake:** Confusing {} (empty dict) with set() (empty set), or forgetting self in a class method.
 
 ---

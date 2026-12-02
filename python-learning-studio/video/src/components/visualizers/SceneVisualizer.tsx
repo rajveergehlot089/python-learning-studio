@@ -16,8 +16,14 @@ import {
   Scene12Visualizer,
   Scene13Visualizer,
   Scene14Visualizer,
-  Scene15Visualizer,
 } from "./AdvancedVisualizers";
+import {
+  Scene15Visualizer,
+  Scene16Visualizer,
+  Scene17Visualizer,
+  Scene18Visualizer,
+  Scene19Visualizer,
+} from "./ModuleExtensionVisualizers";
 
 interface SceneVisualizerProps {
   sceneNumber: number;
@@ -58,7 +64,15 @@ export const SceneVisualizer: React.FC<SceneVisualizerProps> = ({
     case 14:
       return <Scene14Visualizer durationFrames={durationFrames} />;
     case 15:
-    default:
       return <Scene15Visualizer durationFrames={durationFrames} />;
+    case 16:
+      return <Scene16Visualizer durationFrames={durationFrames} />;
+    case 17:
+      return <Scene17Visualizer durationFrames={durationFrames} />;
+    case 18:
+      return <Scene18Visualizer durationFrames={durationFrames} />;
+    case 19:
+    default:
+      return <Scene19Visualizer durationFrames={durationFrames} />;
   }
 };

@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:02,120
+Congratulations!
+
+2
+00:00:02,070 --> 00:00:10,130
+You have completed all eight classes of Module 13 — from Python Data Structures all the way to OOPs!
+
+3
+00:00:10,130 --> 00:00:15,156
+Let's do a quick mental checklist of everything you now command.
+
+4
+00:00:15,156 --> 00:00:25,273
+Strings are ordered and immutable; Lists are ordered and mutable with methods like append, extend, pop, and sort.
+
+5
+00:00:25,273 --> 00:00:37,031
+Dictionaries store key-value pairs; Tuples lock ordered data; Sets enforce unique values with union, intersection, difference, and symmetric difference.
+
+6
+00:00:37,031 --> 00:00:45,039
+Built-in modules math, time, and random power real logic like our 3-round Rock-Paper-Scissors game.
+
+7
+00:00:45,039 --> 00:00:57,447
+Functions with def, return, *args, **kwargs, plus lambda, map, filter, and zip make your code modular and expressive.
+
+8
+00:00:57,447 --> 00:01:09,453
+Exception handling with try/except and File/JSON handling with open(), json.load(), and json.dump() keep your apps crash-proof and persistent.
+
+9
+00:01:09,453 --> 00:01:18,645
+And OOPs classes, objects, attributes, methods, and self prepare you for building scalable real-world applications.
+
+10
+00:01:18,645 --> 00:01:28,033
+Head over to the interactive visualizers, Python playground, and Final Revision Test on the website to lock in your mastery!
+

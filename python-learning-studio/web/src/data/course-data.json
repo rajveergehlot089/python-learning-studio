@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "title": "Python Learning Studio — Complete Python Data Structures & Built-in Modules Masterclass",
+    "title": "Python Learning Studio — Complete Python Masterclass (Classes 23 Nov – 01 Dec 2026)",
     "cohort": "WSB-215 Cohort-09",
     "milestone": "Milestone 07",
     "module": "Week 1 Module 13",
-    "totalChapters": 5,
-    "totalScenes": 15,
+    "totalChapters": 8,
+    "totalScenes": 19,
     "language": "Python 3"
   },
   "chapters": [
@@ -33,11 +33,26 @@
       "code": "word = \"madam\"\nfinal = \"\"\n\nfor i in range(len(word) - 1, -1, -1):\n    final += word[i]\n\nif word == final:\n    print(\"Yes, palindrome\")\nelse:\n    print(\"Not a palindrome\")",
       "expectedOutput": "Yes, palindrome",
       "lineByLineExplanation": [
-        { "line": "word = \"madam\"", "explanation": "Stores the target word in a string variable." },
-        { "line": "final = \"\"", "explanation": "Initializes an empty string to build the reversed word." },
-        { "line": "for i in range(len(word) - 1, -1, -1):", "explanation": "Loops backwards from the last valid index (4) down to 0 (since -1 is exclusive)." },
-        { "line": "    final += word[i]", "explanation": "Concatenates each character from right to left into final." },
-        { "line": "if word == final:", "explanation": "Compares the original string with the reversed string for equality." }
+        {
+          "line": "word = \"madam\"",
+          "explanation": "Stores the target word in a string variable."
+        },
+        {
+          "line": "final = \"\"",
+          "explanation": "Initializes an empty string to build the reversed word."
+        },
+        {
+          "line": "for i in range(len(word) - 1, -1, -1):",
+          "explanation": "Loops backwards from the last valid index (4) down to 0 (since -1 is exclusive)."
+        },
+        {
+          "line": "    final += word[i]",
+          "explanation": "Concatenates each character from right to left into final."
+        },
+        {
+          "line": "if word == final:",
+          "explanation": "Compares the original string with the reversed string for equality."
+        }
       ],
       "commonMistakes": [
         "Trying to mutate a character in place like word[0] = 'x', which raises TypeError: 'str' object does not support item assignment.",
@@ -63,7 +78,12 @@
           "id": "c1-q1",
           "type": "output-prediction",
           "question": "What is the output of:\nword = \"hello\"\nprint(word[0:5:2])",
-          "options": ["hel", "hlo", "elo", "hl"],
+          "options": [
+            "hel",
+            "hlo",
+            "elo",
+            "hl"
+          ],
           "correctIndex": 1,
           "explanation": "Slicing [0:5:2] starts at index 0 ('h'), steps by 2 to index 2 ('l'), and steps by 2 to index 4 ('o'), producing 'hlo'."
         },
@@ -115,10 +135,22 @@
       "code": "li = [1, 2, 3, 87, 353, 200]\nmax_num = li[0]\nsecond_max = li[0]\n\nfor v in li:\n    if v > max_num:\n        second_max = max_num\n        max_num = v\n    elif v < max_num and v > second_max:\n        second_max = v\n\nprint(\"Max:\", max_num)\nprint(\"Second Max:\", second_max)",
       "expectedOutput": "Max: 353\nSecond Max: 200",
       "lineByLineExplanation": [
-        { "line": "max_num = li[0]", "explanation": "Assumes the first element is the largest so far." },
-        { "line": "second_max = li[0]", "explanation": "Initializes second_max to the first element as a baseline." },
-        { "line": "if v > max_num:", "explanation": "When a new maximum is found, demote the old max_num to second_max before updating max_num." },
-        { "line": "elif v < max_num and v > second_max:", "explanation": "Handles the critical edge case where the second largest number appears AFTER the largest number (like 200 after 353)." }
+        {
+          "line": "max_num = li[0]",
+          "explanation": "Assumes the first element is the largest so far."
+        },
+        {
+          "line": "second_max = li[0]",
+          "explanation": "Initializes second_max to the first element as a baseline."
+        },
+        {
+          "line": "if v > max_num:",
+          "explanation": "When a new maximum is found, demote the old max_num to second_max before updating max_num."
+        },
+        {
+          "line": "elif v < max_num and v > second_max:",
+          "explanation": "Handles the critical edge case where the second largest number appears AFTER the largest number (like 200 after 353)."
+        }
       ],
       "commonMistakes": [
         "Forgetting the elif branch in Second Max — if 200 comes after 353, without elif it would be ignored and second_max would stay 87.",
@@ -144,7 +176,12 @@
           "id": "c2-q1",
           "type": "output-prediction",
           "question": "What is the output of:\nli = [10, 20, 30, \"hello\", True]\nprint(li[2:-1])",
-          "options": ["[30, 'hello', True]", "[30, 'hello']", "[20, 30, 'hello']", "['hello', True]"],
+          "options": [
+            "[30, 'hello', True]",
+            "[30, 'hello']",
+            "[20, 30, 'hello']",
+            "['hello', True]"
+          ],
           "correctIndex": 1,
           "explanation": "Index 2 is 30 and index -1 is True (exclusive), so slicing stops right before True and returns [30, 'hello']."
         },
@@ -196,10 +233,22 @@
       "code": "data = {\n    \"name\": \"Rahul\",\n    \"phone\": 9876543210,\n    True: \"active\"\n}\n\ndata[\"name\"] = \"Aman\"\ndata[\"address\"] = \"Jaipur\"\n\nfor k in data:\n    print(k, \"->\", data[k])",
       "expectedOutput": "name -> Aman\nphone -> 9876543210\nTrue -> active\naddress -> Jaipur",
       "lineByLineExplanation": [
-        { "line": "data = {\"name\": \"Rahul\", ...}", "explanation": "Creates a dictionary with string keys and even a boolean key True." },
-        { "line": "data[\"name\"] = \"Aman\"", "explanation": "Updates the existing 'name' key because dictionaries are mutable." },
-        { "line": "data[\"address\"] = \"Jaipur\"", "explanation": "Adds a brand-new key-value pair since 'address' did not exist." },
-        { "line": "for k in data:", "explanation": "Looping directly over a dictionary iterates over its keys." }
+        {
+          "line": "data = {\"name\": \"Rahul\", ...}",
+          "explanation": "Creates a dictionary with string keys and even a boolean key True."
+        },
+        {
+          "line": "data[\"name\"] = \"Aman\"",
+          "explanation": "Updates the existing 'name' key because dictionaries are mutable."
+        },
+        {
+          "line": "data[\"address\"] = \"Jaipur\"",
+          "explanation": "Adds a brand-new key-value pair since 'address' did not exist."
+        },
+        {
+          "line": "for k in data:",
+          "explanation": "Looping directly over a dictionary iterates over its keys."
+        }
       ],
       "commonMistakes": [
         "Appending to a list while iterating over that same list in a for loop, which causes an infinite loop.",
@@ -225,7 +274,12 @@
           "id": "c3-q1",
           "type": "output-prediction",
           "question": "What is printed?\nx = \"hello\"\nx.upper()\nprint(x)",
-          "options": ["HELLO", "hello", "Hello", "TypeError"],
+          "options": [
+            "HELLO",
+            "hello",
+            "Hello",
+            "TypeError"
+          ],
           "correctIndex": 1,
           "explanation": "Strings are immutable. x.upper() returns a new uppercase string, but since it wasn't assigned back to x, x remains 'hello'."
         },
@@ -277,10 +331,22 @@
       "code": "A = {1, 2, 3, 4, 5}\nB = {4, 5, 6, 7, 8}\n\nprint(\"Union:\", A | B)\nprint(\"Intersection:\", A & B)\nprint(\"Difference:\", A - B)\nprint(\"Symmetric Diff:\", A ^ B)",
       "expectedOutput": "Union: {1, 2, 3, 4, 5, 6, 7, 8}\nIntersection: {4, 5}\nDifference: {1, 2, 3}\nSymmetric Diff: {1, 2, 3, 6, 7, 8}",
       "lineByLineExplanation": [
-        { "line": "A | B", "explanation": "Union: combines all unique elements from both sets." },
-        { "line": "A & B", "explanation": "Intersection: keeps only elements present in both A and B." },
-        { "line": "A - B", "explanation": "Difference: elements in A that are NOT in B." },
-        { "line": "A ^ B", "explanation": "Symmetric Difference: elements in A or B, excluding elements in both." }
+        {
+          "line": "A | B",
+          "explanation": "Union: combines all unique elements from both sets."
+        },
+        {
+          "line": "A & B",
+          "explanation": "Intersection: keeps only elements present in both A and B."
+        },
+        {
+          "line": "A - B",
+          "explanation": "Difference: elements in A that are NOT in B."
+        },
+        {
+          "line": "A ^ B",
+          "explanation": "Symmetric Difference: elements in A or B, excluding elements in both."
+        }
       ],
       "commonMistakes": [
         "Writing {} expecting an empty set — {} creates an empty dict; use set() for an empty set.",
@@ -301,7 +367,12 @@
           "id": "c4-q1",
           "type": "mcq",
           "question": "What is the type of `x = (5)` in Python?",
-          "options": ["tuple", "int", "list", "set"],
+          "options": [
+            "tuple",
+            "int",
+            "list",
+            "set"
+          ],
           "correctIndex": 1,
           "explanation": "Without a trailing comma, parentheses around a single value are just grouping, so (5) is an int. Use (5,) for a 1-element tuple."
         },
@@ -322,7 +393,12 @@
           "id": "c4-q3",
           "type": "mcq",
           "question": "How do you create an empty set in Python?",
-          "options": ["{}", "set()", "[]", "()"],
+          "options": [
+            "{}",
+            "set()",
+            "[]",
+            "()"
+          ],
           "correctIndex": 1,
           "explanation": "{} creates an empty dictionary. To create an empty set, you must call set()."
         }
@@ -344,10 +420,22 @@
       "code": "import random\n\nrandom.seed(10)\nuser_point = 0\nbot_point = 0\nchoices = [\"rock\", \"paper\", \"scissor\"]\ndemo_user = [\"rock\", \"paper\", \"scissor\"]\n\nfor r in range(1, 4):\n    user_choice = demo_user[r - 1]\n    bot_choice = random.choice(choices)\n    if user_choice == bot_choice:\n        pass\n    elif (\n        (user_choice == \"rock\" and bot_choice == \"scissor\")\n        or (user_choice == \"scissor\" and bot_choice == \"paper\")\n        or (user_choice == \"paper\" and bot_choice == \"rock\")\n    ):\n        user_point += 1\n    else:\n        bot_point += 1\n\nprint(f\"You: {user_point} | Bot: {bot_point}\")",
       "expectedOutput": "You: 3 | Bot: 0",
       "lineByLineExplanation": [
-        { "line": "for r in range(1, 4):", "explanation": "Runs exactly 3 rounds (1, 2, 3) because 4 is exclusive." },
-        { "line": "bot_choice = random.choice(choices)", "explanation": "Picks one random move from ['rock', 'paper', 'scissor']." },
-        { "line": "if user_choice == bot_choice:", "explanation": "Checks for a draw first so neither player gets a point." },
-        { "line": "elif (...):", "explanation": "Checks all 3 winning combinations for the user and increments user_point." }
+        {
+          "line": "for r in range(1, 4):",
+          "explanation": "Runs exactly 3 rounds (1, 2, 3) because 4 is exclusive."
+        },
+        {
+          "line": "bot_choice = random.choice(choices)",
+          "explanation": "Picks one random move from ['rock', 'paper', 'scissor']."
+        },
+        {
+          "line": "if user_choice == bot_choice:",
+          "explanation": "Checks for a draw first so neither player gets a point."
+        },
+        {
+          "line": "elif (...):",
+          "explanation": "Checks all 3 winning combinations for the user and increments user_point."
+        }
       ],
       "commonMistakes": [
         "Thinking random.randint(1, 10) excludes 10 — unlike range(1, 10), randint(a, b) is inclusive of BOTH a and b.",
@@ -367,7 +455,12 @@
           "id": "c5-q1",
           "type": "mcq",
           "question": "Which range of integers can `random.randint(1, 5)` return?",
-          "options": ["1, 2, 3, 4", "1, 2, 3, 4, 5", "0, 1, 2, 3, 4", "2, 3, 4"],
+          "options": [
+            "1, 2, 3, 4",
+            "1, 2, 3, 4, 5",
+            "0, 1, 2, 3, 4",
+            "2, 3, 4"
+          ],
           "correctIndex": 1,
           "explanation": "random.randint(a, b) includes BOTH endpoints a and b."
         },
@@ -375,7 +468,12 @@
           "id": "c5-q2",
           "type": "output-prediction",
           "question": "What does `math.ceil(4.1)` and `math.floor(4.9)` return?",
-          "options": ["4 and 5", "5 and 4", "4 and 4", "5 and 5"],
+          "options": [
+            "4 and 5",
+            "5 and 4",
+            "4 and 4",
+            "5 and 5"
+          ],
           "correctIndex": 1,
           "explanation": "math.ceil() always rounds UP to the nearest integer (5), and math.floor() always rounds DOWN (4)."
         },
@@ -383,9 +481,249 @@
           "id": "c5-q3",
           "type": "mcq",
           "question": "Which module function pauses program execution for a given number of seconds?",
-          "options": ["time.ctime()", "time.sleep(secs)", "time.localtime()", "math.fabs()"],
+          "options": [
+            "time.ctime()",
+            "time.sleep(secs)",
+            "time.localtime()",
+            "math.fabs()"
+          ],
           "correctIndex": 1,
           "explanation": "time.sleep(secs) pauses execution for the specified number of seconds."
+        }
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "number": 6,
+      "classDate": "28-Nov-2026",
+      "title": "Functions, 5 Argument Types & Advanced Functions",
+      "subtitle": "def, return, Positional/Default/Keyword/*args/**kwargs, lambda, map, filter & zip",
+      "simpleExplanation": "Functions let you package reusable logic under a name using the def keyword. Unlike JavaScript, Python does not hoist functions—you must define a function before calling it. A return statement sends back a value (or a tuple of multiple values) and stops the function immediately. Python supports five argument styles (Positional, Default, Keyword, *args, **kwargs) plus concise functional tools: lambda, map(), filter(), and zip().",
+      "syntaxExamples": [
+        {
+          "label": "Default & Keyword Arguments",
+          "code": "def user_details(name, gmail='Not found'):\n    print(name, gmail)\n\nuser_details('Rahul')\nuser_details(gmail='m@gmail.com', name='Mohit')"
+        },
+        {
+          "label": "*args (Tuple) & **kwargs (Dict)",
+          "code": "def pack(*args, **kwargs):\n    print(args, kwargs)\n\npack(10, 20, role='admin')"
+        },
+        {
+          "label": "lambda, map, filter & zip",
+          "code": "nums = [1, 2, 3, 4]\nprint(list(map(lambda n: n * 2, nums)))\nprint(list(filter(lambda n: n % 2 == 0, nums)))"
+        }
+      ],
+      "code": "def get_info():\n    return \"Aman\", 20, \"Jaipur\"\n\nprint(\"Returned tuple:\", get_info())\n\nnums = [1, 2, 3, 4, 5]\ndoubled = list(map(lambda n: n * 2, nums))\nevens = list(filter(lambda n: n % 2 == 0, nums))\nprint(\"Doubled:\", doubled)\nprint(\"Evens:\", evens)",
+      "expectedOutput": "Returned tuple: ('Aman', 20, 'Jaipur')\nDoubled: [2, 4, 6, 8, 10]\nEvens: [2, 4]",
+      "lineByLineExplanation": [
+        {
+          "line": "def get_info():",
+          "explanation": "Defines a user-defined function using the def keyword."
+        },
+        {
+          "line": "    return \"Aman\", 20, \"Jaipur\"",
+          "explanation": "Returns multiple comma-separated values automatically packed into a tuple."
+        },
+        {
+          "line": "doubled = list(map(lambda n: n * 2, nums))",
+          "explanation": "Applies an inline lambda to every element and converts the map object to a list."
+        },
+        {
+          "line": "evens = list(filter(lambda n: n % 2 == 0, nums))",
+          "explanation": "Keeps only elements where the lambda returns True."
+        }
+      ],
+      "commonMistakes": [
+        "Calling a function above its def block, which raises NameError (no hoisting in Python).",
+        "Forgetting to wrap map(), filter(), or zip() in list() and printing a memory object instead.",
+        "Passing positional values to **kwargs instead of keyword=value pairs."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c6-t1",
+          "title": "Function-Based Product Manager (In-Class Assignment)",
+          "prompt": "Organize Add, View, Search by Name, and Calculate Total into separate functions operating on a shared list of product dictionaries.",
+          "solution": "products = [{'name': 'Laptop', 'price': 55000}, {'name': 'Mouse', 'price': 800}]\ndef calc_total(items):\n    return sum(p['price'] for p in items)\nprint('Total:', calc_total(products))"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c6-q1",
+          "type": "output-prediction",
+          "question": "What type does *data receive inside:\ndef fn(*data):\n    return type(data)",
+          "options": [
+            "list",
+            "dict",
+            "tuple",
+            "set"
+          ],
+          "correctIndex": 2,
+          "explanation": "*args collects arbitrary positional arguments into a tuple, whereas **kwargs collects keyword arguments into a dict."
+        },
+        {
+          "id": "c6-q2",
+          "type": "mcq",
+          "question": "What happens if you call greet() on line 1 and write def greet(): on line 3 in Python?",
+          "options": [
+            "It works via hoisting like JavaScript",
+            "Raises NameError because greet is not defined yet",
+            "Prints None",
+            "Raises SyntaxError"
+          ],
+          "correctIndex": 1,
+          "explanation": "Python executes top-to-bottom and does not hoist function definitions; a function must be defined before it is called."
+        }
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "number": 7,
+      "classDate": "30-Nov-2026",
+      "title": "Exception Handling & File Handling (Text + JSON)",
+      "subtitle": "try / except, ValueError, ZeroDivisionError, open() modes ('w','a','r'), with & json",
+      "simpleExplanation": "Exception handling with try/except stops your program from crashing when unexpected runtime errors happen (like converting 'abc' to int or dividing by 0). File handling lets Python read and write persistent files on disk using open(path, mode), where 'w' writes/overwrites, 'a' appends, and 'r' reads. Using 'with open(...)' closes the file automatically, and the built-in json module lets you save and load structured lists/dicts via json.dump() and json.load().",
+      "syntaxExamples": [
+        {
+          "label": "Specific Exception Handling",
+          "code": "try:\n    n = int('abc')\nexcept ValueError:\n    print('Please enter an integer')\nexcept Exception as e:\n    print('Error:', e)"
+        },
+        {
+          "label": "with open() Text Modes",
+          "code": "with open('notes.txt', 'w') as f:\n    f.write('Hello\\n')\nwith open('notes.txt', 'a') as f:\n    f.write('World\\n')"
+        },
+        {
+          "label": "JSON Serialization",
+          "code": "import json\ns = json.dumps([{'name': 'Aman'}], indent=2)\nprint(json.loads(s))"
+        }
+      ],
+      "code": "for raw in [\"abc\", \"0\", \"5\"]:\n    try:\n        num = int(raw)\n        print(f\"10 / {num} =\", 10 / num)\n    except ValueError:\n        print(f\"ValueError: '{raw}' is not an integer\")\n    except ZeroDivisionError:\n        print(\"ZeroDivisionError: Cannot divide by zero\")",
+      "expectedOutput": "ValueError: 'abc' is not an integer\nZeroDivisionError: Cannot divide by zero\n10 / 5 = 2.0",
+      "lineByLineExplanation": [
+        {
+          "line": "try:",
+          "explanation": "Wraps risky code that may raise a runtime exception."
+        },
+        {
+          "line": "    num = int(raw)",
+          "explanation": "Raises ValueError if raw cannot be parsed as an integer."
+        },
+        {
+          "line": "except ValueError:",
+          "explanation": "Runs only when a ValueError occurs, keeping the loop alive."
+        },
+        {
+          "line": "except ZeroDivisionError:",
+          "explanation": "Runs only when dividing by zero."
+        }
+      ],
+      "commonMistakes": [
+        "Trying to catch a SyntaxError with try/except (syntax errors happen before execution).",
+        "Opening an existing file in 'w' mode when you meant 'a'—'w' overwrites the entire file.",
+        "Reading a missing file in 'r' mode without try/except (raises FileNotFoundError)."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c7-t1",
+          "title": "Safe JSON Loader",
+          "prompt": "Write a try/except block that parses a JSON string and returns [] if it fails.",
+          "solution": "import json\ntry:\n    data = json.loads('[1, 2, 3]')\nexcept Exception:\n    data = []\nprint(data)"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c7-q1",
+          "type": "mcq",
+          "question": "Which file mode creates a file if missing AND overwrites its existing contents?",
+          "options": [
+            "'r'",
+            "'w'",
+            "'a'",
+            "'x'"
+          ],
+          "correctIndex": 1,
+          "explanation": "'w' (write mode) creates the file if it doesn't exist and truncates/overwrites any existing content. Use 'a' to append."
+        },
+        {
+          "id": "c7-q2",
+          "type": "mcq",
+          "question": "Which type of error CANNOT be caught by a try/except block?",
+          "options": [
+            "ValueError",
+            "ZeroDivisionError",
+            "FileNotFoundError",
+            "SyntaxError"
+          ],
+          "correctIndex": 3,
+          "explanation": "SyntaxError occurs during parsing before runtime execution, so try/except cannot catch it in the same file."
+        }
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "number": 8,
+      "classDate": "01-Dec-2026",
+      "title": "Persistent JSON App & OOPs Fundamentals",
+      "subtitle": "load_data()/save_data(), Class vs Object, Attributes, Methods & self",
+      "simpleExplanation": "First, we make our Product Manager persistent by splitting JSON reading and writing into load_data() (safe with try/except) and save_data(data). Then we introduce Object-Oriented Programming (OOPs): a Class is a blueprint (like class Car:), and an Object (obj = Car()) is a real instance created from it. Variables inside a class are Attributes, functions inside a class are Methods, and every instance method must take self as its first parameter to refer to the current object.",
+      "syntaxExamples": [
+        {
+          "label": "Crash-Proof JSON Helper",
+          "code": "def load_data():\n    try:\n        with open('data.json', 'r') as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []"
+        },
+        {
+          "label": "Class, Object & self",
+          "code": "class Car:\n    name = 'Swift'\n    def show(self):\n        print('Car:', self.name)\n\nobj = Car()\nobj.show()"
+        }
+      ],
+      "code": "class Car:\n    name = \"Swift\"\n\n    def greet(self):\n        print(\"Hello from Car!\")\n\n    def show(self):\n        self.greet()\n        print(\"Car name:\", self.name)\n\nobj = Car()\nprint(\"Attribute:\", obj.name)\nobj.show()",
+      "expectedOutput": "Attribute: Swift\nHello from Car!\nCar name: Swift",
+      "lineByLineExplanation": [
+        {
+          "line": "class Car:",
+          "explanation": "Defines a user-defined class blueprint named Car."
+        },
+        {
+          "line": "    name = \"Swift\"",
+          "explanation": "Defines a class attribute stored on Car."
+        },
+        {
+          "line": "    def show(self):",
+          "explanation": "Defines an instance method; self receives the calling object automatically."
+        },
+        {
+          "line": "        self.greet()",
+          "explanation": "Calls another method on the same instance via self."
+        },
+        {
+          "line": "obj = Car()",
+          "explanation": "Instantiates an Object from the Car blueprint."
+        }
+      ],
+      "commonMistakes": [
+        "Omitting self from a method definition (def show():) — calling obj.show() then raises TypeError: takes 0 positional arguments but 1 was given.",
+        "Writing print(name) instead of print(self.name) inside a class method."
+      ],
+      "practiceTasks": [
+        {
+          "id": "c8-t1",
+          "title": "Student Class with self",
+          "prompt": "Create a Student class with attributes name and course, and a display(self) method that prints both.",
+          "solution": "class Student:\n    name = 'Rajveer'\n    course = 'WSB-215'\n    def display(self):\n        print(self.name, '-', self.course)\n\ns = Student()\ns.display()"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "c8-q1",
+          "type": "find-the-error",
+          "question": "What happens when you run:\nclass Car:\n    def show():\n        print('Hi')\nCar().show()",
+          "options": [
+            "Prints 'Hi'",
+            "Raises TypeError: Car.show() takes 0 positional arguments but 1 was given",
+            "Raises NameError",
+            "Prints None"
+          ],
+          "correctIndex": 1,
+          "explanation": "Python automatically passes the instance as the first argument (self) to instance methods; forgetting self causes a TypeError."
         }
       ]
     }
@@ -396,7 +734,12 @@
       "classRef": "Class 23",
       "type": "mcq",
       "question": "Which built-in function lists all methods and attributes available on a string or module?",
-      "options": ["list()", "dir()", "help_all()", "methods()"],
+      "options": [
+        "list()",
+        "dir()",
+        "help_all()",
+        "methods()"
+      ],
       "correctIndex": 1,
       "explanation": "dir(str) or dir(math) returns a list of all available attributes and methods."
     },
@@ -405,7 +748,12 @@
       "classRef": "Class 23",
       "type": "output-prediction",
       "question": "What does `'  hi  '.strip()` return?",
-      "options": ["'hi'", "'  hi'", "'hi  '", "'h i'"],
+      "options": [
+        "'hi'",
+        "'  hi'",
+        "'hi  '",
+        "'h i'"
+      ],
       "correctIndex": 0,
       "explanation": ".strip() removes leading and trailing whitespace while leaving middle spaces untouched."
     },
@@ -414,7 +762,12 @@
       "classRef": "Class 24",
       "type": "mcq",
       "question": "Which operator checks if an element is NOT already in a list when removing duplicates?",
-      "options": ["!in", "not in", "exclude", "notin"],
+      "options": [
+        "!in",
+        "not in",
+        "exclude",
+        "notin"
+      ],
       "correctIndex": 1,
       "explanation": "Python uses the two-word membership operator 'not in' (e.g., if n not in unique:)."
     },
@@ -423,7 +776,12 @@
       "classRef": "Class 25",
       "type": "output-prediction",
       "question": "What is the result of:\nli = [1, 2]\nli.append([3, 4])\nprint(len(li))",
-      "options": ["4", "3", "2", "Error"],
+      "options": [
+        "4",
+        "3",
+        "2",
+        "Error"
+      ],
       "correctIndex": 1,
       "explanation": ".append([3, 4]) adds the entire list [3, 4] as a single nested element, so len(li) becomes 3."
     },
@@ -446,7 +804,12 @@
       "classRef": "Class 25",
       "type": "output-prediction",
       "question": "What is the output of:\ns = 'ab'\nwhile 'a' in s:\n    s = s[1:]\nprint(repr(s))",
-      "options": ["'b'", "''", "'ab'", "Infinite loop"],
+      "options": [
+        "'b'",
+        "''",
+        "'ab'",
+        "Infinite loop"
+      ],
       "correctIndex": 0,
       "explanation": "s[1:] drops 'a' from the front, leaving 'b'. Then 'a' in 'b' is False, so the loop terminates and prints 'b'."
     },
@@ -469,7 +832,12 @@
       "classRef": "Class 26",
       "type": "output-prediction",
       "question": "Given A = {1, 2, 3} and B = {3, 4, 5}, what is `A ^ B`?",
-      "options": ["{3}", "{1, 2, 3, 4, 5}", "{1, 2, 4, 5}", "{1, 2}"],
+      "options": [
+        "{3}",
+        "{1, 2, 3, 4, 5}",
+        "{1, 2, 4, 5}",
+        "{1, 2}"
+      ],
       "correctIndex": 2,
       "explanation": "A ^ B is symmetric difference: elements in A or B, but not in both (so 3 is excluded)."
     },
@@ -500,6 +868,62 @@
       ],
       "correctIndex": 1,
       "explanation": "random.uniform(20, 100) generates a float in [20, 100], and round(..., 2) formats it to 2 decimal places."
+    },
+    {
+      "id": "fr-ext-1",
+      "type": "mcq",
+      "classRef": "Class 28-Nov-2026",
+      "question": "Which argument syntax collects arbitrary keyword=value pairs into a dictionary?",
+      "options": [
+        "*args",
+        "**kwargs",
+        "default=None",
+        "lambda"
+      ],
+      "correctIndex": 1,
+      "explanation": "**kwargs packs any number of keyword arguments into a dictionary."
+    },
+    {
+      "id": "fr-ext-2",
+      "type": "output-prediction",
+      "classRef": "Class 28-Nov-2026",
+      "question": "What is the output of:\nprint(list(filter(lambda x: x > 2, [1, 2, 3, 4])))",
+      "options": [
+        "[False, False, True, True]",
+        "[3, 4]",
+        "[1, 2]",
+        "(3, 4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "filter() keeps only the elements for which the predicate returns True, and list() materializes [3, 4]."
+    },
+    {
+      "id": "fr-ext-3",
+      "type": "mcq",
+      "classRef": "Class 30-Nov-2026",
+      "question": "Which function writes a Python list/dict into a JSON file on disk?",
+      "options": [
+        "json.load()",
+        "json.dump()",
+        "file.read()",
+        "open(..., 'r')"
+      ],
+      "correctIndex": 1,
+      "explanation": "json.dump(data, file, indent=4) serializes Python objects into a JSON file, while json.load(file) reads them back."
+    },
+    {
+      "id": "fr-ext-4",
+      "type": "mcq",
+      "classRef": "Class 01-Dec-2026",
+      "question": "Inside a Python class method, what does 'self' represent?",
+      "options": [
+        "A built-in Python module",
+        "The current object/instance calling the method",
+        "A global variable",
+        "A static integer counter"
+      ],
+      "correctIndex": 1,
+      "explanation": "self refers to the current instance, allowing methods to access attributes (self.name) and other methods (self.greet())."
     }
   ]
 }

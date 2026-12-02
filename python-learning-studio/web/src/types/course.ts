@@ -14,7 +14,10 @@ export type VisualizerId =
   | 'sets'
   | 'modules'
   | 'product-manager'
-  | 'rps';
+  | 'rps'
+  | 'functions'
+  | 'files-exceptions'
+  | 'oops';
 
 export interface SyntaxExample {
   label: string;

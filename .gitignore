@@ -6,8 +6,10 @@ __pycache__/
 .pytest_cache/
 
 # Build outputs
+**/dist/
 web/dist/
 python-learning-studio/web/dist/
+backend-development-studio/web/dist/
 
 # OS & editor files
 .DS_Store

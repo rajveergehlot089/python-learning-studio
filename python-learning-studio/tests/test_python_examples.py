@@ -74,12 +74,28 @@ EXAMPLE_CASES: list[tuple[str, list[str]]] = [
         "15_rock_paper_scissors.py",
         ["--- Round 1 ---", "Bot chose:"],
     ),
+    (
+        "16_functions_and_arguments.py",
+        ["Returned tuple: ('Aman', 20, 'Jaipur')", "Kwargs dict:"],
+    ),
+    (
+        "17_advanced_functions.py",
+        ["Lambda sum: 30", "Map doubled: [2, 4, 6, 8, 10]", "Filter evens: [2, 4]"],
+    ),
+    (
+        "18_exceptions_and_files.py",
+        ["ValueError:", "ZeroDivisionError:", "Loaded JSON:"],
+    ),
+    (
+        "19_json_product_manager_and_oops.py",
+        ["Persisted JSON:", "Hello from Car!", "Car name: Swift"],
+    ),
 ]
 
 
-def test_all_15_examples_present() -> None:
+def test_all_19_examples_present() -> None:
     files = sorted(p.name for p in EXAMPLES_DIR.glob("*.py"))
-    assert len(files) == 15
+    assert len(files) == 19
     assert files == [name for name, _ in EXAMPLE_CASES]
 
 

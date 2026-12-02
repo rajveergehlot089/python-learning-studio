@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:09,490
+In the second half of Class 28, we explored four powerful functional tools: lambda, map, filter, and zip.
+
+2
+00:00:09,440 --> 00:00:23,580
+First, a lambda function is a compact, single-line anonymous function written as lambda x, y: x + y — perfect for quick operations without writing a full def block.
+
+3
+00:00:23,580 --> 00:00:31,666
+Second, map(func, iterable) applies a function to every element of a list, tuple, or string.
+
+4
+00:00:31,666 --> 00:00:44,804
+Just like in JavaScript, it transforms each item, but in Python, map() returns a lazy map object, so we wrap it in list() or tuple() to see the results.
+
+5
+00:00:44,804 --> 00:00:55,989
+Third, filter(func, iterable) tests each element against a True/False condition and keeps only the elements that pass — again wrapped in list().
+
+6
+00:00:55,989 --> 00:01:07,239
+Fourth, zip(iter1, iter2) pairs elements from two iterables side by side into tuples, like zipping student names with their scores.
+
+7
+00:01:07,239 --> 00:01:17,343
+Together with our 7-option function-based Product Manager assignment, these four tools make your Python code concise and expressive!
+
