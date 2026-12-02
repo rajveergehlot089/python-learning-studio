@@ -16,3 +16,4 @@ backend-development-studio/web/dist/
 Thumbs.db
 *.log
 .vercel/
+backend-development-studio/
