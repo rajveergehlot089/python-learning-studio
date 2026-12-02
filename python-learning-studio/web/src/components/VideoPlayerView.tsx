@@ -197,7 +197,7 @@ export function VideoPlayerView({
         </div>
         {savedTime > 0 && (
           <span className="badge badge-teal">
-            Saved position: {formatTime(savedTime)} (Scene {activeSceneIdx + 1}/15)
+            Saved position: {formatTime(savedTime)} (Scene {activeSceneIdx + 1}/{scenes.length})
           </span>
         )}
       </div>
@@ -226,7 +226,7 @@ export function VideoPlayerView({
                 </h3>
                 <p style={{ margin: '0 0 14px', maxWidth: 480, fontSize: '0.88rem', color: '#94a3b8' }}>
                   <code className="mono">/video/python-masterclass-1080p.mp4</code> is not
-                  available yet or still rendering. You can still browse all 15 scenes,
+                  available yet or still rendering. You can still browse all {scenes.length} scenes,
                   read the full narration transcript, and run every code snippet in the
                   Playground.
                 </p>
