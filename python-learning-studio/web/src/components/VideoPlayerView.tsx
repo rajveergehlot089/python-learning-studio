@@ -61,10 +61,14 @@ export function VideoPlayerView({
 
   const activeVideoSrc = activeFoundation
     ? `/video/classes/${activeFoundation.id}.mp4`
-    : '/video/python-masterclass-1080p.mp4';
+    : videoSourceId === 'masterclass-hinglish'
+      ? '/video/python-masterclass-hinglish-1080p.mp4'
+      : '/video/python-masterclass-1080p.mp4';
   const activeVttSrc = activeFoundation
     ? `/video/classes/${activeFoundation.id}.vtt`
-    : '/video/python-masterclass.vtt';
+    : videoSourceId === 'masterclass-hinglish'
+      ? '/video/python-masterclass-hinglish.vtt'
+      : '/video/python-masterclass.vtt';
 
   const scenes = scenesData.scenes;
   const activeScene = scenes[activeSceneIdx] ?? scenes[0];
@@ -225,7 +229,18 @@ export function VideoPlayerView({
             setIsPlaying(false);
           }}
         >
-          Full Masterclass (23 Nov – 01 Dec)
+          Full Masterclass (English)
+        </button>
+        <button
+          type="button"
+          className={`btn btn-sm ${videoSourceId === 'masterclass-hinglish' ? 'btn-primary' : ''}`}
+          onClick={() => {
+            setVideoSourceId('masterclass-hinglish');
+            setVideoError(false);
+            setIsPlaying(false);
+          }}
+        >
+          Full Masterclass (Hinglish — Playful)
         </button>
         {foundationClasses.map((fc) => (
           <button

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:02,345
+बधाई हो दोस्तों!
+
+2
+00:00:02,295 --> 00:00:07,818
+आपने पूरे Module 13 की ज़बरदस्त यात्रा पूरी कर ली है!
+
+3
+00:00:07,818 --> 00:00:12,665
+एक बार 30 second में पूरा rewind कर लेते हैं।
+
+4
+00:00:12,665 --> 00:00:32,257
+Strings text के लिए और immutable हैं; Lists बदलाव वाली ordered train हैं; Dictionaries label वाले lockers हैं; Tuples safety के लिए lock हैं — बस (5,) में comma मत भूलना; और Sets अनोखी VIP list हैं जहाँ खाली set के लिए set() लिखते हैं।
+
+5
+00:00:32,257 --> 00:00:49,145
+फिर हमने math, time, random से Rock-Paper-Scissors बनाया, Functions के पाँचों arguments और lambda-map-filter-zip सीखे, try-except और JSON से data को permanent बनाया, और OOPs में Class, Object और self का जादू समझा।
+
+6
+00:00:49,145 --> 00:00:59,183
+अब website के Interactive Visualizers, Python Playground और Quiz में जाकर खुद हाथ आज़माइए — खुश रहिए, कोडिंग करते रहिए!
+

@@ -1,0 +1,912 @@
+{
+  "courseTitle": "Python Learning Studio — Hinglish Masterclass (Playful & Easy)",
+  "fps": 30,
+  "totalScenes": 19,
+  "totalFrames": 36592,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "number": 1,
+      "title": "Cinematic Introduction (Hinglish)",
+      "audioFile": "audio/hinglish/scene-01.mp3",
+      "audioDurationSec": 65.184,
+      "durationFrames": 1992,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2116,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2066,
+          "endMs": 6556,
+          "text": "Python Learning Studio में आपका स्वागत है।"
+        },
+        {
+          "startMs": 6556,
+          "endMs": 14693,
+          "text": "सोचो, आप अपने kitchen या warehouse में सामान रख रहे हो — क्या आप पानी को कागज़ के थैले में रखोगे?"
+        },
+        {
+          "startMs": 14693,
+          "endMs": 16645,
+          "text": "बिल्कुल नहीं!"
+        },
+        {
+          "startMs": 16645,
+          "endMs": 20306,
+          "text": "हर चीज़ के लिए सही container चाहिए।"
+        },
+        {
+          "startMs": 20306,
+          "endMs": 41058,
+          "text": "ठीक वैसे ही, Python हमें पाँच super useful containers देता है, जिन्हें Data Structures कहते हैं: text के लिए String, बदल सकने वाली list के लिए List, label वाले locker के लिए Dictionary, lock की हुई चीज़ों के लिए Tuple, और बिना duplicate वाली VIP guest list के लिए Set!"
+        },
+        {
+          "startMs": 41058,
+          "endMs": 59897,
+          "text": "इस masterclass में हम सिर्फ notes नहीं पढ़ेंगे, बल्कि मज़ेदार examples के साथ Palindrome check, Aadhaar validator, Second Maximum, Product Manager CLI, Rock Paper Scissors game, Functions, File Handling और OOPs सब कुछ practically सीखेंगे।"
+        },
+        {
+          "startMs": 59897,
+          "endMs": 65114,
+          "text": "तो चलिए, चाय-कॉफी साथ रखिए और शुरू करते हैं Chapter 1!"
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "number": 2,
+      "title": "Python Strings (Hinglish)",
+      "audioFile": "audio/hinglish/scene-02.mp3",
+      "audioDurationSec": 62.28,
+      "durationFrames": 1904,
+      "startFrame": 1992,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3213,
+          "text": "चलो शुरू करते हैं Strings से!"
+        },
+        {
+          "startMs": 3163,
+          "endMs": 9783,
+          "text": "String को ऐसे समझो जैसे लकड़ी के board पर चिपके हुए letter tiles — जैसे 'hello'।"
+        },
+        {
+          "startMs": 9783,
+          "endMs": 20637,
+          "text": "हर tile की एक fixed seat है: बाएँ से गिनो तो 0, 1, 2, 3, 4, और दाएँ से यानी पीछे से गिनो तो -1, -2!"
+        },
+        {
+          "startMs": 20637,
+          "endMs": 28482,
+          "text": "अगर मुझे सिर्फ बीच का टुकड़ा चाहिए, जैसे 'hell', तो हम Slicing करते हैं: word[0:4]।"
+        },
+        {
+          "startMs": 28482,
+          "endMs": 36020,
+          "text": "याद रखना, start include होता है, लेकिन end हमेशा एक कदम पहले रुक जाता है।"
+        },
+        {
+          "startMs": 36020,
+          "endMs": 43112,
+          "text": "अगर मैं word[0:5:2] लिखूँ, तो यह एक-एक अक्षर छोड़कर 'hlo' दे देगा।"
+        },
+        {
+          "startMs": 43112,
+          "endMs": 50714,
+          "text": "अब सबसे ज़रूरी बात: Strings immutable होती हैं — मतलब tiles फेविकोल से चिपकी हैं!"
+        },
+        {
+          "startMs": 50714,
+          "endMs": 57015,
+          "text": "अगर तुमने word[0] = 'x' लिख दिया, तो Python तुरंत TypeError दे देगा।"
+        },
+        {
+          "startMs": 57015,
+          "endMs": 62206,
+          "text": "और हाँ, 'hi' * 3 लिखोगे तो 'hihihi' बन जाएगा — मज़ेदार है ना?"
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "number": 3,
+      "title": "String Methods (Hinglish)",
+      "audioFile": "audio/hinglish/scene-03.mp3",
+      "audioDurationSec": 63.072,
+      "durationFrames": 1928,
+      "startFrame": 3896,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 7588,
+          "text": "अच्छा, जब String बदल नहीं सकती, तो .upper() या .strip() कैसे काम करते हैं?"
+        },
+        {
+          "startMs": 7538,
+          "endMs": 9477,
+          "text": "बहुत आसान!"
+        },
+        {
+          "startMs": 9477,
+          "endMs": 16862,
+          "text": "ये original string को हाथ नहीं लगाते, बल्कि उसकी एक नई copy बनाकर देते हैं।"
+        },
+        {
+          "startMs": 16862,
+          "endMs": 36390,
+          "text": "सोचो जैसे तुमने किसी फोटो का filter लगाकर नया print निकाल लिया, पर original फोटो वैसी ही है! .upper() सबको बड़ा कर देता है, .lower() छोटा, .title() हर word का पहला अक्षर capital करता है, और .swapcase() उल्टा कर देता है।"
+        },
+        {
+          "startMs": 36390,
+          "endMs": 44642,
+          "text": "अगर user ने form में आगे-पीछे extra space डाल दिया, तो .strip() उसे साफ कर देता है।"
+        },
+        {
+          "startMs": 44642,
+          "endMs": 54349,
+          "text": "और एक pro tip: 'Hello World'.isalpha() False देता है, क्योंकि बीच में space है और space alphabet नहीं होता!"
+        },
+        {
+          "startMs": 54349,
+          "endMs": 62997,
+          "text": "और सारे methods याद रखने की ज़रूरत नहीं — बस dir(str) चलाओ, पूरी list सामने आ जाएगी।"
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "number": 4,
+      "title": "Palindrome & Aadhaar Validation (Hinglish)",
+      "audioFile": "audio/hinglish/scene-04.mp3",
+      "audioDurationSec": 59.28,
+      "durationFrames": 1814,
+      "startFrame": 5824,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 5572,
+          "text": "अब इन string skills से दो real-life puzzles solve करते हैं!"
+        },
+        {
+          "startMs": 5522,
+          "endMs": 14043,
+          "text": "पहला है Palindrome — जैसे 'madam' या 'naman', जिसे आगे से पढ़ो या पीछे से, एक जैसा ही लगता है।"
+        },
+        {
+          "startMs": 14043,
+          "endMs": 22091,
+          "text": "इसे check करने के लिए हम उल्टा loop चलाते हैं: range(len(word) - 1, -1, -1)।"
+        },
+        {
+          "startMs": 22091,
+          "endMs": 31084,
+          "text": "हर अक्षर को जोड़कर उल्टा word बनाते हैं, और फिर compare करते हैं कि original और उल्टा बराबर हैं या नहीं।"
+        },
+        {
+          "startMs": 31084,
+          "endMs": 35803,
+          "text": "दूसरा मज़ेदार example है Aadhaar Number Validator!"
+        },
+        {
+          "startMs": 35803,
+          "endMs": 55548,
+          "text": "एक असली Aadhaar की तीन शर्तें होती हैं: पहली, length exact 12 होनी चाहिए; दूसरी, उसमें सिर्फ digits होने चाहिए, यानी .isdigit() True हो; और तीसरी, पहला digit कभी 0 या 1 नहीं होता, तो aadhaar[0] not in ['0', '1'] check कर लो।"
+        },
+        {
+          "startMs": 55548,
+          "endMs": 59209,
+          "text": "बस तीन line में solid validator तैयार!"
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "number": 5,
+      "title": "Python Lists (Hinglish)",
+      "audioFile": "audio/hinglish/scene-05.mp3",
+      "audioDurationSec": 53.568,
+      "durationFrames": 1643,
+      "startFrame": 7638,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4998,
+          "text": "अब मिलते हैं List से — Python की सबसे flexible train!"
+        },
+        {
+          "startMs": 4948,
+          "endMs": 12563,
+          "text": "अगर आपने JavaScript में array पढ़ा है, तो समझ लो List उसी का superpower version है।"
+        },
+        {
+          "startMs": 12563,
+          "endMs": 20267,
+          "text": "एक ही List में आप number, string और boolean — यानी True और False — सब साथ रख सकते हो।"
+        },
+        {
+          "startMs": 20267,
+          "endMs": 27499,
+          "text": "बस ध्यान रखना, Python में True और False का पहला अक्षर हमेशा capital होता है!"
+        },
+        {
+          "startMs": 27499,
+          "endMs": 36785,
+          "text": "String की तरह List भी ordered है, slicing भी वैसे ही चलती है, लेकिन एक बड़ा फर्क है: List mutable है!"
+        },
+        {
+          "startMs": 36785,
+          "endMs": 43686,
+          "text": "मतलब आप बीच के किसी भी डिब्बे का सामान बदल सकते हो, जैसे li[2] = 'hello'।"
+        },
+        {
+          "startMs": 43686,
+          "endMs": 53494,
+          "text": "और आखिरी डिब्बे के पीछे नया डिब्बा जोड़ना हो, तो li.append('WSCube') लगा दो — बिल्कुल JavaScript के push की तरह!"
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "number": 6,
+      "title": "List Problem Solving (Hinglish)",
+      "audioFile": "audio/hinglish/scene-06.mp3",
+      "audioDurationSec": 65.712,
+      "durationFrames": 2007,
+      "startFrame": 9281,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 5866,
+          "text": "चलो List के कुछ classic interview questions खेल-खेल में समझते हैं!"
+        },
+        {
+          "startMs": 5816,
+          "endMs": 10484,
+          "text": "मान लो आपके पास numbers की एक list है।"
+        },
+        {
+          "startMs": 10484,
+          "endMs": 16096,
+          "text": "सबका sum निकालना हो तो total = 0 लो और loop में जोड़ते जाओ।"
+        },
+        {
+          "startMs": 16096,
+          "endMs": 23992,
+          "text": "Even और odd अलग करने हों तो v % 2 == 0 check करके दो अलग lists में append कर दो।"
+        },
+        {
+          "startMs": 23992,
+          "endMs": 34451,
+          "text": "Maximum निकालना हो तो पहले element को राजा मान लो — max_num = li[0] — और जो उससे बड़ा मिले उसे नया राजा बना दो!"
+        },
+        {
+          "startMs": 34451,
+          "endMs": 46938,
+          "text": "अब असली twist आता है Second Maximum में: अगर सबसे बड़ा number 353 बीच में आ गया और 200 उसके बाद आया, तो सिर्फ if काम नहीं करेगा!"
+        },
+        {
+          "startMs": 46938,
+          "endMs": 54757,
+          "text": "उसके लिए हमें elif v < max_num and v > second_max लगाना पड़ता है।"
+        },
+        {
+          "startMs": 54757,
+          "endMs": 65650,
+          "text": "और duplicates हटाने के लिए 'not in' operator का जादू चलाओ — एक नई unique list बनाओ और जो पहले से अंदर नहीं है, सिर्फ उसी को डालो!"
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "number": 7,
+      "title": "List Methods & Aggregation (Hinglish)",
+      "audioFile": "audio/hinglish/scene-07.mp3",
+      "audioDurationSec": 67.224,
+      "durationFrames": 2053,
+      "startFrame": 11288,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3965,
+          "text": "अब देखते हैं List के ready-made tools!"
+        },
+        {
+          "startMs": 3915,
+          "endMs": 16301,
+          "text": "एक मज़ेदार फर्क समझो: अगर आप li.append([40, 50]) करते हो, तो वह पूरी list को एक डिब्बे के अंदर बंद करके डाल देता है — यानी nested list!"
+        },
+        {
+          "startMs": 16301,
+          "endMs": 24234,
+          "text": "लेकिन अगर आपको दोनों को अलग-अलग जोड़ना है, तो li.extend([40, 50]) इस्तेमाल करो।"
+        },
+        {
+          "startMs": 24234,
+          "endMs": 30854,
+          "text": "बीच में किसी seat पर घुसना हो तो li.insert(index, value) लगाओ।"
+        },
+        {
+          "startMs": 30854,
+          "endMs": 43112,
+          "text": "हटाने के लिए .remove(value) पहली match वाली value हटाता है, जबकि .pop(index) seat के हिसाब से हटाकर वो value वापस भी देता है।"
+        },
+        {
+          "startMs": 43112,
+          "endMs": 49081,
+          "text": ".sort() से ascending और reverse=True से descending sort होता है।"
+        },
+        {
+          "startMs": 49081,
+          "endMs": 57704,
+          "text": "ध्यान रहे: कभी li = li.sort() मत लिखना, क्योंकि sort() खुद list को बदलकर None return करता है!"
+        },
+        {
+          "startMs": 57704,
+          "endMs": 67142,
+          "text": "और आखिर में तीन aggregation functions: sum(), min(), और max() — जो पूरी list का निचोड़ एक value में दे देते हैं।"
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "number": 8,
+      "title": "Loop Output Prediction Quizzes (Hinglish)",
+      "audioFile": "audio/hinglish/scene-08.mp3",
+      "audioDurationSec": 62.52,
+      "durationFrames": 1912,
+      "startFrame": 13341,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3991,
+          "text": "चलो थोड़ा दिमाग की कसरत करते हैं!"
+        },
+        {
+          "startMs": 3941,
+          "endMs": 9923,
+          "text": "ये छह loop puzzles अक्सर exams और interviews में फँसाते हैं।"
+        },
+        {
+          "startMs": 9923,
+          "endMs": 22436,
+          "text": "पहला: अगर आपने x.upper() लिखा पर x में वापस save नहीं किया, तो print(x) में पुराना lowercase ही आएगा, क्योंकि string immutable है।"
+        },
+        {
+          "startMs": 22436,
+          "endMs": 34349,
+          "text": "दूसरा: अगर आप 'for item in x:' के अंदर उसी x में append कर रहे हो, तो list की लंबाई बढ़ती जाएगी और loop अनंत काल तक यानी infinite चलेगा!"
+        },
+        {
+          "startMs": 34349,
+          "endMs": 38558,
+          "text": "तीसरा: 'while False:' एक बार भी नहीं चलेगा।"
+        },
+        {
+          "startMs": 38558,
+          "endMs": 46696,
+          "text": "चौथा: 'while ... else:' — यहाँ else तब चलता है जब loop बिना break हुए आराम से पूरा खत्म हो जाए!"
+        },
+        {
+          "startMs": 46696,
+          "endMs": 53596,
+          "text": "पाँचवाँ: 'while i in x:' में अगर i पहले से define नहीं है, तो NameError आएगा।"
+        },
+        {
+          "startMs": 53596,
+          "endMs": 62448,
+          "text": "और छठा: string slicing से आगे या पीछे से अक्षर काटने पर loop कब रुकेगा, ये check करना ज़रूरी है!"
+        }
+      ]
+    },
+    {
+      "id": "scene-09",
+      "number": 9,
+      "title": "Dictionaries (Hinglish)",
+      "audioFile": "audio/hinglish/scene-09.mp3",
+      "audioDurationSec": 62.04,
+      "durationFrames": 1897,
+      "startFrame": 15253,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 6210,
+          "text": "अब बात करते हैं Dictionary की — इसे समझो जैसे नाम लिखे हुए lockers!"
+        },
+        {
+          "startMs": 6160,
+          "endMs": 22563,
+          "text": "List में हम सामान 0, 1, 2 नंबर से ढूँढते हैं, लेकिन Dictionary में हर सामान का एक साफ label होता है, जिसे key कहते हैं — जैसे 'name': 'Aman', 'phone': 9876543210।"
+        },
+        {
+          "startMs": 22563,
+          "endMs": 36211,
+          "text": "एक interview वाला golden rule याद रखो: बहुत सारे students की list रखनी हो तो List बनाओ, लेकिन एक student की पूरी detail रखनी हो — उसका नाम, उम्र, फोन — तो Dictionary बनाओ!"
+        },
+        {
+          "startMs": 36211,
+          "endMs": 43278,
+          "text": "Dictionary mutable होती है: आप data['address'] = 'Jaipur' लिखकर नई key जोड़ सकते हो।"
+        },
+        {
+          "startMs": 43278,
+          "endMs": 49311,
+          "text": "Loop चलाने पर 'for k in data:' आपको सारी keys मिलती हैं।"
+        },
+        {
+          "startMs": 49311,
+          "endMs": 61964,
+          "text": "और अगर कोई key हटानी हो तो data.pop('phone') लिखो — ध्यान रहे, list.pop() खाली चल जाता है, पर dict.pop() में key का नाम देना ज़रूरी है!"
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "number": 10,
+      "title": "Tuples (Hinglish)",
+      "audioFile": "audio/hinglish/scene-10.mp3",
+      "audioDurationSec": 68.688,
+      "durationFrames": 2097,
+      "startFrame": 17150,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2575,
+          "text": "अब आते हैं Tuple पर!"
+        },
+        {
+          "startMs": 2525,
+          "endMs": 8635,
+          "text": "Tuple को समझो एक काँच के locked showcase की तरह — round brackets () में बंद!"
+        },
+        {
+          "startMs": 8635,
+          "endMs": 23380,
+          "text": "List की तरह यह भी ordered है, index से read होता है, अलग-अलग data types रख सकता है, लेकिन एक बार बन गया तो आप अंदर कुछ बदल नहीं सकते — यह पूरी तरह immutable है।"
+        },
+        {
+          "startMs": 23380,
+          "endMs": 27295,
+          "text": "तो भाई, जब List है तो Tuple क्यों बनाया?"
+        },
+        {
+          "startMs": 27295,
+          "endMs": 29336,
+          "text": "क्योंकि safety!"
+        },
+        {
+          "startMs": 29336,
+          "endMs": 40369,
+          "text": "जब Python का कोई function एक साथ कई values return करता है, तो वह उन्हें Tuple में lock करके देता है ताकि कोई गलती से बदल न दे।"
+        },
+        {
+          "startMs": 40369,
+          "endMs": 48035,
+          "text": "क्योंकि ये बदल नहीं सकता, इसके पास सिर्फ दो ही methods हैं: .count() और .index()।"
+        },
+        {
+          "startMs": 48035,
+          "endMs": 57436,
+          "text": "और सबसे बड़ा trap: अगर एक ही item का tuple बनाना है, तो (5) मत लिखना — वह तो simple integer बन जाएगा!"
+        },
+        {
+          "startMs": 57436,
+          "endMs": 60548,
+          "text": "एक comma ज़रूर लगाओ: (5,)।"
+        },
+        {
+          "startMs": 60548,
+          "endMs": 68609,
+          "text": "और हाँ, a, b, c = (10, 20, 30) लिखकर आप इसे मज़े से unpack भी कर सकते हो!"
+        }
+      ]
+    },
+    {
+      "id": "scene-11",
+      "number": 11,
+      "title": "Sets & Venn Operations (Hinglish)",
+      "audioFile": "audio/hinglish/scene-11.mp3",
+      "audioDurationSec": 64.08,
+      "durationFrames": 1958,
+      "startFrame": 19247,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 6567,
+          "text": "अगला मज़ेदार container है Set — इसे समझो एक VIP party की guest list!"
+        },
+        {
+          "startMs": 6517,
+          "endMs": 17410,
+          "text": "न तो एक आदमी दो बार अंदर आ सकता है — यानी कोई duplicate नहीं — और न ही यहाँ किसी की seat number यानी index fixed है।"
+        },
+        {
+          "startMs": 17410,
+          "endMs": 24209,
+          "text": "Set हमेशा unordered होता है, इसलिए s[0] लिखोगे तो error आ जाएगी।"
+        },
+        {
+          "startMs": 24209,
+          "endMs": 29094,
+          "text": "अब एक बहुत बड़ा trick question: खाली Set कैसे बनाओगे?"
+        },
+        {
+          "startMs": 29094,
+          "endMs": 35548,
+          "text": "गलती से भी {} मत लिखना, क्योंकि Python {} को खाली Dictionary मानता है!"
+        },
+        {
+          "startMs": 35548,
+          "endMs": 39489,
+          "text": "खाली Set बनाने के लिए हमेशा set() लिखो।"
+        },
+        {
+          "startMs": 39489,
+          "endMs": 64005,
+          "text": "अब देखो Set का असली जादू, दो sets A और B के बीच: Union यानी A | B सबको मिलाकर unique बना देता है; Intersection यानी A & B सिर्फ दोनों में common चीज़ें लाता है; Difference यानी A - B सिर्फ A वाले अनोखे items देता है; और Symmetric Difference यानी A ^ B दोनों की अलग-अलग चीज़ें दिखाता है, common को छोड़कर!"
+        }
+      ]
+    },
+    {
+      "id": "scene-12",
+      "number": 12,
+      "title": "Product Manager CLI Project (Hinglish)",
+      "audioFile": "audio/hinglish/scene-12.mp3",
+      "audioDurationSec": 66.816,
+      "durationFrames": 2040,
+      "startFrame": 21205,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 8634,
+          "text": "चलो अब List, Dictionary और Loop को मिलाकर एक असली Mini-Project बनाते हैं: Menu-Driven Product Manager!"
+        },
+        {
+          "startMs": 8584,
+          "endMs": 12767,
+          "text": "सोचो आप एक छोटी सी दुकान चला रहे हो।"
+        },
+        {
+          "startMs": 12767,
+          "endMs": 22410,
+          "text": "हमारी पूरी दुकान की list है li = [], और हर product एक dictionary है जैसे {'name': 'Laptop', 'price': '55000'}।"
+        },
+        {
+          "startMs": 22410,
+          "endMs": 31045,
+          "text": "हम इसे 'while True:' के अंदर चलाते हैं ताकि जब तक user 4 दबाकर Exit न करे, menu दिखता रहे।"
+        },
+        {
+          "startMs": 31045,
+          "endMs": 34821,
+          "text": "Option 1 से नया product append होगा।"
+        },
+        {
+          "startMs": 34821,
+          "endMs": 46989,
+          "text": "Option 2 से सारे products serial number के साथ दिखेंगे — यहाँ i + 1 इसलिए print करते हैं क्योंकि इंसान गिनती 1 से शुरू करता है, 0 से नहीं!"
+        },
+        {
+          "startMs": 46989,
+          "endMs": 61543,
+          "text": "Option 3 में जब user serial number 1 हटाने को कहेगा, तो हम li.pop(serial_number - 1) करेंगे, क्योंकि नंबर 1 वाला product असल में index 0 पर बैठा है!"
+        },
+        {
+          "startMs": 61543,
+          "endMs": 66734,
+          "text": "और Option 4 पर break लगाकर आराम से बाहर आ जाएंगे।"
+        }
+      ]
+    },
+    {
+      "id": "scene-13",
+      "number": 13,
+      "title": "Built-in Modules: math, time & random (Hinglish)",
+      "audioFile": "audio/hinglish/scene-13.mp3",
+      "audioDurationSec": 72.936,
+      "durationFrames": 2224,
+      "startFrame": 23245,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 5241,
+          "text": "अब खोलते हैं Python का ready-made toolbox — Built-in Modules!"
+        },
+        {
+          "startMs": 5191,
+          "endMs": 11530,
+          "text": "इन्हें अलग से install नहीं करना पड़ता, बस import करो और इस्तेमाल करो।"
+        },
+        {
+          "startMs": 11530,
+          "endMs": 36352,
+          "text": "पहला है math module: math.sqrt(16) से square root, math.ceil(4.3) हमेशा ऊपर 5 पर ले जाता है, math.floor(4.3) नीचे 4 पर लाता है, math.fabs(-10) minus को plus बनाता है, और math.factorial(5) देता है 120।"
+        },
+        {
+          "startMs": 36352,
+          "endMs": 53762,
+          "text": "दूसरा है time module: time.ctime() आज का पूरा time दिखाता है, time.sleep(3) program को 3 second की झपकी दिला देता है, और time.strptime() check करता है कि user ने date सही format में डाली है या नहीं।"
+        },
+        {
+          "startMs": 53762,
+          "endMs": 64999,
+          "text": "तीसरा और सबसे मज़ेदार है random module: random.randint(1, 100) में ध्यान रखना कि 1 और 100 दोनों include होते हैं!"
+        },
+        {
+          "startMs": 64999,
+          "endMs": 72869,
+          "text": "और random.choice(['A', 'B', 'C']) किसी भी list में से एक lucky item चुन लेता है।"
+        }
+      ]
+    },
+    {
+      "id": "scene-14",
+      "number": 14,
+      "title": "Rock-Paper-Scissors Arena (Hinglish)",
+      "audioFile": "audio/hinglish/scene-14.mp3",
+      "audioDurationSec": 60.144,
+      "durationFrames": 1840,
+      "startFrame": 25469,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 7039,
+          "text": "अब इसी random module से अपना खुद का Rock, Paper, Scissors game बनाते हैं!"
+        },
+        {
+          "startMs": 6989,
+          "endMs": 20076,
+          "text": "गेम तीन round का होगा, तो हम user_point = 0 और bot_point = 0 रखेंगे और 'for r in range(1, 4):' से 3 rounds चलाएंगे।"
+        },
+        {
+          "startMs": 20076,
+          "endMs": 29362,
+          "text": "हर round में user अपनी choice डालेगा, और computer random.choice(['rock', 'paper', 'scissor']) से अपनी चाल चलेगा।"
+        },
+        {
+          "startMs": 29362,
+          "endMs": 36721,
+          "text": "अब नियम बिल्कुल सीधा है: अगर दोनों की चाल एक जैसी हुई, तो Draw — किसी को point नहीं।"
+        },
+        {
+          "startMs": 36721,
+          "endMs": 48124,
+          "text": "अगर तुमने rock चला और bot ने scissor, या तुमने scissor चला और bot ने paper, या तुमने paper और bot ने rock, तो user_point += 1!"
+        },
+        {
+          "startMs": 48124,
+          "endMs": 54272,
+          "text": "बाकी हर case में bot जीतेगा, तो else में bot_point += 1।"
+        },
+        {
+          "startMs": 54272,
+          "endMs": 60076,
+          "text": "तीनों round खत्म होने पर score compare करो और winner घोषित कर दो!"
+        }
+      ]
+    },
+    {
+      "id": "scene-15",
+      "number": 15,
+      "title": "Python Functions & 5 Argument Types (Hinglish)",
+      "audioFile": "audio/hinglish/scene-15.mp3",
+      "audioDurationSec": 61.344,
+      "durationFrames": 1876,
+      "startFrame": 27309,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 10547,
+          "text": "चलो अब सीखते हैं Functions — यानी एक बार कोड लिखो और बार-बार इस्तेमाल करो, जैसे मिक्सी का एक बटन दबाया और जूस तैयार!"
+        },
+        {
+          "startMs": 10497,
+          "endMs": 15089,
+          "text": "Python में function 'def' keyword से बनता है।"
+        },
+        {
+          "startMs": 15089,
+          "endMs": 25650,
+          "text": "एक ज़रूरी नियम: JavaScript की तरह Python में hoisting नहीं होती, इसलिए function को call करने से पहले ऊपर define करना ज़रूरी है।"
+        },
+        {
+          "startMs": 25650,
+          "endMs": 38124,
+          "text": "Return keyword value वापस भेजता है और वहीं function को रोक देता है — और हाँ, एक साथ कई values return करोगे तो वो Tuple बनकर बाहर आती हैं।"
+        },
+        {
+          "startMs": 38124,
+          "endMs": 61288,
+          "text": "अब समझो पाँच तरह के arguments: Positional में क्रम से value जाती है; Default में कुछ न भेजने पर default value लग जाती है; Keyword में नाम से कहीं भी भेजो; एक स्टार यानी *args सारी extra values को Tuple में भर लेता है; और दो स्टार यानी **kwargs सारे key=value pairs की Dictionary बना देता है!"
+        }
+      ]
+    },
+    {
+      "id": "scene-16",
+      "number": 16,
+      "title": "Advanced Functions: lambda, map, filter & zip (Hinglish)",
+      "audioFile": "audio/hinglish/scene-16.mp3",
+      "audioDurationSec": 57.6,
+      "durationFrames": 1764,
+      "startFrame": 29185,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4195,
+          "text": "अब देखते हैं Python के चार smart shortcuts!"
+        },
+        {
+          "startMs": 4145,
+          "endMs": 11581,
+          "text": "पहला है lambda — एक लाइन का chhota-sa function, जैसे lambda x, y: x + y।"
+        },
+        {
+          "startMs": 11581,
+          "endMs": 16479,
+          "text": "जब छोटा काम हो तो पूरा def लिखने की ज़रूरत नहीं।"
+        },
+        {
+          "startMs": 16479,
+          "endMs": 26556,
+          "text": "दूसरा है map() — सोचो आपके पास 5 numbers हैं और सबको double करना है, तो map हर item पर वो काम कर देता है।"
+        },
+        {
+          "startMs": 26556,
+          "endMs": 30395,
+          "text": "तीसरा है filter() — जैसे चाय की छलनी!"
+        },
+        {
+          "startMs": 30395,
+          "endMs": 36989,
+          "text": "जो condition पर खरा उतरेगा, सिर्फ वही बचेगा — जैसे सिर्फ even numbers।"
+        },
+        {
+          "startMs": 36989,
+          "endMs": 46326,
+          "text": "ध्यान रखना, Python में map और filter सीधा list नहीं देते, इसलिए उन्हें list() के अंदर wrap करना पड़ता है।"
+        },
+        {
+          "startMs": 46326,
+          "endMs": 50076,
+          "text": "और चौथा है zip() — जैसे जैकेट की ज़िप!"
+        },
+        {
+          "startMs": 50076,
+          "endMs": 57525,
+          "text": "यह दो lists को आमने-सामने जोड़कर pairs बना देता है, जैसे नाम के साथ उसके marks!"
+        }
+      ]
+    },
+    {
+      "id": "scene-17",
+      "number": 17,
+      "title": "Exception Handling & File/JSON Handling (Hinglish)",
+      "audioFile": "audio/hinglish/scene-17.mp3",
+      "audioDurationSec": 62.808,
+      "durationFrames": 1920,
+      "startFrame": 30949,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 10993,
+          "text": "सोचो आपने एक अच्छा app बनाया और user ने number की जगह 'abc' लिख दिया — बिना Exception Handling के पूरा program crash हो जाएगा!"
+        },
+        {
+          "startMs": 10943,
+          "endMs": 22895,
+          "text": "इससे बचने के लिए हम 'try' और 'except' लगाते हैं: risky कोड try में रखो, और अगर ValueError या ZeroDivisionError आए तो except उसे प्यार से संभाल लेगा।"
+        },
+        {
+          "startMs": 22895,
+          "endMs": 28112,
+          "text": "याद रखना, SyntaxError को try/except नहीं पकड़ सकता।"
+        },
+        {
+          "startMs": 28112,
+          "endMs": 35484,
+          "text": "अब बात करते हैं File Handling की — ताकि data program बंद होने के बाद भी save रहे!"
+        },
+        {
+          "startMs": 35484,
+          "endMs": 48788,
+          "text": "open(file, mode) में तीन main modes हैं: 'w' नई file बनाता है या पुरानी को मिटाकर नया लिखता है; 'a' पुराने के आगे जोड़ता है; और 'r' सिर्फ पढ़ता है।"
+        },
+        {
+          "startMs": 48788,
+          "endMs": 54681,
+          "text": "with open(...) as f:' लिखोगे तो file अपने आप close भी हो जाएगी।"
+        },
+        {
+          "startMs": 54681,
+          "endMs": 62742,
+          "text": "और list या dictionary save करनी हो तो json.dump() से लिखो और json.load() से वापस पढ़ लो!"
+        }
+      ]
+    },
+    {
+      "id": "scene-18",
+      "number": 18,
+      "title": "Persistent JSON & OOPs Fundamentals (Hinglish)",
+      "audioFile": "audio/hinglish/scene-18.mp3",
+      "audioDurationSec": 62.448,
+      "durationFrames": 1909,
+      "startFrame": 32869,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4093,
+          "text": "अब हम दो बहुत बड़ी चीज़ें जोड़ते हैं!"
+        },
+        {
+          "startMs": 4043,
+          "endMs": 26543,
+          "text": "पहले तो हमारे Product Manager को json की मदद से permanent बनाते हैं: load_data() function try/except के अंदर data.json को पढ़ता है — अगर file अभी नहीं बनी तो crash होने की जगह खाली list [] दे देता है — और save_data() नया product json.dump से save कर देता है।"
+        },
+        {
+          "startMs": 26543,
+          "endMs": 31811,
+          "text": "इसके बाद आता है OOPs यानी Object-Oriented Programming!"
+        },
+        {
+          "startMs": 31811,
+          "endMs": 41874,
+          "text": "इसे ऐसे समझो: Class एक कार बनाने का नक्शा या blueprint है, और Object उस नक्शे से बनी असली कार — जैसे obj = Car()।"
+        },
+        {
+          "startMs": 41874,
+          "endMs": 52704,
+          "text": "Class के अंदर जो variables होते हैं उन्हें Attributes कहते हैं, जैसे कार का नाम 'Swift'; और अंदर के functions को Methods कहते हैं।"
+        },
+        {
+          "startMs": 52704,
+          "endMs": 62372,
+          "text": "हर method में पहला parameter 'self' होना ज़रूरी है — self का मतलब है 'मैं खुद वह object हूँ जो अभी बुलाया गया है'!"
+        }
+      ]
+    },
+    {
+      "id": "scene-19",
+      "number": 19,
+      "title": "Final Recap & Course Completion (Hinglish)",
+      "audioFile": "audio/hinglish/scene-19.mp3",
+      "audioDurationSec": 59.256,
+      "durationFrames": 1814,
+      "startFrame": 34778,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2345,
+          "text": "बधाई हो दोस्तों!"
+        },
+        {
+          "startMs": 2295,
+          "endMs": 7818,
+          "text": "आपने पूरे Module 13 की ज़बरदस्त यात्रा पूरी कर ली है!"
+        },
+        {
+          "startMs": 7818,
+          "endMs": 12665,
+          "text": "एक बार 30 second में पूरा rewind कर लेते हैं।"
+        },
+        {
+          "startMs": 12665,
+          "endMs": 32257,
+          "text": "Strings text के लिए और immutable हैं; Lists बदलाव वाली ordered train हैं; Dictionaries label वाले lockers हैं; Tuples safety के लिए lock हैं — बस (5,) में comma मत भूलना; और Sets अनोखी VIP list हैं जहाँ खाली set के लिए set() लिखते हैं।"
+        },
+        {
+          "startMs": 32257,
+          "endMs": 49145,
+          "text": "फिर हमने math, time, random से Rock-Paper-Scissors बनाया, Functions के पाँचों arguments और lambda-map-filter-zip सीखे, try-except और JSON से data को permanent बनाया, और OOPs में Class, Object और self का जादू समझा।"
+        },
+        {
+          "startMs": 49145,
+          "endMs": 59183,
+          "text": "अब website के Interactive Visualizers, Python Playground और Quiz में जाकर खुद हाथ आज़माइए — खुश रहिए, कोडिंग करते रहिए!"
+        }
+      ]
+    }
+  ]
+}

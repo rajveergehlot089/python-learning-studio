@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:02,116
+नमस्ते दोस्तों!
+
+2
+00:00:02,066 --> 00:00:06,556
+Python Learning Studio में आपका स्वागत है।
+
+3
+00:00:06,556 --> 00:00:14,693
+सोचो, आप अपने kitchen या warehouse में सामान रख रहे हो — क्या आप पानी को कागज़ के थैले में रखोगे?
+
+4
+00:00:14,693 --> 00:00:16,645
+बिल्कुल नहीं!
+
+5
+00:00:16,645 --> 00:00:20,306
+हर चीज़ के लिए सही container चाहिए।
+
+6
+00:00:20,306 --> 00:00:41,058
+ठीक वैसे ही, Python हमें पाँच super useful containers देता है, जिन्हें Data Structures कहते हैं: text के लिए String, बदल सकने वाली list के लिए List, label वाले locker के लिए Dictionary, lock की हुई चीज़ों के लिए Tuple, और बिना duplicate वाली VIP guest list के लिए Set!
+
+7
+00:00:41,058 --> 00:00:59,897
+इस masterclass में हम सिर्फ notes नहीं पढ़ेंगे, बल्कि मज़ेदार examples के साथ Palindrome check, Aadhaar validator, Second Maximum, Product Manager CLI, Rock Paper Scissors game, Functions, File Handling और OOPs सब कुछ practically सीखेंगे।
+
+8
+00:00:59,897 --> 00:01:05,114
+तो चलिए, चाय-कॉफी साथ रखिए और शुरू करते हैं Chapter 1!
+

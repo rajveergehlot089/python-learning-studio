@@ -1,0 +1,139 @@
+{
+  "courseTitle": "Python Learning Studio — Hinglish Masterclass (Playful & Easy)",
+  "totalScenes": 19,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "number": 1,
+      "title": "Cinematic Introduction (Hinglish)",
+      "classRef": "Classes 23 Nov – 01 Dec Overview",
+      "narration": "नमस्ते दोस्तों! Python Learning Studio में आपका स्वागत है। सोचो, आप अपने kitchen या warehouse में सामान रख रहे हो — क्या आप पानी को कागज़ के थैले में रखोगे? बिल्कुल नहीं! हर चीज़ के लिए सही container चाहिए। ठीक वैसे ही, Python हमें पाँच super useful containers देता है, जिन्हें Data Structures कहते हैं: text के लिए String, बदल सकने वाली list के लिए List, label वाले locker के लिए Dictionary, lock की हुई चीज़ों के लिए Tuple, और बिना duplicate वाली VIP guest list के लिए Set! इस masterclass में हम सिर्फ notes नहीं पढ़ेंगे, बल्कि मज़ेदार examples के साथ Palindrome check, Aadhaar validator, Second Maximum, Product Manager CLI, Rock Paper Scissors game, Functions, File Handling और OOPs सब कुछ practically सीखेंगे। तो चलिए, चाय-कॉफी साथ रखिए और शुरू करते हैं Chapter 1!"
+    },
+    {
+      "id": "scene-02",
+      "number": 2,
+      "title": "Python Strings (Hinglish)",
+      "classRef": "Class 23-Nov-2026",
+      "narration": "चलो शुरू करते हैं Strings से! String को ऐसे समझो जैसे लकड़ी के board पर चिपके हुए letter tiles — जैसे 'hello'। हर tile की एक fixed seat है: बाएँ से गिनो तो 0, 1, 2, 3, 4, और दाएँ से यानी पीछे से गिनो तो -1, -2! अगर मुझे सिर्फ बीच का टुकड़ा चाहिए, जैसे 'hell', तो हम Slicing करते हैं: word[0:4]। याद रखना, start include होता है, लेकिन end हमेशा एक कदम पहले रुक जाता है। अगर मैं word[0:5:2] लिखूँ, तो यह एक-एक अक्षर छोड़कर 'hlo' दे देगा। अब सबसे ज़रूरी बात: Strings immutable होती हैं — मतलब tiles फेविकोल से चिपकी हैं! अगर तुमने word[0] = 'x' लिख दिया, तो Python तुरंत TypeError दे देगा। और हाँ, 'hi' * 3 लिखोगे तो 'hihihi' बन जाएगा — मज़ेदार है ना?"
+    },
+    {
+      "id": "scene-03",
+      "number": 3,
+      "title": "String Methods (Hinglish)",
+      "classRef": "Class 23-Nov-2026",
+      "narration": "अच्छा, जब String बदल नहीं सकती, तो .upper() या .strip() कैसे काम करते हैं? बहुत आसान! ये original string को हाथ नहीं लगाते, बल्कि उसकी एक नई copy बनाकर देते हैं। सोचो जैसे तुमने किसी फोटो का filter लगाकर नया print निकाल लिया, पर original फोटो वैसी ही है! .upper() सबको बड़ा कर देता है, .lower() छोटा, .title() हर word का पहला अक्षर capital करता है, और .swapcase() उल्टा कर देता है। अगर user ने form में आगे-पीछे extra space डाल दिया, तो .strip() उसे साफ कर देता है। और एक pro tip: 'Hello World'.isalpha() False देता है, क्योंकि बीच में space है और space alphabet नहीं होता! और सारे methods याद रखने की ज़रूरत नहीं — बस dir(str) चलाओ, पूरी list सामने आ जाएगी।"
+    },
+    {
+      "id": "scene-04",
+      "number": 4,
+      "title": "Palindrome & Aadhaar Validation (Hinglish)",
+      "classRef": "Class 23-Nov-2026",
+      "narration": "अब इन string skills से दो real-life puzzles solve करते हैं! पहला है Palindrome — जैसे 'madam' या 'naman', जिसे आगे से पढ़ो या पीछे से, एक जैसा ही लगता है। इसे check करने के लिए हम उल्टा loop चलाते हैं: range(len(word) - 1, -1, -1)। हर अक्षर को जोड़कर उल्टा word बनाते हैं, और फिर compare करते हैं कि original और उल्टा बराबर हैं या नहीं। दूसरा मज़ेदार example है Aadhaar Number Validator! एक असली Aadhaar की तीन शर्तें होती हैं: पहली, length exact 12 होनी चाहिए; दूसरी, उसमें सिर्फ digits होने चाहिए, यानी .isdigit() True हो; और तीसरी, पहला digit कभी 0 या 1 नहीं होता, तो aadhaar[0] not in ['0', '1'] check कर लो। बस तीन line में solid validator तैयार!"
+    },
+    {
+      "id": "scene-05",
+      "number": 5,
+      "title": "Python Lists (Hinglish)",
+      "classRef": "Class 24-Nov-2026",
+      "narration": "अब मिलते हैं List से — Python की सबसे flexible train! अगर आपने JavaScript में array पढ़ा है, तो समझ लो List उसी का superpower version है। एक ही List में आप number, string और boolean — यानी True और False — सब साथ रख सकते हो। बस ध्यान रखना, Python में True और False का पहला अक्षर हमेशा capital होता है! String की तरह List भी ordered है, slicing भी वैसे ही चलती है, लेकिन एक बड़ा फर्क है: List mutable है! मतलब आप बीच के किसी भी डिब्बे का सामान बदल सकते हो, जैसे li[2] = 'hello'। और आखिरी डिब्बे के पीछे नया डिब्बा जोड़ना हो, तो li.append('WSCube') लगा दो — बिल्कुल JavaScript के push की तरह!"
+    },
+    {
+      "id": "scene-06",
+      "number": 6,
+      "title": "List Problem Solving (Hinglish)",
+      "classRef": "Class 24-Nov-2026 & Homework",
+      "narration": "चलो List के कुछ classic interview questions खेल-खेल में समझते हैं! मान लो आपके पास numbers की एक list है। सबका sum निकालना हो तो total = 0 लो और loop में जोड़ते जाओ। Even और odd अलग करने हों तो v % 2 == 0 check करके दो अलग lists में append कर दो। Maximum निकालना हो तो पहले element को राजा मान लो — max_num = li[0] — और जो उससे बड़ा मिले उसे नया राजा बना दो! अब असली twist आता है Second Maximum में: अगर सबसे बड़ा number 353 बीच में आ गया और 200 उसके बाद आया, तो सिर्फ if काम नहीं करेगा! उसके लिए हमें elif v < max_num and v > second_max लगाना पड़ता है। और duplicates हटाने के लिए 'not in' operator का जादू चलाओ — एक नई unique list बनाओ और जो पहले से अंदर नहीं है, सिर्फ उसी को डालो!"
+    },
+    {
+      "id": "scene-07",
+      "number": 7,
+      "title": "List Methods & Aggregation (Hinglish)",
+      "classRef": "Class 25-Nov-2026",
+      "narration": "अब देखते हैं List के ready-made tools! एक मज़ेदार फर्क समझो: अगर आप li.append([40, 50]) करते हो, तो वह पूरी list को एक डिब्बे के अंदर बंद करके डाल देता है — यानी nested list! लेकिन अगर आपको दोनों को अलग-अलग जोड़ना है, तो li.extend([40, 50]) इस्तेमाल करो। बीच में किसी seat पर घुसना हो तो li.insert(index, value) लगाओ। हटाने के लिए .remove(value) पहली match वाली value हटाता है, जबकि .pop(index) seat के हिसाब से हटाकर वो value वापस भी देता है। .sort() से ascending और reverse=True से descending sort होता है। ध्यान रहे: कभी li = li.sort() मत लिखना, क्योंकि sort() खुद list को बदलकर None return करता है! और आखिर में तीन aggregation functions: sum(), min(), और max() — जो पूरी list का निचोड़ एक value में दे देते हैं।"
+    },
+    {
+      "id": "scene-08",
+      "number": 8,
+      "title": "Loop Output Prediction Quizzes (Hinglish)",
+      "classRef": "Class 25-Nov-2026",
+      "narration": "चलो थोड़ा दिमाग की कसरत करते हैं! ये छह loop puzzles अक्सर exams और interviews में फँसाते हैं। पहला: अगर आपने x.upper() लिखा पर x में वापस save नहीं किया, तो print(x) में पुराना lowercase ही आएगा, क्योंकि string immutable है। दूसरा: अगर आप 'for item in x:' के अंदर उसी x में append कर रहे हो, तो list की लंबाई बढ़ती जाएगी और loop अनंत काल तक यानी infinite चलेगा! तीसरा: 'while False:' एक बार भी नहीं चलेगा। चौथा: 'while ... else:' — यहाँ else तब चलता है जब loop बिना break हुए आराम से पूरा खत्म हो जाए! पाँचवाँ: 'while i in x:' में अगर i पहले से define नहीं है, तो NameError आएगा। और छठा: string slicing से आगे या पीछे से अक्षर काटने पर loop कब रुकेगा, ये check करना ज़रूरी है!"
+    },
+    {
+      "id": "scene-09",
+      "number": 9,
+      "title": "Dictionaries (Hinglish)",
+      "classRef": "Class 25 & 26-Nov-2026",
+      "narration": "अब बात करते हैं Dictionary की — इसे समझो जैसे नाम लिखे हुए lockers! List में हम सामान 0, 1, 2 नंबर से ढूँढते हैं, लेकिन Dictionary में हर सामान का एक साफ label होता है, जिसे key कहते हैं — जैसे 'name': 'Aman', 'phone': 9876543210। एक interview वाला golden rule याद रखो: बहुत सारे students की list रखनी हो तो List बनाओ, लेकिन एक student की पूरी detail रखनी हो — उसका नाम, उम्र, फोन — तो Dictionary बनाओ! Dictionary mutable होती है: आप data['address'] = 'Jaipur' लिखकर नई key जोड़ सकते हो। Loop चलाने पर 'for k in data:' आपको सारी keys मिलती हैं। और अगर कोई key हटानी हो तो data.pop('phone') लिखो — ध्यान रहे, list.pop() खाली चल जाता है, पर dict.pop() में key का नाम देना ज़रूरी है!"
+    },
+    {
+      "id": "scene-10",
+      "number": 10,
+      "title": "Tuples (Hinglish)",
+      "classRef": "Class 26-Nov-2026",
+      "narration": "अब आते हैं Tuple पर! Tuple को समझो एक काँच के locked showcase की तरह — round brackets () में बंद! List की तरह यह भी ordered है, index से read होता है, अलग-अलग data types रख सकता है, लेकिन एक बार बन गया तो आप अंदर कुछ बदल नहीं सकते — यह पूरी तरह immutable है। तो भाई, जब List है तो Tuple क्यों बनाया? क्योंकि safety! जब Python का कोई function एक साथ कई values return करता है, तो वह उन्हें Tuple में lock करके देता है ताकि कोई गलती से बदल न दे। क्योंकि ये बदल नहीं सकता, इसके पास सिर्फ दो ही methods हैं: .count() और .index()। और सबसे बड़ा trap: अगर एक ही item का tuple बनाना है, तो (5) मत लिखना — वह तो simple integer बन जाएगा! एक comma ज़रूर लगाओ: (5,)। और हाँ, a, b, c = (10, 20, 30) लिखकर आप इसे मज़े से unpack भी कर सकते हो!"
+    },
+    {
+      "id": "scene-11",
+      "number": 11,
+      "title": "Sets & Venn Operations (Hinglish)",
+      "classRef": "Class 26-Nov-2026",
+      "narration": "अगला मज़ेदार container है Set — इसे समझो एक VIP party की guest list! न तो एक आदमी दो बार अंदर आ सकता है — यानी कोई duplicate नहीं — और न ही यहाँ किसी की seat number यानी index fixed है। Set हमेशा unordered होता है, इसलिए s[0] लिखोगे तो error आ जाएगी। अब एक बहुत बड़ा trick question: खाली Set कैसे बनाओगे? गलती से भी {} मत लिखना, क्योंकि Python {} को खाली Dictionary मानता है! खाली Set बनाने के लिए हमेशा set() लिखो। अब देखो Set का असली जादू, दो sets A और B के बीच: Union यानी A | B सबको मिलाकर unique बना देता है; Intersection यानी A & B सिर्फ दोनों में common चीज़ें लाता है; Difference यानी A - B सिर्फ A वाले अनोखे items देता है; और Symmetric Difference यानी A ^ B दोनों की अलग-अलग चीज़ें दिखाता है, common को छोड़कर!"
+    },
+    {
+      "id": "scene-12",
+      "number": 12,
+      "title": "Product Manager CLI Project (Hinglish)",
+      "classRef": "Class 26-Nov-2026",
+      "narration": "चलो अब List, Dictionary और Loop को मिलाकर एक असली Mini-Project बनाते हैं: Menu-Driven Product Manager! सोचो आप एक छोटी सी दुकान चला रहे हो। हमारी पूरी दुकान की list है li = [], और हर product एक dictionary है जैसे {'name': 'Laptop', 'price': '55000'}। हम इसे 'while True:' के अंदर चलाते हैं ताकि जब तक user 4 दबाकर Exit न करे, menu दिखता रहे। Option 1 से नया product append होगा। Option 2 से सारे products serial number के साथ दिखेंगे — यहाँ i + 1 इसलिए print करते हैं क्योंकि इंसान गिनती 1 से शुरू करता है, 0 से नहीं! Option 3 में जब user serial number 1 हटाने को कहेगा, तो हम li.pop(serial_number - 1) करेंगे, क्योंकि नंबर 1 वाला product असल में index 0 पर बैठा है! और Option 4 पर break लगाकर आराम से बाहर आ जाएंगे।"
+    },
+    {
+      "id": "scene-13",
+      "number": 13,
+      "title": "Built-in Modules: math, time & random (Hinglish)",
+      "classRef": "Class 27-Nov-2026",
+      "narration": "अब खोलते हैं Python का ready-made toolbox — Built-in Modules! इन्हें अलग से install नहीं करना पड़ता, बस import करो और इस्तेमाल करो। पहला है math module: math.sqrt(16) से square root, math.ceil(4.3) हमेशा ऊपर 5 पर ले जाता है, math.floor(4.3) नीचे 4 पर लाता है, math.fabs(-10) minus को plus बनाता है, और math.factorial(5) देता है 120। दूसरा है time module: time.ctime() आज का पूरा time दिखाता है, time.sleep(3) program को 3 second की झपकी दिला देता है, और time.strptime() check करता है कि user ने date सही format में डाली है या नहीं। तीसरा और सबसे मज़ेदार है random module: random.randint(1, 100) में ध्यान रखना कि 1 और 100 दोनों include होते हैं! और random.choice(['A', 'B', 'C']) किसी भी list में से एक lucky item चुन लेता है।"
+    },
+    {
+      "id": "scene-14",
+      "number": 14,
+      "title": "Rock-Paper-Scissors Arena (Hinglish)",
+      "classRef": "Class 27-Nov-2026",
+      "narration": "अब इसी random module से अपना खुद का Rock, Paper, Scissors game बनाते हैं! गेम तीन round का होगा, तो हम user_point = 0 और bot_point = 0 रखेंगे और 'for r in range(1, 4):' से 3 rounds चलाएंगे। हर round में user अपनी choice डालेगा, और computer random.choice(['rock', 'paper', 'scissor']) से अपनी चाल चलेगा। अब नियम बिल्कुल सीधा है: अगर दोनों की चाल एक जैसी हुई, तो Draw — किसी को point नहीं। अगर तुमने rock चला और bot ने scissor, या तुमने scissor चला और bot ने paper, या तुमने paper और bot ने rock, तो user_point += 1! बाकी हर case में bot जीतेगा, तो else में bot_point += 1। तीनों round खत्म होने पर score compare करो और winner घोषित कर दो!"
+    },
+    {
+      "id": "scene-15",
+      "number": 15,
+      "title": "Python Functions & 5 Argument Types (Hinglish)",
+      "classRef": "Class 28-Nov-2026",
+      "narration": "चलो अब सीखते हैं Functions — यानी एक बार कोड लिखो और बार-बार इस्तेमाल करो, जैसे मिक्सी का एक बटन दबाया और जूस तैयार! Python में function 'def' keyword से बनता है। एक ज़रूरी नियम: JavaScript की तरह Python में hoisting नहीं होती, इसलिए function को call करने से पहले ऊपर define करना ज़रूरी है। Return keyword value वापस भेजता है और वहीं function को रोक देता है — और हाँ, एक साथ कई values return करोगे तो वो Tuple बनकर बाहर आती हैं। अब समझो पाँच तरह के arguments: Positional में क्रम से value जाती है; Default में कुछ न भेजने पर default value लग जाती है; Keyword में नाम से कहीं भी भेजो; एक स्टार यानी *args सारी extra values को Tuple में भर लेता है; और दो स्टार यानी **kwargs सारे key=value pairs की Dictionary बना देता है!"
+    },
+    {
+      "id": "scene-16",
+      "number": 16,
+      "title": "Advanced Functions: lambda, map, filter & zip (Hinglish)",
+      "classRef": "Class 28-Nov-2026",
+      "narration": "अब देखते हैं Python के चार smart shortcuts! पहला है lambda — एक लाइन का chhota-sa function, जैसे lambda x, y: x + y। जब छोटा काम हो तो पूरा def लिखने की ज़रूरत नहीं। दूसरा है map() — सोचो आपके पास 5 numbers हैं और सबको double करना है, तो map हर item पर वो काम कर देता है। तीसरा है filter() — जैसे चाय की छलनी! जो condition पर खरा उतरेगा, सिर्फ वही बचेगा — जैसे सिर्फ even numbers। ध्यान रखना, Python में map और filter सीधा list नहीं देते, इसलिए उन्हें list() के अंदर wrap करना पड़ता है। और चौथा है zip() — जैसे जैकेट की ज़िप! यह दो lists को आमने-सामने जोड़कर pairs बना देता है, जैसे नाम के साथ उसके marks!"
+    },
+    {
+      "id": "scene-17",
+      "number": 17,
+      "title": "Exception Handling & File/JSON Handling (Hinglish)",
+      "classRef": "Class 30-Nov-2026",
+      "narration": "सोचो आपने एक अच्छा app बनाया और user ने number की जगह 'abc' लिख दिया — बिना Exception Handling के पूरा program crash हो जाएगा! इससे बचने के लिए हम 'try' और 'except' लगाते हैं: risky कोड try में रखो, और अगर ValueError या ZeroDivisionError आए तो except उसे प्यार से संभाल लेगा। याद रखना, SyntaxError को try/except नहीं पकड़ सकता। अब बात करते हैं File Handling की — ताकि data program बंद होने के बाद भी save रहे! open(file, mode) में तीन main modes हैं: 'w' नई file बनाता है या पुरानी को मिटाकर नया लिखता है; 'a' पुराने के आगे जोड़ता है; और 'r' सिर्फ पढ़ता है। 'with open(...) as f:' लिखोगे तो file अपने आप close भी हो जाएगी। और list या dictionary save करनी हो तो json.dump() से लिखो और json.load() से वापस पढ़ लो!"
+    },
+    {
+      "id": "scene-18",
+      "number": 18,
+      "title": "Persistent JSON & OOPs Fundamentals (Hinglish)",
+      "classRef": "Class 01-Dec-2026",
+      "narration": "अब हम दो बहुत बड़ी चीज़ें जोड़ते हैं! पहले तो हमारे Product Manager को json की मदद से permanent बनाते हैं: load_data() function try/except के अंदर data.json को पढ़ता है — अगर file अभी नहीं बनी तो crash होने की जगह खाली list [] दे देता है — और save_data() नया product json.dump से save कर देता है। इसके बाद आता है OOPs यानी Object-Oriented Programming! इसे ऐसे समझो: Class एक कार बनाने का नक्शा या blueprint है, और Object उस नक्शे से बनी असली कार — जैसे obj = Car()। Class के अंदर जो variables होते हैं उन्हें Attributes कहते हैं, जैसे कार का नाम 'Swift'; और अंदर के functions को Methods कहते हैं। हर method में पहला parameter 'self' होना ज़रूरी है — self का मतलब है 'मैं खुद वह object हूँ जो अभी बुलाया गया है'!"
+    },
+    {
+      "id": "scene-19",
+      "number": 19,
+      "title": "Final Recap & Course Completion (Hinglish)",
+      "classRef": "Classes 23 Nov – 01 Dec Recap",
+      "narration": "बधाई हो दोस्तों! आपने पूरे Module 13 की ज़बरदस्त यात्रा पूरी कर ली है! एक बार 30 second में पूरा rewind कर लेते हैं। Strings text के लिए और immutable हैं; Lists बदलाव वाली ordered train हैं; Dictionaries label वाले lockers हैं; Tuples safety के लिए lock हैं — बस (5,) में comma मत भूलना; और Sets अनोखी VIP list हैं जहाँ खाली set के लिए set() लिखते हैं। फिर हमने math, time, random से Rock-Paper-Scissors बनाया, Functions के पाँचों arguments और lambda-map-filter-zip सीखे, try-except और JSON से data को permanent बनाया, और OOPs में Class, Object और self का जादू समझा। अब website के Interactive Visualizers, Python Playground और Quiz में जाकर खुद हाथ आज़माइए — खुश रहिए, कोडिंग करते रहिए!"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:05,241
+अब खोलते हैं Python का ready-made toolbox — Built-in Modules!
+
+2
+00:00:05,191 --> 00:00:11,530
+इन्हें अलग से install नहीं करना पड़ता, बस import करो और इस्तेमाल करो।
+
+3
+00:00:11,530 --> 00:00:36,352
+पहला है math module: math.sqrt(16) से square root, math.ceil(4.3) हमेशा ऊपर 5 पर ले जाता है, math.floor(4.3) नीचे 4 पर लाता है, math.fabs(-10) minus को plus बनाता है, और math.factorial(5) देता है 120।
+
+4
+00:00:36,352 --> 00:00:53,762
+दूसरा है time module: time.ctime() आज का पूरा time दिखाता है, time.sleep(3) program को 3 second की झपकी दिला देता है, और time.strptime() check करता है कि user ने date सही format में डाली है या नहीं।
+
+5
+00:00:53,762 --> 00:01:04,999
+तीसरा और सबसे मज़ेदार है random module: random.randint(1, 100) में ध्यान रखना कि 1 और 100 दोनों include होते हैं!
+
+6
+00:01:04,999 --> 00:01:12,869
+और random.choice(['A', 'B', 'C']) किसी भी list में से एक lucky item चुन लेता है।
+

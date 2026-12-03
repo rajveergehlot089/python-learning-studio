@@ -6,7 +6,36 @@ import { SceneLayout } from "./scenes/SceneLayout";
 import { VIDEO_CONFIG } from "./theme";
 import foundationClassesJson from "./foundation-classes.json";
 import foundationManifestJson from "./foundation-manifest.json";
-import type { MergedScene } from "./types";
+import hinglishScenesJson from "./scenes-hinglish.json";
+import hinglishManifestJson from "./timing-manifest-hinglish.json";
+import type { MergedScene, ScenesJson, TimingManifest } from "./types";
+
+const hManifest = hinglishManifestJson as TimingManifest;
+const hContent = hinglishScenesJson as ScenesJson;
+const HINGLISH_SCENES: MergedScene[] = hManifest.scenes.map((timing) => {
+  const matched = hContent.scenes.find((c) => c.id === timing.id) ?? hContent.scenes[0];
+  return {
+    ...timing,
+    classRef: matched.classRef,
+    narration: matched.narration,
+    codeSnippet: matched.codeSnippet,
+    expectedOutput: matched.expectedOutput,
+    keyTakeaways: matched.keyTakeaways,
+    commonMistake: matched.commonMistake,
+  };
+});
+
+const MasterclassHinglishSeries: React.FC = () => {
+  return (
+    <Series>
+      {HINGLISH_SCENES.map((scene) => (
+        <Series.Sequence key={scene.id} durationInFrames={scene.durationFrames}>
+          <SceneLayout scene={scene} />
+        </Series.Sequence>
+      ))}
+    </Series>
+  );
+};
 
 const FOUNDATION_SCENES: MergedScene[] = foundationManifestJson.classes.map((timing) => {
   const matched = foundationClassesJson.classes.find((c) => c.id === timing.id)!;
@@ -65,6 +94,15 @@ export const RemotionRoot: React.FC = () => {
         component={MasterclassSeries}
         durationInFrames={TOTAL_FRAMES}
         fps={FPS}
+        width={VIDEO_CONFIG.width}
+        height={VIDEO_CONFIG.height}
+      />
+
+      <Composition
+        id="MasterclassHinglish"
+        component={MasterclassHinglishSeries}
+        durationInFrames={hManifest.totalFrames}
+        fps={hManifest.fps}
         width={VIDEO_CONFIG.width}
         height={VIDEO_CONFIG.height}
       />
