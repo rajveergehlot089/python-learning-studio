@@ -40,6 +40,8 @@ export function ChapterView({
 }: ChapterViewProps) {
   const [openSolutions, setOpenSolutions] = useState<Record<string, boolean>>({});
   const [openHints, setOpenHints] = useState<Record<string, boolean>>({});
+  const [taskAnswers, setTaskAnswers] = useState<Record<string, string>>({});
+  const [taskChecks, setTaskChecks] = useState<Record<string, { ok: boolean; message: string }>>({});
 
   const chapters = courseData.chapters;
   const currentIdx = Math.max(
@@ -56,6 +58,48 @@ export function ChapterView({
   };
   const toggleHint = (taskId: string) => {
     setOpenHints((prev) => ({ ...prev, [taskId]: !prev[taskId] }));
+  };
+
+  const handleCheckTaskAnswer = (taskId: string, solution: string, alreadyDone: boolean) => {
+    const trimmed = (taskAnswers[taskId] ?? '').trim();
+    if (!trimmed) {
+      setTaskChecks((prev) => ({
+        ...prev,
+        [taskId]: { ok: false, message: 'Please write your Python solution before checking.' },
+      }));
+      return;
+    }
+    const stripComments = (s: string) => s.replace(/#.*$/gm, '');
+    const generic = new Set(['print', 'if', 'else', 'elif', 'for', 'in', 'def', 'return', 'and', 'or', 'not']);
+    const solTokens = Array.from(
+      new Set(
+        (stripComments(solution).match(/[a-zA-Z_][a-zA-Z0-9_]*|\d+/g) || []).filter(
+          (t) => t.length > 1 && !generic.has(t),
+        ),
+      ),
+    );
+    const checkTokens = solTokens.length > 0 ? solTokens : (solution.match(/[a-zA-Z_][a-zA-Z0-9_]*/g) || []);
+    const userNorm = stripComments(trimmed).toLowerCase();
+    const missing = checkTokens.filter((t) => !userNorm.includes(t.toLowerCase()));
+    const matchedCount = checkTokens.length - missing.length;
+    const ratio = checkTokens.length > 0 ? matchedCount / checkTokens.length : 1;
+
+    if (ratio >= 0.6) {
+      setTaskChecks((prev) => ({
+        ...prev,
+        [taskId]: { ok: true, message: 'Great job! Your solution covers the key Python logic — task marked completed.' },
+      }));
+      if (!alreadyDone) onToggleExerciseComplete(taskId);
+    } else {
+      const hints = missing.slice(0, 3).join(', ');
+      setTaskChecks((prev) => ({
+        ...prev,
+        [taskId]: {
+          ok: false,
+          message: `Not quite yet (${matchedCount}/${checkTokens.length} key concepts). Try including: ${hints}`,
+        },
+      }));
+    }
   };
 
   return (
@@ -319,19 +363,46 @@ export function ChapterView({
                     <h3 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 700 }}>
                       {task.title}
                     </h3>
-                    <button
-                      type="button"
-                      className={`btn btn-sm ${taskDone ? 'btn-teal' : ''}`}
-                      onClick={() => onToggleExerciseComplete(task.id)}
-                    >
-                      <CheckCircle2 size={14} />
-                      <span>{taskDone ? 'Completed' : 'Mark Done'}</span>
-                    </button>
+                    {taskDone && (
+                      <span className="badge badge-teal">
+                        <CheckCircle2 size={13} style={{ marginRight: 4 }} />
+                        Completed
+                      </span>
+                    )}
                   </div>
-                  <p style={{ margin: '0 0 12px', fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                  <p style={{ margin: '0 0 10px', fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
                     {task.prompt}
                   </p>
+                  <textarea
+                    value={taskAnswers[task.id] ?? ''}
+                    onChange={(e) =>
+                      setTaskAnswers((prev) => ({ ...prev, [task.id]: e.target.value }))
+                    }
+                    placeholder="Write your Python solution here..."
+                    aria-label={`Answer for ${task.title}`}
+                    rows={3}
+                    style={{
+                      width: '100%',
+                      padding: '10px 12px',
+                      borderRadius: 'var(--radius-sm)',
+                      border: '1px solid var(--border-subtle)',
+                      background: 'var(--bg-surface)',
+                      color: 'var(--text-primary)',
+                      fontFamily: 'monospace',
+                      fontSize: '0.85rem',
+                      marginBottom: 10,
+                      resize: 'vertical',
+                    }}
+                  />
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                    <button
+                      type="button"
+                      className="btn btn-sm btn-primary"
+                      onClick={() => handleCheckTaskAnswer(task.id, task.solution, taskDone)}
+                    >
+                      <CheckCircle2 size={14} />
+                      <span>Check Answer</span>
+                    </button>
                     <button
                       type="button"
                       className="btn btn-sm"
@@ -357,6 +428,20 @@ export function ChapterView({
                       <span>Try in Playground</span>
                     </button>
                   </div>
+                  {taskChecks[task.id] && (
+                    <div
+                      style={{
+                        marginTop: 10,
+                        padding: '10px 12px',
+                        borderRadius: 'var(--radius-sm)',
+                        border: `1px solid ${taskChecks[task.id].ok ? 'var(--success, #10b981)' : '#f43f5e'}`,
+                        color: taskChecks[task.id].ok ? 'var(--success, #10b981)' : '#f43f5e',
+                        fontSize: '0.84rem',
+                      }}
+                    >
+                      {taskChecks[task.id].message}
+                    </div>
+                  )}
                   {openHints[task.id] && teachingExtra && (
                     <div
                       style={{
