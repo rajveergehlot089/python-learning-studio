@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:02,116
+नमस्ते दोस्तों!
+
+2
+00:00:02,066 --> 00:00:07,436
+Class 2 December 2026 में आपका स्वागत है।
+
+3
+00:00:07,436 --> 00:00:13,176
+आज हमने OOPs को एक असली ATM mini-project के लिए तैयार किया!
+
+4
+00:00:13,176 --> 00:00:22,257
+सबसे पहले ShoppingCart task solve करने के बाद हमने सीखा Constructor यानी double underscore init method!
+
+5
+00:00:22,257 --> 00:00:40,548
+सोचिए, जैसे ही आप नई गाड़ी खरीदते हैं और चाबी घुमाते ही dashboard अपने आप on हो जाता है, वैसे ही object बनते ही init method खुद चल जाता है और self.name जैसे attributes को पूरे object में set कर देता है।
+
+6
+00:00:40,548 --> 00:00:49,553
+इसमें self हमेशा position zero पर hidden रहता है ताकि s1 और s2 अपने-अपने data को अलग रखें।
+
+7
+00:00:49,553 --> 00:01:07,742
+इसके बाद हमने built-in modules जैसे time और random के साथ अपनी खुद की operations.py file को import करना और __pycache__ का concept समझा, और ATM project का folder structure तैयार किया!

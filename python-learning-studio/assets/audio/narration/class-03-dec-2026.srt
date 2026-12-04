@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:02,307
+हेलो चैंपियंस!
+
+2
+00:00:02,257 --> 00:00:12,155
+Class 3 December 2026 में हमने पूरा ATM System code करके दिखाया — वो भी OOPs और JSON file handling के साथ!
+
+3
+00:00:12,155 --> 00:00:28,252
+हमने main.py में while True से Login और Register का menu बनाया, ATMConfig में load_data और save_data helpers लिखे जो try-except से accounts.json पढ़ते और लिखते हैं।
+
+4
+00:00:28,252 --> 00:00:43,341
+Registration में 4-digit numeric PIN validate किया, time.strftime से timestamp जोड़ा, और 1000000001 से auto-incrementing account number generate किया!
+
+5
+00:00:43,341 --> 00:00:58,316
+Login सफल होते ही self.user में User object store हो जाता है, जिसके ज़रिए withdraw करते ही balance घटता है और save_changes() तुरंत JSON file में update save कर देता है!
+

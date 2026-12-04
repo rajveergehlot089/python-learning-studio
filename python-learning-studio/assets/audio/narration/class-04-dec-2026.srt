@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,616
+स्वागत है Class 4 December 2026 में!
+
+2
+00:00:04,566 --> 00:00:14,821
+आज के hands-on lab session में हमने ATM project से एक कदम आगे बढ़कर Library Management System का पूरा blueprint तैयार किया।
+
+3
+00:00:14,821 --> 00:00:26,249
+इसमें दो roles हैं: Admin जो students और books को add, update, या remove करता है, और Student जो login करके books rent पर ले सकता है।
+
+4
+00:00:26,249 --> 00:00:30,829
+इसमें सबसे मज़ेदार logic है Rental Expiry Check!
+
+5
+00:00:30,829 --> 00:00:46,045
+जब कोई student book rent करता है, तो हम rental start और expiry timestamp save करते हैं, और अगली बार list दिखाते वक्त current time से compare करके expired books को automatically हटा देते हैं!
+

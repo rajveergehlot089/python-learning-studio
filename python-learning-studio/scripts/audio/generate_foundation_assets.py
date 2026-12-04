@@ -12,6 +12,10 @@ sys.path.insert(0, str(ROOT / "scripts" / "audio"))
 
 import generate_assets as ga  # noqa: E402
 
+# Use natural teacher-style Hinglish voice for newly added Python classes
+ga.VOICE = "hi-IN-MadhurNeural"
+ga.RATE = "-2%"
+
 FOUNDATION_JSON = ROOT / "content" / "narration" / "foundation-classes.json"
 VIDEO_FOUNDATION_JSON = ROOT / "video" / "src" / "foundation-classes.json"
 WEB_FOUNDATION_JSON = ROOT / "web" / "src" / "data" / "foundation-classes.json"
@@ -39,6 +43,7 @@ async def run_all() -> None:
     if not bgm_path.exists():
         ga.generate_ambient_bgm(bgm_path, duration_sec=60.0)
 
+    force = "--force" in sys.argv
     manifest_items = []
     for item in data["classes"]:
         cid = item["id"]
@@ -47,12 +52,15 @@ async def run_all() -> None:
         mixed_mp3 = ga.MIXED_DIR / f"{cid}.mp3"
         pub_mp3 = VIDEO_AUDIO_DIR / f"{cid}.mp3"
 
-        print(f"[{cid}] Synthesizing narration...")
-        await ga.synthesize_scene(cid, item["narration"], raw_mp3, raw_srt)
+        if force or not (mixed_mp3.exists() and raw_srt.exists()):
+            print(f"[{cid}] Synthesizing narration...")
+            await ga.synthesize_scene(cid, item["narration"], raw_mp3, raw_srt)
 
-        print(f"[{cid}] Mixing narration + ducked BGM...")
-        ga.mix_narration_and_bgm(raw_mp3, bgm_path, mixed_mp3)
-        pub_mp3.write_bytes(mixed_mp3.read_bytes())
+            print(f"[{cid}] Mixing narration + ducked BGM...")
+            ga.mix_narration_and_bgm(raw_mp3, bgm_path, mixed_mp3)
+            pub_mp3.write_bytes(mixed_mp3.read_bytes())
+        else:
+            print(f"[{cid}] Reusing existing audio/captions (pass --force to regenerate).")
 
         dur_sec = ga.ffprobe_duration(mixed_mp3)
         dur_frames = int(round((dur_sec + SCENE_PADDING_SEC) * FPS))

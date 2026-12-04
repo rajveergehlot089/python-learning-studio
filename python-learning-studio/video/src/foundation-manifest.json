@@ -301,6 +301,124 @@
           "text": "Using this technique, we built five classic patterns: a Rectangle, a Half Pyramid where columns depend on the current row r, a Right-Aligned Triangle using a third loop for (rows - r) spaces, a Centered Pyramid using (2 * r - 1) stars per row, and a Hollow Square using 'if r in (1, 4) or c in (1, 4):'!"
         }
       ]
+    },
+    {
+      "id": "class-02-dec-2026",
+      "number": 6,
+      "title": "Constructors (__init__), Modules & ATM Project Setup",
+      "audioFile": "audio/foundation/class-02-dec-2026.mp3",
+      "audioDurationSec": 67.8,
+      "durationFrames": 2070,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2116,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2066,
+          "endMs": 7436,
+          "text": "Class 2 December 2026 में आपका स्वागत है।"
+        },
+        {
+          "startMs": 7436,
+          "endMs": 13176,
+          "text": "आज हमने OOPs को एक असली ATM mini-project के लिए तैयार किया!"
+        },
+        {
+          "startMs": 13176,
+          "endMs": 22257,
+          "text": "सबसे पहले ShoppingCart task solve करने के बाद हमने सीखा Constructor यानी double underscore init method!"
+        },
+        {
+          "startMs": 22257,
+          "endMs": 40548,
+          "text": "सोचिए, जैसे ही आप नई गाड़ी खरीदते हैं और चाबी घुमाते ही dashboard अपने आप on हो जाता है, वैसे ही object बनते ही init method खुद चल जाता है और self.name जैसे attributes को पूरे object में set कर देता है।"
+        },
+        {
+          "startMs": 40548,
+          "endMs": 49553,
+          "text": "इसमें self हमेशा position zero पर hidden रहता है ताकि s1 और s2 अपने-अपने data को अलग रखें।"
+        },
+        {
+          "startMs": 49553,
+          "endMs": 67742,
+          "text": "इसके बाद हमने built-in modules जैसे time और random के साथ अपनी खुद की operations.py file को import करना और __pycache__ का concept समझा, और ATM project का folder structure तैयार किया!"
+        }
+      ]
+    },
+    {
+      "id": "class-03-dec-2026",
+      "number": 7,
+      "title": "OOP + JSON File-Handling ATM System",
+      "audioFile": "audio/foundation/class-03-dec-2026.mp3",
+      "audioDurationSec": 58.392,
+      "durationFrames": 1788,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2307,
+          "text": "हेलो चैंपियंस!"
+        },
+        {
+          "startMs": 2257,
+          "endMs": 12155,
+          "text": "Class 3 December 2026 में हमने पूरा ATM System code करके दिखाया — वो भी OOPs और JSON file handling के साथ!"
+        },
+        {
+          "startMs": 12155,
+          "endMs": 28252,
+          "text": "हमने main.py में while True से Login और Register का menu बनाया, ATMConfig में load_data और save_data helpers लिखे जो try-except से accounts.json पढ़ते और लिखते हैं।"
+        },
+        {
+          "startMs": 28252,
+          "endMs": 43341,
+          "text": "Registration में 4-digit numeric PIN validate किया, time.strftime से timestamp जोड़ा, और 1000000001 से auto-incrementing account number generate किया!"
+        },
+        {
+          "startMs": 43341,
+          "endMs": 58316,
+          "text": "Login सफल होते ही self.user में User object store हो जाता है, जिसके ज़रिए withdraw करते ही balance घटता है और save_changes() तुरंत JSON file में update save कर देता है!"
+        }
+      ]
+    },
+    {
+      "id": "class-04-dec-2026",
+      "number": 8,
+      "title": "Library Management System & Rental Expiry Logic",
+      "audioFile": "audio/foundation/class-04-dec-2026.mp3",
+      "audioDurationSec": 46.104,
+      "durationFrames": 1419,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 4616,
+          "text": "स्वागत है Class 4 December 2026 में!"
+        },
+        {
+          "startMs": 4566,
+          "endMs": 14821,
+          "text": "आज के hands-on lab session में हमने ATM project से एक कदम आगे बढ़कर Library Management System का पूरा blueprint तैयार किया।"
+        },
+        {
+          "startMs": 14821,
+          "endMs": 26249,
+          "text": "इसमें दो roles हैं: Admin जो students और books को add, update, या remove करता है, और Student जो login करके books rent पर ले सकता है।"
+        },
+        {
+          "startMs": 26249,
+          "endMs": 30829,
+          "text": "इसमें सबसे मज़ेदार logic है Rental Expiry Check!"
+        },
+        {
+          "startMs": 30829,
+          "endMs": 46045,
+          "text": "जब कोई student book rent करता है, तो हम rental start और expiry timestamp save करते हैं, और अगली बार list दिखाते वक्त current time से compare करके expired books को automatically हटा देते हैं!"
+        }
+      ]
     }
   ]
 }

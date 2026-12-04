@@ -75,6 +75,51 @@
         "Centered pyramid uses (rows - r) spaces and (2 * r - 1) stars."
       ],
       "commonMistake": "Forgetting the bare print() after the inner column loop, causing all rows to print on a single line."
+    },
+    {
+      "id": "class-02-dec-2026",
+      "number": 6,
+      "title": "Constructors (__init__), Modules & ATM Project Setup",
+      "classRef": "Class 2-Dec-2026",
+      "narration": "नमस्ते दोस्तों! Class 2 December 2026 में आपका स्वागत है। आज हमने OOPs को एक असली ATM mini-project के लिए तैयार किया! सबसे पहले ShoppingCart task solve करने के बाद हमने सीखा Constructor यानी double underscore init method! सोचिए, जैसे ही आप नई गाड़ी खरीदते हैं और चाबी घुमाते ही dashboard अपने आप on हो जाता है, वैसे ही object बनते ही init method खुद चल जाता है और self.name जैसे attributes को पूरे object में set कर देता है। इसमें self हमेशा position zero पर hidden रहता है ताकि s1 और s2 अपने-अपने data को अलग रखें। इसके बाद हमने built-in modules जैसे time और random के साथ अपनी खुद की operations.py file को import करना और __pycache__ का concept समझा, और ATM project का folder structure तैयार किया!",
+      "codeSnippet": "class Student:\n    def __init__(self, name):\n        self.name = name\n\n    def show(self):\n        print(f\"Student: {self.name}\")\n\ns1 = Student(\"Aarav\")\ns2 = Student(\"Mohit\")\ns1.show()\ns2.show()",
+      "expectedOutput": "Student: Aarav\nStudent: Mohit",
+      "keyTakeaways": [
+        "__init__(self, ...) runs automatically when an object is created.",
+        "Assigning self.attr keeps each instance's data independent across methods.",
+        "Split code into custom modules (e.g. operations.py) and import with import / from ... import."
+      ],
+      "commonMistake": "Forgetting self.name = name inside __init__, leaving name as a temporary local variable."
+    },
+    {
+      "id": "class-03-dec-2026",
+      "number": 7,
+      "title": "OOP + JSON File-Handling ATM System",
+      "classRef": "Class 3-Dec-2026",
+      "narration": "हेलो चैंपियंस! Class 3 December 2026 में हमने पूरा ATM System code करके दिखाया — वो भी OOPs और JSON file handling के साथ! हमने main.py में while True से Login और Register का menu बनाया, ATMConfig में load_data और save_data helpers लिखे जो try-except से accounts.json पढ़ते और लिखते हैं। Registration में 4-digit numeric PIN validate किया, time.strftime से timestamp जोड़ा, और 1000000001 से auto-incrementing account number generate किया! Login सफल होते ही self.user में User object store हो जाता है, जिसके ज़रिए withdraw करते ही balance घटता है और save_changes() तुरंत JSON file में update save कर देता है!",
+      "codeSnippet": "import json\n\ndef load_data(path=\"data/accounts.json\"):\n    try:\n        with open(path, \"r\") as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []",
+      "expectedOutput": "Loads existing accounts list from JSON or safely returns [] on first run",
+      "keyTakeaways": [
+        "Use try/except FileNotFoundError when loading JSON files for the first time.",
+        "Validate 4-digit PINs with len(pin) == 4 and pin.isdigit().",
+        "Store the logged-in User object on self.user so withdraw/deposit/PIN methods share state."
+      ],
+      "commonMistake": "Opening a non-existent JSON file in 'r' mode without try/except, crashing on the first run."
+    },
+    {
+      "id": "class-04-dec-2026",
+      "number": 8,
+      "title": "Library Management System & Rental Expiry Logic",
+      "classRef": "Class 4-Dec-2026",
+      "narration": "स्वागत है Class 4 December 2026 में! आज के hands-on lab session में हमने ATM project से एक कदम आगे बढ़कर Library Management System का पूरा blueprint तैयार किया। इसमें दो roles हैं: Admin जो students और books को add, update, या remove करता है, और Student जो login करके books rent पर ले सकता है। इसमें सबसे मज़ेदार logic है Rental Expiry Check! जब कोई student book rent करता है, तो हम rental start और expiry timestamp save करते हैं, और अगली बार list दिखाते वक्त current time से compare करके expired books को automatically हटा देते हैं!",
+      "codeSnippet": "import time\n\ndef active_rentals(rentals):\n    now = time.time()\n    return [r for r in rentals if r[\"expires_at\"] > now]\n\nsample = [{\"book\": \"Python 101\", \"expires_at\": time.time() + 86400}]\nprint(\"Active rentals:\", len(active_rentals(sample)))",
+      "expectedOutput": "Active rentals: 1",
+      "keyTakeaways": [
+        "Separate Admin (book/student CRUD) and Student (rent/return) workflows cleanly.",
+        "Store Unix timestamps (time.time()) for rental expiry comparisons.",
+        "Filter out expired rentals automatically when loading student records."
+      ],
+      "commonMistake": "Storing formatted date strings instead of comparable timestamps when checking rental expiry."
     }
   ]
 }
