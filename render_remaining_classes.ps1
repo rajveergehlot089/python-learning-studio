@@ -4,15 +4,15 @@ $PyExe = "D:\New Drive E\wscube\python-learning-studio\.venv\Scripts\python.exe"
 $BackendRoot = "D:\New Drive E\wscube\backend-development-studio"
 $PythonRoot = "D:\New Drive E\wscube\python-learning-studio"
 
-Write-Host "=== 1. Generating Hinglish Audio & Manifests for Backend LMS Classes 16-31 ===" -ForegroundColor Cyan
+Write-Host "=== 1. Generating Hinglish Audio & Manifests for Backend LMS Classes 16-33 ===" -ForegroundColor Cyan
 & $PyExe "$BackendRoot\scripts\audio\generate_lms_assets.py"
 
-Write-Host "=== 2. Rendering Backend LMS Classes 16-31 (1080p MP4) ===" -ForegroundColor Cyan
+Write-Host "=== 2. Rendering Backend LMS Classes 16-33 (1080p MP4) ===" -ForegroundColor Cyan
 New-Item -ItemType Directory -Force -Path "$BackendRoot\output\lms-classes" | Out-Null
 New-Item -ItemType Directory -Force -Path "$BackendRoot\web\public\video\lms-classes" | Out-Null
 
 Push-Location "$BackendRoot\video"
-for ($i = 16; $i -le 31; $i++) {
+for ($i = 16; $i -le 33; $i++) {
     $cid = "lms-class-$i"
     $outMp4 = "..\output\lms-classes\$cid.mp4"
     Write-Host "Rendering $cid.mp4..." -ForegroundColor Yellow
@@ -52,7 +52,7 @@ Pop-Location
 Write-Host "=== 7. Pushing Both Repositories to GitHub ===" -ForegroundColor Cyan
 Push-Location $BackendRoot
 git add -A
-git commit -m "Add LMS Backend Classes 16-31 notes and Hinglish videos"
+git commit -m "Add LMS Backend Classes 16-33 notes and Hinglish videos"
 git push
 Pop-Location
 
@@ -62,4 +62,4 @@ git commit -m "Add Python Classes 2-4 Dec 2026 notes and Hinglish videos"
 git push
 Pop-Location
 
-Write-Host "All remaining Backend (16-31) and Python (2-4 Dec) classes rendered, deployed, and pushed!" -ForegroundColor Green
+Write-Host "All remaining Backend (16-33) and Python (2-4 Dec) classes rendered, deployed, and pushed!" -ForegroundColor Green
