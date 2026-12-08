@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:12,352
+In a half pyramid, the inner loop depends directly on the outer row r, running from 1 up to r + 1 so row 1 gets 1 star, row 2 gets 2, and so on.
+

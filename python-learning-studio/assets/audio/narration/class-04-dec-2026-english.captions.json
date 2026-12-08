@@ -1,0 +1,62 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 1636,
+    "text": "Hello!"
+  },
+  {
+    "startMs": 1586,
+    "endMs": 5870,
+    "text": "Imagine borrowing a book from a library for 7 days."
+  },
+  {
+    "startMs": 5870,
+    "endMs": 13656,
+    "text": "On day 8, the system should automatically know the rental has expired and remove it from your active list!"
+  },
+  {
+    "startMs": 13656,
+    "endMs": 21169,
+    "text": "Today we will design a two-role Library Management System with automatic time-based rental expiry."
+  },
+  {
+    "startMs": 21292,
+    "endMs": 24065,
+    "text": "Look closely at this code."
+  },
+  {
+    "startMs": 24015,
+    "endMs": 34666,
+    "text": "When rent_book issues a book, it saves both rented_at and expires_at as numeric Unix timestamps using time dot time."
+  },
+  {
+    "startMs": 34666,
+    "endMs": 48090,
+    "text": "Later, when the student views their books, filter_active_rentals checks whether expires_at is still greater than the current time, automatically dropping any expired rentals!"
+  },
+  {
+    "startMs": 48196,
+    "endMs": 57688,
+    "text": "Here is a quick test with two rentals: BK-100 expired 10 seconds ago, while BK-101 is still active."
+  },
+  {
+    "startMs": 57638,
+    "endMs": 66622,
+    "text": "When our filter runs, only BK-101 remains, and you can save that clean list straight back to your JSON file."
+  },
+  {
+    "startMs": 66724,
+    "endMs": 77296,
+    "text": "One golden rule: never compare dates stored as formatted strings like day-month-year, because string comparison breaks across months and years!"
+  },
+  {
+    "startMs": 77246,
+    "endMs": 81999,
+    "text": "Always compare numeric timestamps from time dot time."
+  },
+  {
+    "startMs": 81999,
+    "endMs": 89108,
+    "text": "For your task, build the complete Library Management System using OOP and JSON files."
+  }
+]

@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:09,592
+Here is a quick test with two rentals: BK-100 expired 10 seconds ago, while BK-101 is still active.
+
+2
+00:00:09,542 --> 00:00:18,526
+When our filter runs, only BK-101 remains, and you can save that clean list straight back to your JSON file.
+

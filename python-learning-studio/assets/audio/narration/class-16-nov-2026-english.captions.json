@@ -1,0 +1,62 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 3850,
+    "text": "Welcome to your very first Python class!"
+  },
+  {
+    "startMs": 3800,
+    "endMs": 16664,
+    "text": "Think of Python variables like labeled containers in your kitchen: one holds numbers like int or float, one holds text called a string, and one holds True or False booleans."
+  },
+  {
+    "startMs": 16664,
+    "endMs": 25675,
+    "text": "And unlike JavaScript's curly braces, Python uses clean leading spaces called indentation to group lines of code together."
+  },
+  {
+    "startMs": 25780,
+    "endMs": 30454,
+    "text": "Now let's read this calculator example step by step."
+  },
+  {
+    "startMs": 30404,
+    "endMs": 37995,
+    "text": "Remember one golden rule: input() always returns a string, even when the user types 12!"
+  },
+  {
+    "startMs": 37995,
+    "endMs": 43776,
+    "text": "That's why we wrap it with int(input()) before adding the two numbers."
+  },
+  {
+    "startMs": 43776,
+    "endMs": 51537,
+    "text": "Also notice that bool(0) and an empty string are False, while any non-zero number is True."
+  },
+  {
+    "startMs": 51652,
+    "endMs": 61092,
+    "text": "Python gives you neat shortcuts with strings: plus joins two strings together, and multiplying a string by an integer repeats it!"
+  },
+  {
+    "startMs": 61042,
+    "endMs": 69661,
+    "text": "For example, 'hi' times 3 prints 'hihihi', and triple quotes let you write multi-line text cleanly."
+  },
+  {
+    "startMs": 69772,
+    "endMs": 77584,
+    "text": "Watch out for this JavaScript habit: writing '24' plus 6 raises a TypeError in Python!"
+  },
+  {
+    "startMs": 77534,
+    "endMs": 82300,
+    "text": "Always convert with int() or str() first."
+  },
+  {
+    "startMs": 82300,
+    "endMs": 92625,
+    "text": "For your practice task, ask the user for their name and two subject marks, convert the marks to integers, and print the total and average."
+  }
+]

@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:07,443
+Remember: integer 1234 equals string '1234' is always False!
+
+2
+00:00:07,393 --> 00:00:17,185
+For your practice task, build a 5-subject marks percentage and grade calculator that validates marks between 0 and 100.
+

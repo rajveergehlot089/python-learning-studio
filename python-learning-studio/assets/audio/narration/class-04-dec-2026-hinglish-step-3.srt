@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:13,348
+एक बात हमेशा याद रखिए: expiry check करने के लिए कभी भी date को normal string में save करके compare मत कीजिए, वरना नया साल आते ही comparison गलत हो जाएगा!
+
+2
+00:00:13,298 --> 00:00:17,757
+हमेशा time.time() के numbers compare करें।
+
+3
+00:00:17,757 --> 00:00:24,587
+और आज का task: पूरा Library Management System JSON file handling के साथ बनाइए!
+

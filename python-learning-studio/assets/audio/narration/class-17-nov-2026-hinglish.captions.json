@@ -1,0 +1,62 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 2137,
+    "text": "नमस्ते दोस्तों!"
+  },
+  {
+    "startMs": 2087,
+    "endMs": 8182,
+    "text": "सोचिए आपके पास 20 pizza slices हैं और 3 दोस्त हैं।"
+  },
+  {
+    "startMs": 8182,
+    "endMs": 20953,
+    "text": "20 // 3 बताता है कि हर दोस्त को पूरे 6 slices मिलेंगे (इसे Floor Division कहते हैं), और 20 % 3 बताता है कि डब्बे में 2 slices बच जाएंगे!"
+  },
+  {
+    "startMs": 20953,
+    "endMs": 26945,
+    "text": "और double star (**) power निकालने के काम आता है, जैसे 2 ** 3 = 8।"
+  },
+  {
+    "startMs": 27100,
+    "endMs": 31251,
+    "text": "अब relational और logical operators देखिए।"
+  },
+  {
+    "startMs": 31201,
+    "endMs": 40569,
+    "text": "Python में 10 बराबर string '10' हमेशा False होता है क्योंकि Python value के साथ type भी check करता है!"
+  },
+  {
+    "startMs": 40569,
+    "endMs": 46780,
+    "text": "Logic के लिए हम सीधे English शब्द and, or, और not लिखते हैं।"
+  },
+  {
+    "startMs": 46780,
+    "endMs": 57038,
+    "text": "और 'in' operator check करता है कि कोई अक्षर या शब्द string के अंदर है या नहीं — याद रखिए यह case-sensitive होता है!"
+  },
+  {
+    "startMs": 57196,
+    "endMs": 69349,
+    "text": "एक मज़ेदार बात: जब Python दो strings को compare करता है, तो वह उनकी लंबाई नहीं, बल्कि उनके ASCII number (ord()) देखता है!"
+  },
+  {
+    "startMs": 69299,
+    "endMs": 77005,
+    "text": "Small 'a' का code 97 है और capital 'Z' का 90, इसलिए 'a' > 'Z' True आता है।"
+  },
+  {
+    "startMs": 77164,
+    "endMs": 85979,
+    "text": "याद रखिए: Python में '10' == 10 कभी True नहीं होता, पहले int() से convert करना पड़ता है।"
+  },
+  {
+    "startMs": 85929,
+    "endMs": 94332,
+    "text": "और आज का task: user से उम्र और license पूछकर 'and' operator से driving eligibility print कीजिए!"
+  }
+]

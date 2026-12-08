@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:10,946
+Avoid this classic trap: never place continue before c += 1 inside a while loop, or the counter freezes in an infinite loop!
+
+2
+00:00:10,896 --> 00:00:15,961
+For your task, print all prime numbers between 10 and 30.
+

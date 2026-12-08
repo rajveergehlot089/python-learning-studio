@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:11,909
+Here is an important detail: when Python compares two strings with greater-than or less-than, it compares their ASCII codes using ord(), not their length.
+
+2
+00:00:11,859 --> 00:00:20,596
+Lowercase 'a' is 97 and uppercase 'Z' is 90, so 'a' greater than 'Z' is True!
+

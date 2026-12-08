@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,774
+Now let's read this calculator example step by step.
+
+2
+00:00:04,724 --> 00:00:12,315
+Remember one golden rule: input() always returns a string, even when the user types 12!
+
+3
+00:00:12,315 --> 00:00:18,096
+That's why we wrap it with int(input()) before adding the two numbers.
+
+4
+00:00:18,096 --> 00:00:25,857
+Also notice that bool(0) and an empty string are False, while any non-zero number is True.
+

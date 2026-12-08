@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Why JSON Files? (Permanent Notebook Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Normal Python variables live in RAM — the moment you close the terminal, every bank account and balance is erased!\n\nWriting to a JSON file is like writing entries in a physical bank passbook: even if you close Python and come back tomorrow, all registered accounts and balances are still saved safely on disk.",
+    "code": "# Variables in RAM -> lost when program exits\nbalance = 5000\n\n# JSON File on Disk -> saved permanently!\n# data/accounts.json\n[\n  { \"account_number\": 1000000001, \"name\": \"Aarav\", \"balance\": 5000 }\n]",
+    "output": "Accounts survive even after restarting main.py!",
+    "narration": "नमस्ते दोस्तों! सोचिए आप एक ATM बनाते हैं, user register करता है, और जैसे ही आप terminal बंद करते हैं, सारा data गायब! ऐसा इसलिए होता है क्योंकि normal variables RAM में रहते हैं। JSON file बिल्कुल एक बैंक की passbook की तरह काम करती है — जो भी account और balance आप उसमें लिख देंगे, वह computer की hard disk में हमेशा के लिए save रहेगा!",
+    "startFrame": 0,
+    "durationFrames": 925
+  },
+  {
+    "title": "Safe JSON Load, Save & 4-Digit PIN Validation",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. load_data() tries opening accounts.json; if it doesn't exist yet, except FileNotFoundError safely returns an empty list [].\n2. generate_account_number() starts at 1000000001 or adds 1 to the last account.\n3. A while True loop keeps asking until len(pin) == 4 and pin.isdigit() are both True.",
+    "code": "import json\n\ndef load_data(path=\"data/accounts.json\"):\n    try:\n        with open(path, \"r\") as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef generate_account_number(data):\n    if len(data) == 0:\n        return 1000000001\n    return data[-1][\"account_number\"] + 1\n\ndef get_valid_pin():\n    while True:\n        pin = input(\"Enter 4-digit PIN: \").strip()\n        if len(pin) == 4 and pin.isdigit():\n            return pin\n        print(\"Invalid! PIN must be 4 digits.\")",
+    "output": "Account #1000000001 created with verified 4-digit PIN",
+    "narration": "अब code को step by step समझते हैं। सबसे पहले load_data function देखिए: पहली बार जब file बनी ही नहीं होती, तो open करने पर FileNotFoundError आता है। इसलिए हमने try-except लगाया ताकि error आने पर यह खाली list return करे। फिर generate_account_number देखता है कि अगर पहला user है तो 1000000001 दे दो, वरना आखिरी account में 1 जोड़ दो। और PIN के लिए while True loop तब तक चलता है जब तक user 4 digits का number न डाल दे!",
+    "startFrame": 925,
+    "durationFrames": 1311
+  },
+  {
+    "title": "Active User Session & Saving Withdrawals to JSON",
+    "badge": "Login & Withdraw",
+    "explanation": "When login succeeds, we save the logged-in User object on self.user.\n\nInside withdraw(amount), we check two safety rules:\n1. amount > 0 (no negative withdrawals!)\n2. amount <= self.user.balance (cannot withdraw more than you have!)\nThen we subtract the amount and call save_changes() to update accounts.json.",
+    "code": "def withdraw(self, amount):\n    if amount <= 0:\n        print(\"Amount must be positive!\")\n        return\n    if amount > self.user.balance:\n        print(\"Insufficient balance!\")\n        return\n    self.user.balance -= amount\n    self.save_changes()\n    print(f\"Withdrawn {amount}. New balance: {self.user.balance}\")",
+    "output": "Withdrawn 500. New balance: 4500",
+    "narration": "Login सफल होते ही हम active user को self.user में store कर लेते हैं। अब withdraw method में दो ज़रूरी checks लगाते हैं: पहला, amount zero से बड़ा होना चाहिए; दूसरा, amount balance से ज़्यादा नहीं होना चाहिए! दोनों checks pass होने पर self.user.balance से पैसे घटाते हैं और save_changes() को बुलाकर नया balance तुरंत JSON file में save कर देते हैं।",
+    "startFrame": 2236,
+    "durationFrames": 930
+  },
+  {
+    "title": "Common Mistake & Transaction History Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nUpdating self.user.balance in memory without calling save_changes() — when the user logs in again, the old balance comes back!\n\nPractice Task:\nComplete deposit, change_pin, and check_balance, and add save_transaction(type, amount) to log every transaction in data/transactions.json.",
+    "code": "# Always persist after modifying self.user!\nself.user.balance += deposit_amount\nself.save_changes()\nself.save_transaction(\"deposit\", deposit_amount)",
+    "output": "Task: Complete deposit, change_pin & transactions.json log",
+    "narration": "ध्यान रखिए: अगर आपने self.user.balance तो बदल दिया लेकिन save_changes() call करना भूल गए, तो अगली बार login करने पर पुराना balance ही दिखेगा! अब आपका task: deposit, change_pin, और check_balance methods पूरा कीजिए और हर लेन-देन को data/transactions.json में save कीजिए!",
+    "startFrame": 3166,
+    "durationFrames": 820
+  }
+]

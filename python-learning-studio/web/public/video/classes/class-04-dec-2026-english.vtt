@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.636
+Hello!
+
+00:00:01.586 --> 00:00:05.870
+Imagine borrowing a book from a library for 7 days.
+
+00:00:05.870 --> 00:00:13.656
+On day 8, the system should automatically know the rental has expired and remove it from your active list!
+
+00:00:13.656 --> 00:00:21.169
+Today we will design a two-role Library Management System with automatic time-based rental expiry.
+
+00:00:21.292 --> 00:00:24.065
+Look closely at this code.
+
+00:00:24.015 --> 00:00:34.666
+When rent_book issues a book, it saves both rented_at and expires_at as numeric Unix timestamps using time dot time.
+
+00:00:34.666 --> 00:00:48.090
+Later, when the student views their books, filter_active_rentals checks whether expires_at is still greater than the current time, automatically dropping any expired rentals!
+
+00:00:48.196 --> 00:00:57.688
+Here is a quick test with two rentals: BK-100 expired 10 seconds ago, while BK-101 is still active.
+
+00:00:57.638 --> 00:01:06.622
+When our filter runs, only BK-101 remains, and you can save that clean list straight back to your JSON file.
+
+00:01:06.724 --> 00:01:17.296
+One golden rule: never compare dates stored as formatted strings like day-month-year, because string comparison breaks across months and years!
+
+00:01:17.246 --> 00:01:21.999
+Always compare numeric timestamps from time dot time.
+
+00:01:21.999 --> 00:01:29.108
+For your task, build the complete Library Management System using OOP and JSON files.

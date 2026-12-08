@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:03,407
+Let's walk through the code step by step.
+
+2
+00:00:03,357 --> 00:00:17,016
+First, load_data uses try and except FileNotFoundError so that on the very first run, when the file doesn't exist yet, it safely returns an empty list instead of crashing.
+
+3
+00:00:17,016 --> 00:00:28,982
+Next, generate_account_number starts at 1000000001 for the first user, or adds 1 to the last account.
+
+4
+00:00:28,982 --> 00:00:35,818
+Finally, the while True loop checks that the PIN has length 4 and contains only digits.
+

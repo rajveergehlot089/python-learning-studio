@@ -1,0 +1,67 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 1636,
+    "text": "Hello!"
+  },
+  {
+    "startMs": 1586,
+    "endMs": 7029,
+    "text": "Imagine sharing 20 pizza slices equally among 3 friends."
+  },
+  {
+    "startMs": 7029,
+    "endMs": 13396,
+    "text": "20 double-slash 3 gives 6 whole slices per friend — that is floor division!"
+  },
+  {
+    "startMs": 13396,
+    "endMs": 18813,
+    "text": "20 percent 3 gives the 2 leftover slices — that is modulus!"
+  },
+  {
+    "startMs": 18813,
+    "endMs": 24464,
+    "text": "And double-star computes powers, like 2 to the power 3 equals 8."
+  },
+  {
+    "startMs": 24580,
+    "endMs": 29241,
+    "text": "Now let's look at comparison and logical operators."
+  },
+  {
+    "startMs": 29191,
+    "endMs": 36405,
+    "text": "In Python, 10 equals string '10' is False because Python checks both value and type."
+  },
+  {
+    "startMs": 36405,
+    "endMs": 42785,
+    "text": "For logic, Python uses plain English words: and, or, and not."
+  },
+  {
+    "startMs": 42785,
+    "endMs": 50428,
+    "text": "And the 'in' operator checks if a character or word exists inside a string — case-sensitively!"
+  },
+  {
+    "startMs": 50548,
+    "endMs": 62357,
+    "text": "Here is an important detail: when Python compares two strings with greater-than or less-than, it compares their ASCII codes using ord(), not their length."
+  },
+  {
+    "startMs": 62307,
+    "endMs": 71044,
+    "text": "Lowercase 'a' is 97 and uppercase 'Z' is 90, so 'a' greater than 'Z' is True!"
+  },
+  {
+    "startMs": 71164,
+    "endMs": 79471,
+    "text": "Remember: '10' == 10 is never True in Python — convert the string to int first."
+  },
+  {
+    "startMs": 79421,
+    "endMs": 88002,
+    "text": "For your practice task, ask for age and license status and check driving eligibility using the 'and' operator."
+  }
+]

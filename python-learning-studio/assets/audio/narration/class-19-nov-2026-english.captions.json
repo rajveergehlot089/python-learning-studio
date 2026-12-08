@@ -1,0 +1,52 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 1636,
+    "text": "Hello!"
+  },
+  {
+    "startMs": 1586,
+    "endMs": 8591,
+    "text": "Use a for-loop with range() when you know the exact number of steps, like climbing 10 stairs."
+  },
+  {
+    "startMs": 8591,
+    "endMs": 16352,
+    "text": "Use a while-loop when repeating as long as a condition stays True, like holding an umbrella while it rains."
+  },
+  {
+    "startMs": 16352,
+    "endMs": 23930,
+    "text": "And remember: Python has no ++ operator, so always write c += 1."
+  },
+  {
+    "startMs": 24052,
+    "endMs": 28114,
+    "text": "Python has a super clean feature called for-else!"
+  },
+  {
+    "startMs": 28064,
+    "endMs": 34822,
+    "text": "The else block after a loop runs ONLY if the loop finishes normally without hitting break."
+  },
+  {
+    "startMs": 34822,
+    "endMs": 45499,
+    "text": "That makes prime number checking super easy: if any divisor divides evenly, print not prime and break; otherwise, else prints it is prime!"
+  },
+  {
+    "startMs": 45604,
+    "endMs": 57296,
+    "text": "break stops the entire loop immediately, while continue skips only the current turn and moves to the next item — here 3 is skipped and the loop stops at 6."
+  },
+  {
+    "startMs": 57364,
+    "endMs": 68210,
+    "text": "Avoid this classic trap: never place continue before c += 1 inside a while loop, or the counter freezes in an infinite loop!"
+  },
+  {
+    "startMs": 68160,
+    "endMs": 73225,
+    "text": "For your task, print all prime numbers between 10 and 30."
+  }
+]

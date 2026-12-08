@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Why Data Types & Indentation? (Lunchbox Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Think of variables like labeled kitchen containers: one holds numbers (int/float), one holds text (str), and one holds Yes/No switches (bool).\n\nAnd unlike JavaScript which uses { } curly braces, Python uses clean spaces (indentation) — like bullet points in a notebook — to show which lines belong inside a block!",
+    "code": "# Python data types\nitems = 5          # int (whole number)\nprice = 49.50      # float (decimal)\nshop = \"WsCube\"    # str (text)\nis_open = True     # bool (capital T / F)",
+    "output": "<class 'int'> <class 'float'> <class 'str'> <class 'bool'>",
+    "narration": "Welcome to your very first Python class! Think of Python variables like labeled containers in your kitchen: one holds numbers like int or float, one holds text called a string, and one holds True or False booleans. And unlike JavaScript's curly braces, Python uses clean leading spaces called indentation to group lines of code together.",
+    "startFrame": 0,
+    "durationFrames": 770
+  },
+  {
+    "title": "Type Conversion & Building a Two-Number Calculator",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. input() ALWAYS gives you text (a string), even if the user types 12!\n2. Wrapping input() inside int(input(...)) converts \"12\" into the number 12.\n3. bool(0) and bool(\"\") are False, while any non-zero number or non-empty text is True.",
+    "code": "num1 = int(input(\"Enter first number: \"))\nnum2 = int(input(\"Enter second number: \"))\nprint(\"Sum:\", num1 + num2)\n\nprint(\"Types:\", type(\"24\"), type(24), type(True))\nprint(\"Falsy checks:\", bool(0), bool(\"\"), bool(-5))",
+    "output": "Sum: 20\nTypes: <class 'str'> <class 'int'> <class 'bool'>\nFalsy checks: False False True",
+    "narration": "Now let's read this calculator example step by step. Remember one golden rule: input() always returns a string, even when the user types 12! That's why we wrap it with int(input()) before adding the two numbers. Also notice that bool(0) and an empty string are False, while any non-zero number is True.",
+    "startFrame": 770,
+    "durationFrames": 776
+  },
+  {
+    "title": "Joining vs Repeating Strings in Python",
+    "badge": "String Tricks",
+    "explanation": "In Python:\n• \"hi\" + \" there\" joins two strings -> \"hi there\"\n• \"hi\" * 3 repeats the string 3 times -> \"hihihi\"\n• Triple quotes '''...''' let you write multi-line messages easily.",
+    "code": "greeting = \"hi\" + \" there\"\ncheer = \"hi\" * 3\nbanner = \"\"\"Welcome\nto Python!\"\"\"\nprint(greeting, \"|\", cheer)\nprint(banner)",
+    "output": "hi there | hihihi\nWelcome\nto Python!",
+    "narration": "Python gives you neat shortcuts with strings: plus joins two strings together, and multiplying a string by an integer repeats it! For example, 'hi' times 3 prints 'hihihi', and triple quotes let you write multi-line text cleanly.",
+    "startFrame": 1546,
+    "durationFrames": 544
+  },
+  {
+    "title": "Common Mistake: String + Number & Practice Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nWriting \"24\" + 6 works in JavaScript, but in Python it raises a TypeError! Always convert first: int(\"24\") + 6.\n\nPractice Task:\nWrite a Python script that takes a user's name and two marks, converts the marks to int, and prints their total and average.",
+    "code": "# WRONG: \"24\" + 6 -> TypeError!\n# RIGHT:\nprint(int(\"24\") + 6)\nprint(\"Score: \" + str(30))",
+    "output": "30\nScore: 30",
+    "narration": "Watch out for this JavaScript habit: writing '24' plus 6 raises a TypeError in Python! Always convert with int() or str() first. For your practice task, ask the user for their name and two subject marks, convert the marks to integers, and print the total and average.",
+    "startFrame": 2090,
+    "durationFrames": 725
+  }
+]

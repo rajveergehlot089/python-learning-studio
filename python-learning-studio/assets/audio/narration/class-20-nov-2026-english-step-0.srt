@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:01,636
+Hello!
+
+2
+00:00:01,586 --> 00:00:12,458
+Just like an ATM locks your card after 3 wrong PIN tries, while-else prints 'Account disabled' if all 3 attempts finish without breaking.
+
+3
+00:00:12,458 --> 00:00:21,638
+And nested loops work like a calendar: the outer loop moves row by row, while the inner loop prints columns across each row.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:01,636
+Hello!
+
+2
+00:00:01,586 --> 00:00:10,987
+Think of how you react at a traffic light: IF it is green, go; ELIF it is yellow, slow down; ELSE, stop!
+
+3
+00:00:10,987 --> 00:00:19,047
+Python uses if, elif, and else with a colon and indentation to let your program make decisions just like that.
+

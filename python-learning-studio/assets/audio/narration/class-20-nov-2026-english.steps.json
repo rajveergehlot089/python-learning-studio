@@ -1,0 +1,42 @@
+[
+  {
+    "title": "3-Attempt ATM Lock & Nested Loops (Calendar Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Just like an ATM card locks after 3 wrong PINs, while...else runs 'Account disabled' if all 3 attempts finish without a successful 'break'.\n\nAnd Nested Loops work like a calendar: the outer loop moves row by row (weeks), and the inner loop prints each column (days) across that row!",
+    "code": "attempts = 3\nwhile attempts > 0:\n    pin = \"1234\"  # simulated input\n    if pin == \"1234\":\n        print(\"Login successfully!\")\n        break\n    attempts -= 1\nelse:\n    print(\"Account disabled!\")",
+    "output": "Login successfully!",
+    "narration": "Hello! Just like an ATM locks your card after 3 wrong PIN tries, while-else prints 'Account disabled' if all 3 attempts finish without breaking. And nested loops work like a calendar: the outer loop moves row by row, while the inner loop prints columns across each row.",
+    "startFrame": 0,
+    "durationFrames": 649
+  },
+  {
+    "title": "Centered Pyramid & Hollow Square Patterns",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. Centered Pyramid: row r needs (rows - r) leading spaces and (2 * r - 1) stars.\n2. Hollow Square: print '*' only on the border (r in (1, 4) or c in (1, 4)), otherwise print a space ' '!\n3. end=' ' keeps stars on the same line; a bare print() jumps to the next row.",
+    "code": "for r in range(1, 5):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))\n\nprint(\"--- Hollow Square ---\")\nfor r in range(1, 5):\n    for c in range(1, 5):\n        print(\"*\" if r in (1, 4) or c in (1, 4) else \" \", end=\" \")\n    print()",
+    "output": "   *\n  ***\n *****\n*******\n--- Hollow Square ---\n* * * * \n*     * \n*     * \n* * * * ",
+    "narration": "Now look at the formulas for both patterns. In the centered pyramid, row r prints 4 minus r spaces followed by 2 times r minus 1 stars. In the hollow square, we print a star only on the first or last row or column, and a space everywhere inside, using end=' ' to stay on the same line.",
+    "startFrame": 649,
+    "durationFrames": 714
+  },
+  {
+    "title": "Half Pyramid with Dependent Inner Loop",
+    "badge": "Row-Column Grid",
+    "explanation": "In a Half Pyramid, row 1 has 1 star, row 2 has 2 stars, and row r has r stars — so the inner loop runs range(1, r + 1).",
+    "code": "for r in range(1, 5):\n    for c in range(1, r + 1):\n        print(\"*\", end=\" \")\n    print()",
+    "output": "* \n* * \n* * * \n* * * * ",
+    "narration": "In a half pyramid, the inner loop depends directly on the outer row r, running from 1 up to r + 1 so row 1 gets 1 star, row 2 gets 2, and so on.",
+    "startFrame": 1363,
+    "durationFrames": 369
+  },
+  {
+    "title": "Common Mistake & Inverted Pyramid Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nForgetting the bare print() after the inner column loop — all stars collapse onto a single horizontal line!\n\nPractice Task:\nPrint an inverted pyramid (7 stars down to 1 star) using a for loop.",
+    "code": "# Inverted pyramid preview\nfor r in range(4, 0, -1):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))",
+    "output": "*******\n *****\n  ***\n   *",
+    "narration": "Never forget the bare print() after the inner column loop, or your entire pattern will collapse onto a single line! For your practice task, print an inverted pyramid using range(4, 0, -1).",
+    "startFrame": 1732,
+    "durationFrames": 509
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 2137,
+    "text": "नमस्ते दोस्तों!"
+  },
+  {
+    "startMs": 2087,
+    "endMs": 11958,
+    "text": "सोचिए आप एक ATM बनाते हैं, user register करता है, और जैसे ही आप terminal बंद करते हैं, सारा data गायब!"
+  },
+  {
+    "startMs": 11958,
+    "endMs": 17860,
+    "text": "ऐसा इसलिए होता है क्योंकि normal variables RAM में रहते हैं।"
+  },
+  {
+    "startMs": 17860,
+    "endMs": 30786,
+    "text": "JSON file बिल्कुल एक बैंक की passbook की तरह काम करती है — जो भी account और balance आप उसमें लिख देंगे, वह computer की hard disk में हमेशा के लिए save रहेगा!"
+  },
+  {
+    "startMs": 30940,
+    "endMs": 35065,
+    "text": "अब code को step by step समझते हैं।"
+  },
+  {
+    "startMs": 35015,
+    "endMs": 45955,
+    "text": "सबसे पहले load_data function देखिए: पहली बार जब file बनी ही नहीं होती, तो open करने पर FileNotFoundError आता है।"
+  },
+  {
+    "startMs": 45955,
+    "endMs": 52876,
+    "text": "इसलिए हमने try-except लगाया ताकि error आने पर यह खाली list return करे।"
+  },
+  {
+    "startMs": 52876,
+    "endMs": 66909,
+    "text": "फिर generate_account_number देखता है कि अगर पहला user है तो 1000000001 दे दो, वरना आखिरी account में 1 जोड़ दो।"
+  },
+  {
+    "startMs": 66909,
+    "endMs": 74474,
+    "text": "और PIN के लिए while True loop तब तक चलता है जब तक user 4 digits का number न डाल दे!"
+  },
+  {
+    "startMs": 74644,
+    "endMs": 81449,
+    "text": "Login सफल होते ही हम active user को self.user में store कर लेते हैं।"
+  },
+  {
+    "startMs": 81399,
+    "endMs": 92211,
+    "text": "अब withdraw method में दो ज़रूरी checks लगाते हैं: पहला, amount zero से बड़ा होना चाहिए; दूसरा, amount balance से ज़्यादा नहीं होना चाहिए!"
+  },
+  {
+    "startMs": 92211,
+    "endMs": 105497,
+    "text": "दोनों checks pass होने पर self.user.balance से पैसे घटाते हैं और save_changes() को बुलाकर नया balance तुरंत JSON file में save कर देते हैं।"
+  },
+  {
+    "startMs": 105652,
+    "endMs": 119158,
+    "text": "ध्यान रखिए: अगर आपने self.user.balance तो बदल दिया लेकिन save_changes() call करना भूल गए, तो अगली बार login करने पर पुराना balance ही दिखेगा!"
+  },
+  {
+    "startMs": 119108,
+    "endMs": 131634,
+    "text": "अब आपका task: deposit, change_pin, और check_balance methods पूरा कीजिए और हर लेन-देन को data/transactions.json में save कीजिए!"
+  }
+]

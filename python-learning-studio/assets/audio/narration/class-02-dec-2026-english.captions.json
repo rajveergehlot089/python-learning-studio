@@ -1,0 +1,97 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 1636,
+    "text": "Hello!"
+  },
+  {
+    "startMs": 1586,
+    "endMs": 6208,
+    "text": "Let's understand today's topic in the simplest possible way."
+  },
+  {
+    "startMs": 6208,
+    "endMs": 9229,
+    "text": "Imagine you buy a brand-new car."
+  },
+  {
+    "startMs": 9229,
+    "endMs": 18969,
+    "text": "The moment you turn the key, the dashboard lights and speedometer turn on automatically — you don't press a separate button for each part!"
+  },
+  {
+    "startMs": 18969,
+    "endMs": 26143,
+    "text": "In Python, double-underscore init, called a constructor, works the exact same way."
+  },
+  {
+    "startMs": 26143,
+    "endMs": 34724,
+    "text": "The moment you create a new object from a class, Python automatically runs init to set up its starting values!"
+  },
+  {
+    "startMs": 34828,
+    "endMs": 38864,
+    "text": "Now let's read the complete code line by line."
+  },
+  {
+    "startMs": 38814,
+    "endMs": 45142,
+    "text": "Inside class Student, we define init with self, name, and course."
+  },
+  {
+    "startMs": 45142,
+    "endMs": 52955,
+    "text": "Remember, self is always at position zero — Python passes the object itself automatically."
+  },
+  {
+    "startMs": 52955,
+    "endMs": 60884,
+    "text": "When we write s1 equals Student Aarav and Python, self dot name stores Aarav inside s1."
+  },
+  {
+    "startMs": 60884,
+    "endMs": 68007,
+    "text": "When we create s2 with Mohit and Node.js, s2 gets its own separate memory."
+  },
+  {
+    "startMs": 68007,
+    "endMs": 74387,
+    "text": "So s1 dot introduce prints Aarav, and s2 dot introduce prints Mohit!"
+  },
+  {
+    "startMs": 74500,
+    "endMs": 82755,
+    "text": "Now imagine putting one thousand lines of code inside a single file — finding bugs would become a nightmare!"
+  },
+  {
+    "startMs": 82705,
+    "endMs": 91181,
+    "text": "Just like organizing clothes in separate drawers, Python lets us split code into separate files called Modules."
+  },
+  {
+    "startMs": 91181,
+    "endMs": 101246,
+    "text": "You can import built-in modules like time, or import your own helper function from a subfolder using from data dot operations import greet."
+  },
+  {
+    "startMs": 101356,
+    "endMs": 109962,
+    "text": "Here is a classic beginner mistake to avoid: writing name equals name inside init without self dot."
+  },
+  {
+    "startMs": 109912,
+    "endMs": 116058,
+    "text": "Without self dot, that variable vanishes the moment init finishes!"
+  },
+  {
+    "startMs": 116058,
+    "endMs": 119886,
+    "text": "Always write self dot name equals name."
+  },
+  {
+    "startMs": 119886,
+    "endMs": 130824,
+    "text": "For your practice task, create the ATM project folder structure with main dot py, a classes folder, and data slash accounts dot json."
+  }
+]

@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:08,316
+Never forget the bare print() after the inner column loop, or your entire pattern will collapse onto a single line!
+
+2
+00:00:08,266 --> 00:00:15,753
+For your practice task, print an inverted pyramid using range(4, 0, -1).
+

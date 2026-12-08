@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Floor Division // vs Normal Division / (Pizza Slices)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Suppose 20 pizza slices are shared among 3 friends:\n• 20 / 3 = 6.666... (exact decimal)\n• 20 // 3 = 6 (whole slices each friend gets — Floor Division!)\n• 20 % 3 = 2 (slices left over in the box — Modulus!)\n• 2 ** 3 = 8 (2 multiplied 3 times — Power!)",
+    "code": "slices = 20\nfriends = 3\nprint(\"Exact:\", slices / friends)\nprint(\"Each gets (//):\", slices // friends)\nprint(\"Leftover (%):\", slices % friends)\nprint(\"Power (**):\", 2 ** 3)",
+    "output": "Exact: 6.666666666666667\nEach gets (//): 6\nLeftover (%): 2\nPower (**): 8",
+    "narration": "नमस्ते दोस्तों! सोचिए आपके पास 20 pizza slices हैं और 3 दोस्त हैं। 20 // 3 बताता है कि हर दोस्त को पूरे 6 slices मिलेंगे (इसे Floor Division कहते हैं), और 20 % 3 बताता है कि डब्बे में 2 slices बच जाएंगे! और double star (**) power निकालने के काम आता है, जैसे 2 ** 3 = 8।",
+    "startFrame": 0,
+    "durationFrames": 810
+  },
+  {
+    "title": "Comparisons, Logical (and/or/not) & Membership (in)",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. Python == checks BOTH value and type: 10 == \"10\" is False!\n2. Logical operators use plain English: and, or, not.\n3. Membership operator 'in' checks if a letter/word exists inside text (case-sensitive!).",
+    "code": "print(\"10 == '10':\", 10 == \"10\")\nprint(\"True == 1:\", True == 1)\n\nage, voter_id = 18, False\nprint(\"Can vote (and):\", age >= 18 and voter_id)\nprint(\"Check (or):\", age >= 18 or voter_id)\nprint(\"Has 'e':\", \"e\" in \"Hello\", \"| Has 'O':\", \"O\" in \"Hello\")",
+    "output": "10 == '10': False\nTrue == 1: True\nCan vote (and): False\nCheck (or): True\nHas 'e': True | Has 'O': False",
+    "narration": "अब relational और logical operators देखिए। Python में 10 बराबर string '10' हमेशा False होता है क्योंकि Python value के साथ type भी check करता है! Logic के लिए हम सीधे English शब्द and, or, और not लिखते हैं। और 'in' operator check करता है कि कोई अक्षर या शब्द string के अंदर है या नहीं — याद रखिए यह case-sensitive होता है!",
+    "startFrame": 810,
+    "durationFrames": 903
+  },
+  {
+    "title": "How Python Compares Two Strings (< and >)",
+    "badge": "ASCII Comparison",
+    "explanation": "When comparing \"a\" > \"Z\", Python does NOT check length — it checks each character's ASCII code using ord()!\n\n'a' has ASCII 97, while uppercase 'Z' has ASCII 90, so \"a\" > \"Z\" is True.",
+    "code": "print(\"ord('a'):\", ord(\"a\"), \"ord('Z'):\", ord(\"Z\"))\nprint(\"'a' > 'Z':\", \"a\" > \"Z\")",
+    "output": "ord('a'): 97 ord('Z'): 90\n'a' > 'Z': True",
+    "narration": "एक मज़ेदार बात: जब Python दो strings को compare करता है, तो वह उनकी लंबाई नहीं, बल्कि उनके ASCII number (ord()) देखता है! Small 'a' का code 97 है और capital 'Z' का 90, इसलिए 'a' > 'Z' True आता है।",
+    "startFrame": 1713,
+    "durationFrames": 599
+  },
+  {
+    "title": "Common Mistake & Eligibility Checker Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nExpecting '10' == 10 to be True like JavaScript, or forgetting 'in' is case-sensitive.\n\nPractice Task:\nAsk the user for age and has_license ('yes'/'no'), and print whether they can drive using 'and' and '=='.",
+    "code": "# WRONG: expecting '10' == 10 to be True\n# RIGHT: convert first\nprint(int(\"10\") == 10)  # True",
+    "output": "True",
+    "narration": "याद रखिए: Python में '10' == 10 कभी True नहीं होता, पहले int() से convert करना पड़ता है। और आज का task: user से उम्र और license पूछकर 'and' operator से driving eligibility print कीजिए!",
+    "startFrame": 2312,
+    "durationFrames": 556
+  }
+]

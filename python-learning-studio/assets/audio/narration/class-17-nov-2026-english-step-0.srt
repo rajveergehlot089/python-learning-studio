@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:01,636
+Hello!
+
+2
+00:00:01,586 --> 00:00:07,029
+Imagine sharing 20 pizza slices equally among 3 friends.
+
+3
+00:00:07,029 --> 00:00:13,396
+20 double-slash 3 gives 6 whole slices per friend — that is floor division!
+
+4
+00:00:13,396 --> 00:00:18,813
+20 percent 3 gives the 2 leftover slices — that is modulus!
+
+5
+00:00:18,813 --> 00:00:24,464
+And double-star computes powers, like 2 to the power 3 equals 8.
+

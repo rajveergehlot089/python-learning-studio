@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:08,433
+Watch out for this mistake: updating self dot user dot balance in memory without calling save_changes!
+
+2
+00:00:08,383 --> 00:00:13,253
+If you forget, the old balance returns on the next login.
+
+3
+00:00:13,253 --> 00:00:24,750
+For your practice task, finish deposit, change_pin, and check_balance, and log every transaction to data slash transactions dot json.
+

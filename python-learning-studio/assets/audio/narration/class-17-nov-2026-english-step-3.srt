@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:08,407
+Remember: '10' == 10 is never True in Python — convert the string to int first.
+
+2
+00:00:08,357 --> 00:00:16,938
+For your practice task, ask for age and license status and check driving eligibility using the 'and' operator.
+

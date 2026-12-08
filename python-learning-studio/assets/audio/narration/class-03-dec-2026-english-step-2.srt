@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:06,584
+Once login succeeds, we store the active user object in self dot user.
+
+2
+00:00:06,534 --> 00:00:18,201
+Inside withdraw, we guard against two real-world bugs: first, the amount must be greater than zero; second, it cannot exceed the user's current balance.
+
+3
+00:00:18,201 --> 00:00:27,901
+If both checks pass, we subtract the amount and call save_changes to write the updated balance back to accounts dot json.
+

@@ -1,0 +1,57 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 1636,
+    "text": "Hello!"
+  },
+  {
+    "startMs": 1586,
+    "endMs": 10987,
+    "text": "Think of how you react at a traffic light: IF it is green, go; ELIF it is yellow, slow down; ELSE, stop!"
+  },
+  {
+    "startMs": 10987,
+    "endMs": 19047,
+    "text": "Python uses if, elif, and else with a colon and indentation to let your program make decisions just like that."
+  },
+  {
+    "startMs": 19156,
+    "endMs": 28101,
+    "text": "Now look at nested if statements: first we check the email, and only if the email matches do we check the password inside."
+  },
+  {
+    "startMs": 28051,
+    "endMs": 34665,
+    "text": "Make sure saved_pass is a string '1234' so it matches input()!"
+  },
+  {
+    "startMs": 34665,
+    "endMs": 40785,
+    "text": "Below that, we combine 'in' and 'not in' to validate a URL."
+  },
+  {
+    "startMs": 40900,
+    "endMs": 48413,
+    "text": "If you want to leave an if-block empty while planning your code, write the pass keyword as a placeholder!"
+  },
+  {
+    "startMs": 48363,
+    "endMs": 52126,
+    "text": "Leaving it blank raises an IndentationError."
+  },
+  {
+    "startMs": 52126,
+    "endMs": 57907,
+    "text": "Never confuse pass with continue — continue only works inside loops."
+  },
+  {
+    "startMs": 58012,
+    "endMs": 65355,
+    "text": "Remember: integer 1234 equals string '1234' is always False!"
+  },
+  {
+    "startMs": 65305,
+    "endMs": 75097,
+    "text": "For your practice task, build a 5-subject marks percentage and grade calculator that validates marks between 0 and 100."
+  }
+]

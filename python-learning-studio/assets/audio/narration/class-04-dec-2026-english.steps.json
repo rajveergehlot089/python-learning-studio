@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Library Rental Expiry (Library Card Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Think of renting a book from a real library: you get a due date stamped on the card (say, 7 days from today).\n\nIf you check your rented books list after 8 days, that book's rental period has expired! In Python, we store exact timestamps using time.time() so the program can automatically remove expired books.",
+    "code": "# 1 day = 86,400 seconds\n# 7 days = 7 * 86400 seconds\nimport time\nnow = time.time()\nseven_days_later = now + (7 * 86400)",
+    "output": "Current timestamp + 7 days stored cleanly as numbers",
+    "narration": "Hello! Imagine borrowing a book from a library for 7 days. On day 8, the system should automatically know the rental has expired and remove it from your active list! Today we will design a two-role Library Management System with automatic time-based rental expiry.",
+    "startFrame": 0,
+    "durationFrames": 636
+  },
+  {
+    "title": "Admin vs Student Roles & Expiry Filter Function",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. Admin Role: add, update, or remove books, and manage students.\n2. Student Role: register, login, borrow a book, and view active rentals.\n3. filter_active_rentals(rentals) checks each rental's expires_at timestamp against time.time() and keeps only non-expired books.",
+    "code": "import time\n\ndef rent_book(book_id, student_email, days=7):\n    now = time.time()\n    return {\n        \"book_id\": book_id,\n        \"student_email\": student_email,\n        \"rented_at\": now,\n        \"expires_at\": now + (days * 86400),\n    }\n\ndef filter_active_rentals(rentals):\n    now = time.time()\n    return [r for r in rentals if r[\"expires_at\"] > now]\n\nitems = [rent_book(\"BK-101\", \"aarav@mail.com\", 7)]\nprint(\"Active:\", len(filter_active_rentals(items)))",
+    "output": "Active: 1",
+    "narration": "Look closely at this code. When rent_book issues a book, it saves both rented_at and expires_at as numeric Unix timestamps using time dot time. Later, when the student views their books, filter_active_rentals checks whether expires_at is still greater than the current time, automatically dropping any expired rentals!",
+    "startFrame": 636,
+    "durationFrames": 807
+  },
+  {
+    "title": "Verifying Expired vs Active Rentals",
+    "badge": "Testing Expiry",
+    "explanation": "Let's test with one expired book (expires_at in the past: now - 10) and one active book (expires_at in the future: now + 86400).\n\nfilter_active_rentals() returns only the active book, keeping your JSON file clean!",
+    "code": "import time\nnow = time.time()\nrentals = [\n    {\"book_id\": \"BK-100\", \"expires_at\": now - 10},     # expired\n    {\"book_id\": \"BK-101\", \"expires_at\": now + 86400},  # active\n]\nactive = [r for r in rentals if r[\"expires_at\"] > now]\nprint(active)",
+    "output": "[{'book_id': 'BK-101', 'expires_at': ...}]",
+    "narration": "Here is a quick test with two rentals: BK-100 expired 10 seconds ago, while BK-101 is still active. When our filter runs, only BK-101 remains, and you can save that clean list straight back to your JSON file.",
+    "startFrame": 1443,
+    "durationFrames": 556
+  },
+  {
+    "title": "Common Mistake & Library Project Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nStoring formatted strings like \"04-12-2026\" and comparing them — string comparison fails across months and years!\n\nPractice Task:\nBuild the complete Library Management System (Admin + Student flows + JSON persistence + automatic rental expiry).",
+    "code": "# WRONG: string comparison can fail!\n# \"05-01-2027\" > \"04-12-2026\" -> compares '05' vs '04' only!\n\n# RIGHT: always compare numeric time.time() timestamps\nif rental[\"expires_at\"] > time.time():\n    print(\"Still valid!\")",
+    "output": "Task: Build full Library Management System with JSON",
+    "narration": "One golden rule: never compare dates stored as formatted strings like day-month-year, because string comparison breaks across months and years! Always compare numeric timestamps from time dot time. For your task, build the complete Library Management System using OOP and JSON files.",
+    "startFrame": 1999,
+    "durationFrames": 711
+  }
+]

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:01,636
+Hello!
+
+2
+00:00:01,586 --> 00:00:08,591
+Use a for-loop with range() when you know the exact number of steps, like climbing 10 stairs.
+
+3
+00:00:08,591 --> 00:00:16,352
+Use a while-loop when repeating as long as a condition stays True, like holding an umbrella while it rains.
+
+4
+00:00:16,352 --> 00:00:23,930
+And remember: Python has no ++ operator, so always write c += 1.
+

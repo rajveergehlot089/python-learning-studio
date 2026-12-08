@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:11,792
+break stops the entire loop immediately, while continue skips only the current turn and moves to the next item — here 3 is skipped and the loop stops at 6.
+

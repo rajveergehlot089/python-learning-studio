@@ -1,0 +1,72 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 2137,
+    "text": "नमस्ते दोस्तों!"
+  },
+  {
+    "startMs": 2087,
+    "endMs": 8324,
+    "text": "सोचिए आप library से 7 दिन के लिए एक किताब rent पर लाते हैं।"
+  },
+  {
+    "startMs": 8324,
+    "endMs": 16585,
+    "text": "अगर 8वें दिन system check करे, तो वह किताब अपने आप आपकी rented list से हट जानी चाहिए, है ना?"
+  },
+  {
+    "startMs": 16585,
+    "endMs": 24342,
+    "text": "आज हम यही automatic rental expiry logic एक Library Management System में बनाना सीखेंगे!"
+  },
+  {
+    "startMs": 24508,
+    "endMs": 27486,
+    "text": "इस code को ध्यान से देखिए।"
+  },
+  {
+    "startMs": 27436,
+    "endMs": 39897,
+    "text": "rent_book function जब book issue करता है, तो वह current time यानी time.time() और 7 दिन बाद का expiry time दोनों number में save करता है।"
+  },
+  {
+    "startMs": 39897,
+    "endMs": 52191,
+    "text": "फिर जब student अपनी किताबें देखता है, तो filter_active_rentals function check करता है: क्या expires_at अभी के time से बड़ा है?"
+  },
+  {
+    "startMs": 52191,
+    "endMs": 59433,
+    "text": "जो किताबें expire हो चुकी हैं, वे अपने आप filter होकर बाहर हो जाती हैं!"
+  },
+  {
+    "startMs": 59596,
+    "endMs": 70744,
+    "text": "यहाँ हमने एक छोटा test किया: BK-100 दस सेकंड पहले expire हो चुकी है, और BK-101 अभी active है।"
+  },
+  {
+    "startMs": 70694,
+    "endMs": 78065,
+    "text": "जैसे ही हमारा filter चलता है, output में सिर्फ BK-101 बचती है।"
+  },
+  {
+    "startMs": 78065,
+    "endMs": 83684,
+    "text": "यही clean list आप वापस JSON file में save कर सकते हैं!"
+  },
+  {
+    "startMs": 83836,
+    "endMs": 97084,
+    "text": "एक बात हमेशा याद रखिए: expiry check करने के लिए कभी भी date को normal string में save करके compare मत कीजिए, वरना नया साल आते ही comparison गलत हो जाएगा!"
+  },
+  {
+    "startMs": 97034,
+    "endMs": 101493,
+    "text": "हमेशा time.time() के numbers compare करें।"
+  },
+  {
+    "startMs": 101493,
+    "endMs": 108323,
+    "text": "और आज का task: पूरा Library Management System JSON file handling के साथ बनाइए!"
+  }
+]

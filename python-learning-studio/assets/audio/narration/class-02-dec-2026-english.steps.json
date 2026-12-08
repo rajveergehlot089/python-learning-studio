@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Why Do We Need __init__? (Car Key Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Think of a Class like a car blueprint, and an Object like a real car.\n\nWhen you turn the car key, the dashboard lights and fuel gauge turn ON automatically — you don't call a separate setup button!\n\nIn Python, __init__(self, ...) is that automatic startup method. Every time you create a new object like Student(\"Aarav\"), Python runs __init__ on its own to set up that student's data.",
+    "code": "# Without __init__ (manual, error-prone):\ns1 = Student()\ns1.name = \"Aarav\"\n\n# With __init__ (automatic setup!):\nclass Student:\n    def __init__(self, name):\n        self.name = name  # saved on this object",
+    "output": "Object created -> __init__ runs automatically!",
+    "narration": "Hello! Let's understand today's topic in the simplest possible way. Imagine you buy a brand-new car. The moment you turn the key, the dashboard lights and speedometer turn on automatically — you don't press a separate button for each part! In Python, double-underscore init, called a constructor, works the exact same way. The moment you create a new object from a class, Python automatically runs init to set up its starting values!",
+    "startFrame": 0,
+    "durationFrames": 1042
+  },
+  {
+    "title": "Complete Working Example: Independent Objects & self",
+    "badge": "Full Code Walkthrough",
+    "explanation": "Look at how s1 and s2 stay completely separate:\n1. self always refers to the current object being created.\n2. s1 = Student(\"Aarav\", \"Python\") stores name inside s1.name.\n3. s2 = Student(\"Mohit\", \"Node.js\") stores name inside s2.name.\n4. Calling s1.introduce() prints Aarav's details, never Mohit's!",
+    "code": "class Student:\n    def __init__(self, name, course):\n        self.name = name\n        self.course = course\n\n    def introduce(self):\n        print(f\"Hi! I am {self.name}, learning {self.course}.\")\n\ns1 = Student(\"Aarav\", \"Python\")\ns2 = Student(\"Mohit\", \"Node.js\")\n\ns1.introduce()\ns2.introduce()",
+    "output": "Hi! I am Aarav, learning Python.\nHi! I am Mohit, learning Node.js.",
+    "narration": "Now let's read the complete code line by line. Inside class Student, we define init with self, name, and course. Remember, self is always at position zero — Python passes the object itself automatically. When we write s1 equals Student Aarav and Python, self dot name stores Aarav inside s1. When we create s2 with Mohit and Node.js, s2 gets its own separate memory. So s1 dot introduce prints Aarav, and s2 dot introduce prints Mohit!",
+    "startFrame": 1042,
+    "durationFrames": 1190
+  },
+  {
+    "title": "Splitting Code into Multiple Files (Modules)",
+    "badge": "Modules & Imports",
+    "explanation": "Putting 1,000 lines in one file gets messy fast!\n\nJust like keeping shirts in one drawer and socks in another, Python lets you put helper functions in operations.py and import them into main.py:\n• import operations -> use operations.greet()\n• from operations import greet -> use greet() directly\n• from data.operations import show -> import from a subfolder!",
+    "code": "# File 1: data/operations.py\ndef greet(user):\n    return f\"Welcome to ATM, {user}!\"\n\n# File 2: main.py\nimport time\nfrom data.operations import greet\n\nprint(greet(\"Aarav\"))\nprint(\"Time:\", time.strftime(\"%H:%M:%S\"))",
+    "output": "Welcome to ATM, Aarav!\nTime: 22:05:10",
+    "narration": "Now imagine putting one thousand lines of code inside a single file — finding bugs would become a nightmare! Just like organizing clothes in separate drawers, Python lets us split code into separate files called Modules. You can import built-in modules like time, or import your own helper function from a subfolder using from data dot operations import greet.",
+    "startFrame": 2232,
+    "durationFrames": 806
+  },
+  {
+    "title": "Common Beginner Mistake & ATM Setup Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nWriting name = name instead of self.name = name inside __init__. Without self., the variable disappears as soon as __init__ finishes!\n\nPractice Task:\nCreate the ATM mini-project folders: main.py, classes/ATMConfig.py, classes/UserConfig.py, data/accounts.json, and data/transactions.json.",
+    "code": "# WRONG: missing 'self.'\ndef __init__(self, name):\n    name = name  # disappears after __init__!\n\n# RIGHT: attach to self\ndef __init__(self, name):\n    self.name = name  # available everywhere in the class!",
+    "output": "Task: Build main.py + classes/ + data/accounts.json",
+    "narration": "Here is a classic beginner mistake to avoid: writing name equals name inside init without self dot. Without self dot, that variable vanishes the moment init finishes! Always write self dot name equals name. For your practice task, create the ATM project folder structure with main dot py, a classes folder, and data slash accounts dot json.",
+    "startFrame": 3038,
+    "durationFrames": 924
+  }
+]

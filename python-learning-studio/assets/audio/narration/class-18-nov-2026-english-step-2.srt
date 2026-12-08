@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:07,613
+If you want to leave an if-block empty while planning your code, write the pass keyword as a placeholder!
+
+2
+00:00:07,563 --> 00:00:11,326
+Leaving it blank raises an IndentationError.
+
+3
+00:00:11,326 --> 00:00:17,107
+Never confuse pass with continue — continue only works inside loops.
+

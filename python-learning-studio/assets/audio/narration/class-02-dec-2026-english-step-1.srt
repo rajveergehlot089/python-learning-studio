@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,136
+Now let's read the complete code line by line.
+
+2
+00:00:04,086 --> 00:00:10,414
+Inside class Student, we define init with self, name, and course.
+
+3
+00:00:10,414 --> 00:00:18,227
+Remember, self is always at position zero — Python passes the object itself automatically.
+
+4
+00:00:18,227 --> 00:00:26,156
+When we write s1 equals Student Aarav and Python, self dot name stores Aarav inside s1.
+
+5
+00:00:26,156 --> 00:00:33,279
+When we create s2 with Mohit and Node.js, s2 gets its own separate memory.
+
+6
+00:00:33,279 --> 00:00:39,659
+So s1 dot introduce prints Aarav, and s2 dot introduce prints Mohit!
+

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:03,078
+इस code को ध्यान से देखिए।
+
+2
+00:00:03,028 --> 00:00:15,489
+rent_book function जब book issue करता है, तो वह current time यानी time.time() और 7 दिन बाद का expiry time दोनों number में save करता है।
+
+3
+00:00:15,489 --> 00:00:27,783
+फिर जब student अपनी किताबें देखता है, तो filter_active_rentals function check करता है: क्या expires_at अभी के time से बड़ा है?
+
+4
+00:00:27,783 --> 00:00:35,025
+जो किताबें expire हो चुकी हैं, वे अपने आप filter होकर बाहर हो जाती हैं!
+

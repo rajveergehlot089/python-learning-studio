@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Why JSON Files? (Permanent Notebook Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Normal Python variables live in RAM — the moment you close the terminal, every bank account and balance is erased!\n\nWriting to a JSON file is like writing entries in a physical bank passbook: even if you close Python and come back tomorrow, all registered accounts and balances are still saved safely on disk.",
+    "code": "# Variables in RAM -> lost when program exits\nbalance = 5000\n\n# JSON File on Disk -> saved permanently!\n# data/accounts.json\n[\n  { \"account_number\": 1000000001, \"name\": \"Aarav\", \"balance\": 5000 }\n]",
+    "output": "Accounts survive even after restarting main.py!",
+    "narration": "Welcome! Imagine building an ATM app where a user registers, and the moment you close the terminal, all their money disappears! That happens because normal variables live only in temporary memory. A JSON file works like a real bank passbook on your hard drive — every account and balance you save stays there even after you restart Python.",
+    "startFrame": 0,
+    "durationFrames": 786
+  },
+  {
+    "title": "Safe JSON Load, Save & 4-Digit PIN Validation",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. load_data() tries opening accounts.json; if it doesn't exist yet, except FileNotFoundError safely returns an empty list [].\n2. generate_account_number() starts at 1000000001 or adds 1 to the last account.\n3. A while True loop keeps asking until len(pin) == 4 and pin.isdigit() are both True.",
+    "code": "import json\n\ndef load_data(path=\"data/accounts.json\"):\n    try:\n        with open(path, \"r\") as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef generate_account_number(data):\n    if len(data) == 0:\n        return 1000000001\n    return data[-1][\"account_number\"] + 1\n\ndef get_valid_pin():\n    while True:\n        pin = input(\"Enter 4-digit PIN: \").strip()\n        if len(pin) == 4 and pin.isdigit():\n            return pin\n        print(\"Invalid! PIN must be 4 digits.\")",
+    "output": "Account #1000000001 created with verified 4-digit PIN",
+    "narration": "Let's walk through the code step by step. First, load_data uses try and except FileNotFoundError so that on the very first run, when the file doesn't exist yet, it safely returns an empty list instead of crashing. Next, generate_account_number starts at 1000000001 for the first user, or adds 1 to the last account. Finally, the while True loop checks that the PIN has length 4 and contains only digits.",
+    "startFrame": 786,
+    "durationFrames": 1075
+  },
+  {
+    "title": "Active User Session & Saving Withdrawals to JSON",
+    "badge": "Login & Withdraw",
+    "explanation": "When login succeeds, we save the logged-in User object on self.user.\n\nInside withdraw(amount), we check two safety rules:\n1. amount > 0 (no negative withdrawals!)\n2. amount <= self.user.balance (cannot withdraw more than you have!)\nThen we subtract the amount and call save_changes() to update accounts.json.",
+    "code": "def withdraw(self, amount):\n    if amount <= 0:\n        print(\"Amount must be positive!\")\n        return\n    if amount > self.user.balance:\n        print(\"Insufficient balance!\")\n        return\n    self.user.balance -= amount\n    self.save_changes()\n    print(f\"Withdrawn {amount}. New balance: {self.user.balance}\")",
+    "output": "Withdrawn 500. New balance: 4500",
+    "narration": "Once login succeeds, we store the active user object in self dot user. Inside withdraw, we guard against two real-world bugs: first, the amount must be greater than zero; second, it cannot exceed the user's current balance. If both checks pass, we subtract the amount and call save_changes to write the updated balance back to accounts dot json.",
+    "startFrame": 1861,
+    "durationFrames": 837
+  },
+  {
+    "title": "Common Mistake & Transaction History Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nUpdating self.user.balance in memory without calling save_changes() — when the user logs in again, the old balance comes back!\n\nPractice Task:\nComplete deposit, change_pin, and check_balance, and add save_transaction(type, amount) to log every transaction in data/transactions.json.",
+    "code": "# Always persist after modifying self.user!\nself.user.balance += deposit_amount\nself.save_changes()\nself.save_transaction(\"deposit\", deposit_amount)",
+    "output": "Task: Complete deposit, change_pin & transactions.json log",
+    "narration": "Watch out for this mistake: updating self dot user dot balance in memory without calling save_changes! If you forget, the old balance returns on the next login. For your practice task, finish deposit, change_pin, and check_balance, and log every transaction to data slash transactions dot json.",
+    "startFrame": 2698,
+    "durationFrames": 779
+  }
+]

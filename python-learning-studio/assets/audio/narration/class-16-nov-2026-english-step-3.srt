@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:07,912
+Watch out for this JavaScript habit: writing '24' plus 6 raises a TypeError in Python!
+
+2
+00:00:07,862 --> 00:00:12,628
+Always convert with int() or str() first.
+
+3
+00:00:12,628 --> 00:00:22,953
+For your practice task, ask the user for their name and two subject marks, convert the marks to integers, and print the total and average.
+

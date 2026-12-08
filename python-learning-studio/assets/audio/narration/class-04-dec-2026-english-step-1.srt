@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:02,873
+Look closely at this code.
+
+2
+00:00:02,823 --> 00:00:13,474
+When rent_book issues a book, it saves both rented_at and expires_at as numeric Unix timestamps using time dot time.
+
+3
+00:00:13,474 --> 00:00:26,898
+Later, when the student views their books, filter_active_rentals checks whether expires_at is still greater than the current time, automatically dropping any expired rentals!
+

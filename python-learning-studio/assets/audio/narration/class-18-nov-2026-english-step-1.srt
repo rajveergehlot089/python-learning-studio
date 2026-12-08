@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:09,045
+Now look at nested if statements: first we check the email, and only if the email matches do we check the password inside.
+
+2
+00:00:08,995 --> 00:00:15,609
+Make sure saved_pass is a string '1234' so it matches input()!
+
+3
+00:00:15,609 --> 00:00:21,729
+Below that, we combine 'in' and 'not in' to validate a URL.
+

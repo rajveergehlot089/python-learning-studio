@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:01,636
+Hello!
+
+2
+00:00:01,586 --> 00:00:06,208
+Let's understand today's topic in the simplest possible way.
+
+3
+00:00:06,208 --> 00:00:09,229
+Imagine you buy a brand-new car.
+
+4
+00:00:09,229 --> 00:00:18,969
+The moment you turn the key, the dashboard lights and speedometer turn on automatically — you don't press a separate button for each part!
+
+5
+00:00:18,969 --> 00:00:26,143
+In Python, double-underscore init, called a constructor, works the exact same way.
+
+6
+00:00:26,143 --> 00:00:34,724
+The moment you create a new object from a class, Python automatically runs init to set up its starting values!
+

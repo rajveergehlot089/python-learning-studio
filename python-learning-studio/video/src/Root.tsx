@@ -2,6 +2,7 @@ import React from "react";
 import { Composition, Series } from "remotion";
 import { FPS, SCENES, TOTAL_FRAMES } from "./data";
 import { FoundationSceneLayout } from "./scenes/FoundationSceneLayout";
+import { BeginnerLessonLayout } from "./scenes/BeginnerLessonLayout";
 import { SceneLayout } from "./scenes/SceneLayout";
 import { VIDEO_CONFIG } from "./theme";
 import foundationClassesJson from "./foundation-classes.json";
@@ -37,8 +38,8 @@ const MasterclassHinglishSeries: React.FC = () => {
   );
 };
 
-const FOUNDATION_SCENES: MergedScene[] = foundationManifestJson.classes.map((timing) => {
-  const matched = foundationClassesJson.classes.find((c) => c.id === timing.id)!;
+const FOUNDATION_SCENES: MergedScene[] = foundationManifestJson.classes.map((timing: any) => {
+  const matched = foundationClassesJson.classes.find((c) => c.id === (timing.baseId ?? timing.id))!;
   return {
     ...timing,
     classRef: matched.classRef,
@@ -81,7 +82,13 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           key={fScene.id}
           id={fScene.id}
-          component={() => <FoundationSceneLayout scene={fScene} />}
+          component={() =>
+            fScene.stepsTiming && fScene.stepsTiming.length > 0 ? (
+              <BeginnerLessonLayout scene={fScene} totalScenes={FOUNDATION_SCENES.length} />
+            ) : (
+              <FoundationSceneLayout scene={fScene} />
+            )
+          }
           durationInFrames={fScene.durationFrames}
           fps={FPS}
           width={VIDEO_CONFIG.width}

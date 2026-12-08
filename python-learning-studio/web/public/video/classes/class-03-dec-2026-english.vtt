@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.792
+Welcome!
+
+00:00:01.742 --> 00:00:10.089
+Imagine building an ATM app where a user registers, and the moment you close the terminal, all their money disappears!
+
+00:00:10.089 --> 00:00:15.727
+That happens because normal variables live only in temporary memory.
+
+00:00:15.727 --> 00:00:26.169
+A JSON file works like a real bank passbook on your hard drive — every account and balance you save stays there even after you restart Python.
+
+00:00:26.284 --> 00:00:29.591
+Let's walk through the code step by step.
+
+00:00:29.541 --> 00:00:43.200
+First, load_data uses try and except FileNotFoundError so that on the very first run, when the file doesn't exist yet, it safely returns an empty list instead of crashing.
+
+00:00:43.200 --> 00:00:55.166
+Next, generate_account_number starts at 1000000001 for the first user, or adds 1 to the last account.
+
+00:00:55.166 --> 00:01:02.002
+Finally, the while True loop checks that the PIN has length 4 and contains only digits.
+
+00:01:02.116 --> 00:01:08.600
+Once login succeeds, we store the active user object in self dot user.
+
+00:01:08.550 --> 00:01:20.217
+Inside withdraw, we guard against two real-world bugs: first, the amount must be greater than zero; second, it cannot exceed the user's current balance.
+
+00:01:20.217 --> 00:01:29.917
+If both checks pass, we subtract the amount and call save_changes to write the updated balance back to accounts dot json.
+
+00:01:30.028 --> 00:01:38.361
+Watch out for this mistake: updating self dot user dot balance in memory without calling save_changes!
+
+00:01:38.311 --> 00:01:43.181
+If you forget, the old balance returns on the next login.
+
+00:01:43.181 --> 00:01:54.678
+For your practice task, finish deposit, change_pin, and check_balance, and log every transaction to data slash transactions dot json.

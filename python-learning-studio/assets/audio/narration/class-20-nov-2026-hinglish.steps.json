@@ -1,0 +1,42 @@
+[
+  {
+    "title": "3-Attempt ATM Lock & Nested Loops (Calendar Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Just like an ATM card locks after 3 wrong PINs, while...else runs 'Account disabled' if all 3 attempts finish without a successful 'break'.\n\nAnd Nested Loops work like a calendar: the outer loop moves row by row (weeks), and the inner loop prints each column (days) across that row!",
+    "code": "attempts = 3\nwhile attempts > 0:\n    pin = \"1234\"  # simulated input\n    if pin == \"1234\":\n        print(\"Login successfully!\")\n        break\n    attempts -= 1\nelse:\n    print(\"Account disabled!\")",
+    "output": "Login successfully!",
+    "narration": "नमस्ते दोस्तों! जैसे ATM में 3 बार गलत PIN डालने पर card lock हो जाता है, बिल्कुल वैसे ही while-else में 3 attempts खत्म होने पर else block 'Account disabled' print कर देता है। और Nested Loop एक calendar जैसा है: outer loop नई line यानी row संभालता है, और inner loop उस row के सारे stars यानी columns print करता है!",
+    "startFrame": 0,
+    "durationFrames": 825
+  },
+  {
+    "title": "Centered Pyramid & Hollow Square Patterns",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. Centered Pyramid: row r needs (rows - r) leading spaces and (2 * r - 1) stars.\n2. Hollow Square: print '*' only on the border (r in (1, 4) or c in (1, 4)), otherwise print a space ' '!\n3. end=' ' keeps stars on the same line; a bare print() jumps to the next row.",
+    "code": "for r in range(1, 5):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))\n\nprint(\"--- Hollow Square ---\")\nfor r in range(1, 5):\n    for c in range(1, 5):\n        print(\"*\" if r in (1, 4) or c in (1, 4) else \" \", end=\" \")\n    print()",
+    "output": "   *\n  ***\n *****\n*******\n--- Hollow Square ---\n* * * * \n*     * \n*     * \n* * * * ",
+    "narration": "अब दोनों patterns का formula देखिए। Pyramid में हर row में (4 - r) spaces और (2 * r - 1) stars print होते हैं। वहीं Hollow Square में हम सिर्फ पहली या आखिरी row और पहले या आखिरी column पर star print करते हैं, और बीच में खाली जगह! Inner loop में end=' ' लगाने से stars एक ही line में रहते हैं।",
+    "startFrame": 825,
+    "durationFrames": 811
+  },
+  {
+    "title": "Half Pyramid with Dependent Inner Loop",
+    "badge": "Row-Column Grid",
+    "explanation": "In a Half Pyramid, row 1 has 1 star, row 2 has 2 stars, and row r has r stars — so the inner loop runs range(1, r + 1).",
+    "code": "for r in range(1, 5):\n    for c in range(1, r + 1):\n        print(\"*\", end=\" \")\n    print()",
+    "output": "* \n* * \n* * * \n* * * * ",
+    "narration": "Half Pyramid में inner loop की limit outer loop के r पर निर्भर करती है, यानी पहली row में 1 star, दूसरी में 2, और चौथी में 4 stars!",
+    "startFrame": 1636,
+    "durationFrames": 336
+  },
+  {
+    "title": "Common Mistake & Inverted Pyramid Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nForgetting the bare print() after the inner column loop — all stars collapse onto a single horizontal line!\n\nPractice Task:\nPrint an inverted pyramid (7 stars down to 1 star) using a for loop.",
+    "code": "# Inverted pyramid preview\nfor r in range(4, 0, -1):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))",
+    "output": "*******\n *****\n  ***\n   *",
+    "narration": "सबसे common गलती: inner loop के बाद खाली print() लिखना भूल जाना, जिससे सारा pattern एक ही line में चिपक जाता है! और आज का task: range(4, 0, -1) से एक उल्टा pyramid print कीजिए!",
+    "startFrame": 1972,
+    "durationFrames": 564
+  }
+]

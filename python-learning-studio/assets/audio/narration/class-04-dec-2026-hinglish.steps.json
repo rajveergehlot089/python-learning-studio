@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Library Rental Expiry (Library Card Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Think of renting a book from a real library: you get a due date stamped on the card (say, 7 days from today).\n\nIf you check your rented books list after 8 days, that book's rental period has expired! In Python, we store exact timestamps using time.time() so the program can automatically remove expired books.",
+    "code": "# 1 day = 86,400 seconds\n# 7 days = 7 * 86400 seconds\nimport time\nnow = time.time()\nseven_days_later = now + (7 * 86400)",
+    "output": "Current timestamp + 7 days stored cleanly as numbers",
+    "narration": "नमस्ते दोस्तों! सोचिए आप library से 7 दिन के लिए एक किताब rent पर लाते हैं। अगर 8वें दिन system check करे, तो वह किताब अपने आप आपकी rented list से हट जानी चाहिए, है ना? आज हम यही automatic rental expiry logic एक Library Management System में बनाना सीखेंगे!",
+    "startFrame": 0,
+    "durationFrames": 732
+  },
+  {
+    "title": "Admin vs Student Roles & Expiry Filter Function",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. Admin Role: add, update, or remove books, and manage students.\n2. Student Role: register, login, borrow a book, and view active rentals.\n3. filter_active_rentals(rentals) checks each rental's expires_at timestamp against time.time() and keeps only non-expired books.",
+    "code": "import time\n\ndef rent_book(book_id, student_email, days=7):\n    now = time.time()\n    return {\n        \"book_id\": book_id,\n        \"student_email\": student_email,\n        \"rented_at\": now,\n        \"expires_at\": now + (days * 86400),\n    }\n\ndef filter_active_rentals(rentals):\n    now = time.time()\n    return [r for r in rentals if r[\"expires_at\"] > now]\n\nitems = [rent_book(\"BK-101\", \"aarav@mail.com\", 7)]\nprint(\"Active:\", len(filter_active_rentals(items)))",
+    "output": "Active: 1",
+    "narration": "इस code को ध्यान से देखिए। rent_book function जब book issue करता है, तो वह current time यानी time.time() और 7 दिन बाद का expiry time दोनों number में save करता है। फिर जब student अपनी किताबें देखता है, तो filter_active_rentals function check करता है: क्या expires_at अभी के time से बड़ा है? जो किताबें expire हो चुकी हैं, वे अपने आप filter होकर बाहर हो जाती हैं!",
+    "startFrame": 732,
+    "durationFrames": 1053
+  },
+  {
+    "title": "Verifying Expired vs Active Rentals",
+    "badge": "Testing Expiry",
+    "explanation": "Let's test with one expired book (expires_at in the past: now - 10) and one active book (expires_at in the future: now + 86400).\n\nfilter_active_rentals() returns only the active book, keeping your JSON file clean!",
+    "code": "import time\nnow = time.time()\nrentals = [\n    {\"book_id\": \"BK-100\", \"expires_at\": now - 10},     # expired\n    {\"book_id\": \"BK-101\", \"expires_at\": now + 86400},  # active\n]\nactive = [r for r in rentals if r[\"expires_at\"] > now]\nprint(active)",
+    "output": "[{'book_id': 'BK-101', 'expires_at': ...}]",
+    "narration": "यहाँ हमने एक छोटा test किया: BK-100 दस सेकंड पहले expire हो चुकी है, और BK-101 अभी active है। जैसे ही हमारा filter चलता है, output में सिर्फ BK-101 बचती है। यही clean list आप वापस JSON file में save कर सकते हैं!",
+    "startFrame": 1785,
+    "durationFrames": 727
+  },
+  {
+    "title": "Common Mistake & Library Project Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nStoring formatted strings like \"04-12-2026\" and comparing them — string comparison fails across months and years!\n\nPractice Task:\nBuild the complete Library Management System (Admin + Student flows + JSON persistence + automatic rental expiry).",
+    "code": "# WRONG: string comparison can fail!\n# \"05-01-2027\" > \"04-12-2026\" -> compares '05' vs '04' only!\n\n# RIGHT: always compare numeric time.time() timestamps\nif rental[\"expires_at\"] > time.time():\n    print(\"Still valid!\")",
+    "output": "Task: Build full Library Management System with JSON",
+    "narration": "एक बात हमेशा याद रखिए: expiry check करने के लिए कभी भी date को normal string में save करके compare मत कीजिए, वरना नया साल आते ही comparison गलत हो जाएगा! हमेशा time.time() के numbers compare करें। और आज का task: पूरा Library Management System JSON file handling के साथ बनाइए!",
+    "startFrame": 2512,
+    "durationFrames": 775
+  }
+]

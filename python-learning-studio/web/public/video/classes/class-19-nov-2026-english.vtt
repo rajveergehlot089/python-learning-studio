@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.636
+Hello!
+
+00:00:01.586 --> 00:00:08.591
+Use a for-loop with range() when you know the exact number of steps, like climbing 10 stairs.
+
+00:00:08.591 --> 00:00:16.352
+Use a while-loop when repeating as long as a condition stays True, like holding an umbrella while it rains.
+
+00:00:16.352 --> 00:00:23.930
+And remember: Python has no ++ operator, so always write c += 1.
+
+00:00:24.052 --> 00:00:28.114
+Python has a super clean feature called for-else!
+
+00:00:28.064 --> 00:00:34.822
+The else block after a loop runs ONLY if the loop finishes normally without hitting break.
+
+00:00:34.822 --> 00:00:45.499
+That makes prime number checking super easy: if any divisor divides evenly, print not prime and break; otherwise, else prints it is prime!
+
+00:00:45.604 --> 00:00:57.296
+break stops the entire loop immediately, while continue skips only the current turn and moves to the next item — here 3 is skipped and the loop stops at 6.
+
+00:00:57.364 --> 00:01:08.210
+Avoid this classic trap: never place continue before c += 1 inside a while loop, or the counter freezes in an infinite loop!
+
+00:01:08.160 --> 00:01:13.225
+For your task, print all prime numbers between 10 and 30.

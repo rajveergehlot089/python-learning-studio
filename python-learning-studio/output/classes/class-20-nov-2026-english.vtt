@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.636
+Hello!
+
+00:00:01.586 --> 00:00:12.458
+Just like an ATM locks your card after 3 wrong PIN tries, while-else prints 'Account disabled' if all 3 attempts finish without breaking.
+
+00:00:12.458 --> 00:00:21.638
+And nested loops work like a calendar: the outer loop moves row by row, while the inner loop prints columns across each row.
+
+00:00:21.748 --> 00:00:25.498
+Now look at the formulas for both patterns.
+
+00:00:25.448 --> 00:00:33.325
+In the centered pyramid, row r prints 4 minus r spaces followed by 2 times r minus 1 stars.
+
+00:00:33.325 --> 00:00:45.421
+In the hollow square, we print a star only on the first or last row or column, and a space everywhere inside, using end=' ' to stay on the same line.
+
+00:00:45.532 --> 00:00:57.784
+In a half pyramid, the inner loop depends directly on the outer row r, running from 1 up to r + 1 so row 1 gets 1 star, row 2 gets 2, and so on.
+
+00:00:57.844 --> 00:01:06.060
+Never forget the bare print() after the inner column loop, or your entire pattern will collapse onto a single line!
+
+00:01:06.010 --> 00:01:13.497
+For your practice task, print an inverted pyramid using range(4, 0, -1).

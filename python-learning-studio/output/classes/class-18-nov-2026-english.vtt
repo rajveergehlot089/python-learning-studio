@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.636
+Hello!
+
+00:00:01.586 --> 00:00:10.987
+Think of how you react at a traffic light: IF it is green, go; ELIF it is yellow, slow down; ELSE, stop!
+
+00:00:10.987 --> 00:00:19.047
+Python uses if, elif, and else with a colon and indentation to let your program make decisions just like that.
+
+00:00:19.156 --> 00:00:28.101
+Now look at nested if statements: first we check the email, and only if the email matches do we check the password inside.
+
+00:00:28.051 --> 00:00:34.665
+Make sure saved_pass is a string '1234' so it matches input()!
+
+00:00:34.665 --> 00:00:40.785
+Below that, we combine 'in' and 'not in' to validate a URL.
+
+00:00:40.900 --> 00:00:48.413
+If you want to leave an if-block empty while planning your code, write the pass keyword as a placeholder!
+
+00:00:48.363 --> 00:00:52.126
+Leaving it blank raises an IndentationError.
+
+00:00:52.126 --> 00:00:57.907
+Never confuse pass with continue — continue only works inside loops.
+
+00:00:58.012 --> 00:01:05.355
+Remember: integer 1234 equals string '1234' is always False!
+
+00:01:05.305 --> 00:01:15.097
+For your practice task, build a 5-subject marks percentage and grade calculator that validates marks between 0 and 100.

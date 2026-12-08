@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:03,850
+Welcome to your very first Python class!
+
+2
+00:00:03,800 --> 00:00:16,664
+Think of Python variables like labeled containers in your kitchen: one holds numbers like int or float, one holds text called a string, and one holds True or False booleans.
+
+3
+00:00:16,664 --> 00:00:25,675
+And unlike JavaScript's curly braces, Python uses clean leading spaces called indentation to group lines of code together.
+

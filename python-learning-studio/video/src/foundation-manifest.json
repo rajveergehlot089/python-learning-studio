@@ -1,422 +1,1907 @@
 {
-  "collectionTitle": "Module 13 Foundation Classes (16–20 Nov 2026)",
+  "courseTitle": "Module 13 Foundation Classes (16–20 Nov 2026)",
   "fps": 30,
+  "totalClasses": 16,
+  "totalDurationSec": 1573.04,
+  "totalFrames": 47777,
   "classes": [
     {
-      "id": "class-16-nov-2026",
+      "id": "class-16-nov-2026-hinglish",
+      "baseId": "class-16-nov-2026",
+      "lang": "hinglish",
       "number": 1,
       "title": "Python Setup, Data Types, Type Conversion & input()",
-      "audioFile": "audio/foundation/class-16-nov-2026.mp3",
-      "audioDurationSec": 110.832,
-      "durationFrames": 3361,
+      "audioFile": "audio/foundation/class-16-nov-2026-hinglish.mp3",
+      "audioDurationSec": 98.45,
+      "durationFrames": 2991,
       "startFrame": 0,
       "captions": [
         {
           "startMs": 100,
-          "endMs": 11625,
-          "text": "Namaste and welcome to Class 16-Nov-2026 — the very first Python session of WSB-215 Cohort-09!"
-        },
-        {
-          "startMs": 11575,
-          "endMs": 21145,
-          "text": "Today we discover why Python is used across Data Analytics, Data Science, AI model training, and Web Backends."
-        },
-        {
-          "startMs": 21145,
-          "endMs": 36263,
-          "text": "After installing Python with 'Add python.exe to PATH' and verifying 'python --version', we set up VS Code with the Python and Python Debugger extensions and create our first dot-py file."
-        },
-        {
-          "startMs": 36263,
-          "endMs": 42513,
-          "text": "Our first built-in function is print(), which displays output in the terminal."
-        },
-        {
-          "startMs": 42513,
-          "endMs": 54530,
-          "text": "Remember Python's golden rule of syntax: instead of curly braces, Python uses indentation to define blocks — stray leading spaces raise an IndentationError!"
-        },
-        {
-          "startMs": 54530,
-          "endMs": 70898,
-          "text": "Next we explore core data types: numbers (int and float), strings (defined with single, double, or triple quotes for multi-line text), and booleans (capitalized True as 1 and False as 0)."
-        },
-        {
-          "startMs": 70898,
-          "endMs": 80846,
-          "text": "Unlike JavaScript, adding a string and a number with plus raises a TypeError, though multiplying a string by an integer repeats it!"
-        },
-        {
-          "startMs": 80846,
-          "endMs": 88723,
-          "text": "Use type() to inspect any value, and use int(), str(), and bool() to convert types."
-        },
-        {
-          "startMs": 88723,
-          "endMs": 97798,
-          "text": "Remember that 0 and empty string '' are falsy, while any non-zero number or non-empty string converts to True."
-        },
-        {
-          "startMs": 97798,
-          "endMs": 110768,
-          "text": "Finally, input() lets us read user input — and because input() always returns a string, we wrap it in int(input()) to build a working two-number calculator!"
-        }
-      ]
-    },
-    {
-      "id": "class-17-nov-2026",
-      "number": 2,
-      "title": "Python Operators: Arithmetic, Relational, Logical & Membership",
-      "audioFile": "audio/foundation/class-17-nov-2026.mp3",
-      "audioDurationSec": 114.264,
-      "durationFrames": 3464,
-      "startFrame": 0,
-      "captions": [
-        {
-          "startMs": 100,
-          "endMs": 5128,
-          "text": "Welcome to Class 17-Nov-2026!"
-        },
-        {
-          "startMs": 5078,
-          "endMs": 10078,
-          "text": "Today we master all five operator families in Python."
-        },
-        {
-          "startMs": 10078,
-          "endMs": 34908,
-          "text": "First, Arithmetic operators: alongside plus, minus, multiply, and float division (/), Python gives us floor division (//) which rounds down to the nearest integer (so 20 // 3 is 6), modulus (%) for remainder, and double-star (**) for powers (so 2 ** 3 is 8)."
-        },
-        {
-          "startMs": 34908,
-          "endMs": 45729,
-          "text": "Second, Assignment operators like +=, -=, *=, and //= update a variable in place."
-        },
-        {
-          "startMs": 45729,
-          "endMs": 54869,
-          "text": "Third, Relational or Comparison operators: ==, !=, >, <, >=, and <=."
-        },
-        {
-          "startMs": 54869,
-          "endMs": 66119,
-          "text": "Watch out for a huge difference from JavaScript: in Python, 10 == '10' is False because Python checks both value and type!"
-        },
-        {
-          "startMs": 66119,
-          "endMs": 75299,
-          "text": "The only special case is True == 1 and False == 0, which are True."
-        },
-        {
-          "startMs": 75299,
-          "endMs": 90429,
-          "text": "And when comparing strings with < or >, Python compares character-by-character using ASCII values via ord() — so 'a' (97) is greater than 'Z' (90) — not by string length!"
-        },
-        {
-          "startMs": 90429,
-          "endMs": 102812,
-          "text": "Fourth, Logical operators use plain English words: 'and' requires all conditions True, 'or' requires at least one True, and 'not' flips True to False."
-        },
-        {
-          "startMs": 102812,
-          "endMs": 114205,
-          "text": "Fifth, Membership operators 'in' and 'not in' check if a substring or element exists (case-sensitively), just like .includes() in JavaScript!"
-        }
-      ]
-    },
-    {
-      "id": "class-18-nov-2026",
-      "number": 3,
-      "title": "Conditional Statements: if, elif, else, Nested if & pass",
-      "audioFile": "audio/foundation/class-18-nov-2026.mp3",
-      "audioDurationSec": 93.024,
-      "durationFrames": 2827,
-      "startFrame": 0,
-      "captions": [
-        {
-          "startMs": 100,
-          "endMs": 4958,
-          "text": "Welcome to Class 18-Nov-2026!"
-        },
-        {
-          "startMs": 4908,
-          "endMs": 9661,
-          "text": "Today we control program flow using Conditional Statements."
-        },
-        {
-          "startMs": 9661,
-          "endMs": 22578,
-          "text": "Instead of JavaScript's curly braces and 'else if', Python uses 'if', 'elif', and 'else' with a colon at the end of the condition line and consistent indentation below it."
-        },
-        {
-          "startMs": 22578,
-          "endMs": 35078,
-          "text": "When we check user login credentials, remember to keep the stored password as a string if you are comparing it directly with input(), because input() returns a string."
-        },
-        {
-          "startMs": 35078,
-          "endMs": 45651,
-          "text": "With if-elif-else chains, we can classify temperature into Hot (>= 45), Moderate (>= 25), or Cold."
-        },
-        {
-          "startMs": 45651,
-          "endMs": 57708,
-          "text": "We also use Nested if statements — placing an inner if/else check inside an outer if block — such as verifying email first and password second."
-        },
-        {
-          "startMs": 57708,
-          "endMs": 61588,
-          "text": "Need to leave an if block empty temporarily?"
-        },
-        {
-          "startMs": 61588,
-          "endMs": 63893,
-          "text": "Use the 'pass' keyword!"
-        },
-        {
-          "startMs": 63893,
-          "endMs": 73203,
-          "text": "Never confuse 'pass' with 'continue': 'pass' is an empty-block placeholder, while 'continue' only works inside loops."
-        },
-        {
-          "startMs": 73203,
-          "endMs": 92968,
-          "text": "Finally, we applied conditionals to four class exercises: a 5-subject marks percentage and grade calculator (validating 0 to 100), finding the greatest of three numbers, validating website URLs with 'in' and 'not in', and a CLI calculator!"
-        }
-      ]
-    },
-    {
-      "id": "class-19-nov-2026",
-      "number": 4,
-      "title": "Loops (for, range, while), break/continue & Prime Check",
-      "audioFile": "audio/foundation/class-19-nov-2026.mp3",
-      "audioDurationSec": 93.456,
-      "durationFrames": 2840,
-      "startFrame": 0,
-      "captions": [
-        {
-          "startMs": 100,
-          "endMs": 5115,
-          "text": "Welcome to Class 19-Nov-2026!"
-        },
-        {
-          "startMs": 5065,
-          "endMs": 10507,
-          "text": "Today we master repetition with Python's two loops: 'for' and 'while'."
-        },
-        {
-          "startMs": 10507,
-          "endMs": 21028,
-          "text": "Use a 'for' loop when you know how many times to repeat or are iterating over a sequence, powered by range(start, stop, step)."
-        },
-        {
-          "startMs": 21028,
-          "endMs": 36483,
-          "text": "Remember that range(10) starts at 0 and stops at 9 (one step before stop), and a negative step like range(5, 0, -1) counts backwards from 5 down to 1."
-        },
-        {
-          "startMs": 36483,
-          "endMs": 49283,
-          "text": "Use a 'while' loop when repeating as long as a condition stays True — and remember Python has no ++ operator, so always write count += 1!"
-        },
-        {
-          "startMs": 49283,
-          "endMs": 58463,
-          "text": "Using a while loop, we built a Factorial calculator by multiplying fact *= count from 1 up to num."
-        },
-        {
-          "startMs": 58463,
-          "endMs": 67187,
-          "text": "Next, we learned 'break' (stops the loop immediately) and 'continue' (skips the rest of the current iteration)."
-        },
-        {
-          "startMs": 67187,
-          "endMs": 78203,
-          "text": "Watch out for a classic while-loop trap: if you put 'continue' BEFORE count += 1, the counter never increments and your loop runs forever!"
-        },
-        {
-          "startMs": 78203,
-          "endMs": 93385,
-          "text": "Finally, Python lets you attach an 'else:' block to both for and while loops — that else block runs ONLY if the loop finishes normally without hitting break, which makes checking Prime Numbers super clean!"
-        }
-      ]
-    },
-    {
-      "id": "class-20-nov-2026",
-      "number": 5,
-      "title": "3-Attempt Login (while...else), Nested Loops & Star Patterns",
-      "audioFile": "audio/foundation/class-20-nov-2026.mp3",
-      "audioDurationSec": 90.744,
-      "durationFrames": 2758,
-      "startFrame": 0,
-      "captions": [
-        {
-          "startMs": 100,
-          "endMs": 4932,
-          "text": "Welcome to Class 20-Nov-2026!"
-        },
-        {
-          "startMs": 4882,
-          "endMs": 12304,
-          "text": "Today we combine while...else and nested loops to build real logic and visual star patterns."
-        },
-        {
-          "startMs": 12304,
-          "endMs": 21041,
-          "text": "First, our 3-Attempt Login System: we set attempts = 3 and loop 'while attempts > 0:'."
-        },
-        {
-          "startMs": 21041,
-          "endMs": 26523,
-          "text": "If the password matches, we print 'Login successfully' and break."
-        },
-        {
-          "startMs": 26523,
-          "endMs": 32994,
-          "text": "Otherwise, we subtract attempts -= 1 and show remaining attempts."
-        },
-        {
-          "startMs": 32994,
-          "endMs": 41588,
-          "text": "If all 3 attempts fail without a break, the loop's else block automatically runs and prints 'Account disabled'!"
-        },
-        {
-          "startMs": 41588,
-          "endMs": 50091,
-          "text": "Next, we explore Nested Loops — placing an inner loop (columns) inside an outer loop (rows)."
-        },
-        {
-          "startMs": 50091,
-          "endMs": 54921,
-          "text": "By default, print() moves to a new line every time."
-        },
-        {
-          "startMs": 54921,
-          "endMs": 64453,
-          "text": "Passing end=' ' keeps stars on the same row, and a bare print() at the end of the inner loop jumps to the next line."
-        },
-        {
-          "startMs": 64453,
-          "endMs": 90677,
-          "text": "Using this technique, we built five classic patterns: a Rectangle, a Half Pyramid where columns depend on the current row r, a Right-Aligned Triangle using a third loop for (rows - r) spaces, a Centered Pyramid using (2 * r - 1) stars per row, and a Hollow Square using 'if r in (1, 4) or c in (1, 4):'!"
-        }
-      ]
-    },
-    {
-      "id": "class-02-dec-2026",
-      "number": 6,
-      "title": "Constructors (__init__), Modules & ATM Project Setup",
-      "audioFile": "audio/foundation/class-02-dec-2026.mp3",
-      "audioDurationSec": 67.8,
-      "durationFrames": 2070,
-      "startFrame": 0,
-      "captions": [
-        {
-          "startMs": 100,
-          "endMs": 2116,
+          "endMs": 2137,
           "text": "नमस्ते दोस्तों!"
         },
         {
-          "startMs": 2066,
-          "endMs": 7436,
-          "text": "Class 2 December 2026 में आपका स्वागत है।"
+          "startMs": 2087,
+          "endMs": 6649,
+          "text": "Python की पहली class में आपका स्वागत है।"
         },
         {
-          "startMs": 7436,
-          "endMs": 13176,
-          "text": "आज हमने OOPs को एक असली ATM mini-project के लिए तैयार किया!"
+          "startMs": 6649,
+          "endMs": 19368,
+          "text": "सोचिए रसोई के अलग-अलग डिब्बों की तरह: एक में संख्या (int या float), एक में नाम या text (string), और एक में हाँ या ना (True/False) रखा जाता है!"
         },
         {
-          "startMs": 13176,
-          "endMs": 22257,
-          "text": "सबसे पहले ShoppingCart task solve करने के बाद हमने सीखा Constructor यानी double underscore init method!"
+          "startMs": 19368,
+          "endMs": 31507,
+          "text": "और JavaScript के curly braces की जगह Python में सिर्फ indentation यानी आगे की खाली जगह से पता चलता है कि कौन सी line किस block के अंदर है।"
         },
         {
-          "startMs": 22257,
-          "endMs": 40548,
-          "text": "सोचिए, जैसे ही आप नई गाड़ी खरीदते हैं और चाबी घुमाते ही dashboard अपने आप on हो जाता है, वैसे ही object बनते ही init method खुद चल जाता है और self.name जैसे attributes को पूरे object में set कर देता है।"
+          "startMs": 31660,
+          "endMs": 35308,
+          "text": "अब यह पूरा calculator code देखिए।"
         },
         {
-          "startMs": 40548,
-          "endMs": 49553,
-          "text": "इसमें self हमेशा position zero पर hidden रहता है ताकि s1 और s2 अपने-अपने data को अलग रखें।"
+          "startMs": 35258,
+          "endMs": 43145,
+          "text": "याद रखिए: input() function हमेशा string वापस देता है, चाहे user 12 ही क्यों न टाइप करे!"
         },
         {
-          "startMs": 49553,
-          "endMs": 67742,
-          "text": "इसके बाद हमने built-in modules जैसे time और random के साथ अपनी खुद की operations.py file को import करना और __pycache__ का concept समझा, और ATM project का folder structure तैयार किया!"
+          "startMs": 43145,
+          "endMs": 50477,
+          "text": "इसलिए जोड़ने से पहले हम int(input()) लिखकर उसे number में बदलते हैं।"
+        },
+        {
+          "startMs": 50477,
+          "endMs": 57088,
+          "text": "साथ ही bool(0) और खाली string False होते हैं, जबकि बाकी सब True!"
+        },
+        {
+          "startMs": 57244,
+          "endMs": 69526,
+          "text": "Python में strings के साथ दो मज़ेदार काम होते हैं: plus से दो strings जुड़ जाती हैं, और star यानी multiply से वही string बार-बार repeat हो जाती है!"
+        },
+        {
+          "startMs": 69476,
+          "endMs": 73999,
+          "text": "जैसे 'hi' * 3 लिखने पर 'hihihi' print होता है।"
+        },
+        {
+          "startMs": 74164,
+          "endMs": 84758,
+          "text": "JavaScript की आदत की वजह से अक्सर beginners '24' + 6 लिख देते हैं, जिससे Python में तुरंत TypeError आ जाता है!"
+        },
+        {
+          "startMs": 84708,
+          "endMs": 90133,
+          "text": "हमेशा int() या str() से type बराबर कीजिए।"
+        },
+        {
+          "startMs": 90133,
+          "endMs": 98406,
+          "text": "और आज का task: user का नाम और दो subjects के marks लेकर उनका total और average print कीजिए!"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Why Data Types & Indentation? (Lunchbox Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Think of variables like labeled kitchen containers: one holds numbers (int/float), one holds text (str), and one holds Yes/No switches (bool).\n\nAnd unlike JavaScript which uses { } curly braces, Python uses clean spaces (indentation) — like bullet points in a notebook — to show which lines belong inside a block!",
+          "code": "# Python data types\nitems = 5          # int (whole number)\nprice = 49.50      # float (decimal)\nshop = \"WsCube\"    # str (text)\nis_open = True     # bool (capital T / F)",
+          "output": "<class 'int'> <class 'float'> <class 'str'> <class 'bool'>",
+          "narration": "नमस्ते दोस्तों! Python की पहली class में आपका स्वागत है। सोचिए रसोई के अलग-अलग डिब्बों की तरह: एक में संख्या (int या float), एक में नाम या text (string), और एक में हाँ या ना (True/False) रखा जाता है! और JavaScript के curly braces की जगह Python में सिर्फ indentation यानी आगे की खाली जगह से पता चलता है कि कौन सी line किस block के अंदर है।",
+          "startFrame": 0,
+          "durationFrames": 947
+        },
+        {
+          "title": "Type Conversion & Building a Two-Number Calculator",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. input() ALWAYS gives you text (a string), even if the user types 12!\n2. Wrapping input() inside int(input(...)) converts \"12\" into the number 12.\n3. bool(0) and bool(\"\") are False, while any non-zero number or non-empty text is True.",
+          "code": "num1 = int(input(\"Enter first number: \"))\nnum2 = int(input(\"Enter second number: \"))\nprint(\"Sum:\", num1 + num2)\n\nprint(\"Types:\", type(\"24\"), type(24), type(True))\nprint(\"Falsy checks:\", bool(0), bool(\"\"), bool(-5))",
+          "output": "Sum: 20\nTypes: <class 'str'> <class 'int'> <class 'bool'>\nFalsy checks: False False True",
+          "narration": "अब यह पूरा calculator code देखिए। याद रखिए: input() function हमेशा string वापस देता है, चाहे user 12 ही क्यों न टाइप करे! इसलिए जोड़ने से पहले हम int(input()) लिखकर उसे number में बदलते हैं। साथ ही bool(0) और खाली string False होते हैं, जबकि बाकी सब True!",
+          "startFrame": 947,
+          "durationFrames": 768
+        },
+        {
+          "title": "Joining vs Repeating Strings in Python",
+          "badge": "String Tricks",
+          "explanation": "In Python:\n• \"hi\" + \" there\" joins two strings -> \"hi there\"\n• \"hi\" * 3 repeats the string 3 times -> \"hihihi\"\n• Triple quotes '''...''' let you write multi-line messages easily.",
+          "code": "greeting = \"hi\" + \" there\"\ncheer = \"hi\" * 3\nbanner = \"\"\"Welcome\nto Python!\"\"\"\nprint(greeting, \"|\", cheer)\nprint(banner)",
+          "output": "hi there | hihihi\nWelcome\nto Python!",
+          "narration": "Python में strings के साथ दो मज़ेदार काम होते हैं: plus से दो strings जुड़ जाती हैं, और star यानी multiply से वही string बार-बार repeat हो जाती है! जैसे 'hi' * 3 लिखने पर 'hihihi' print होता है।",
+          "startFrame": 1715,
+          "durationFrames": 508
+        },
+        {
+          "title": "Common Mistake: String + Number & Practice Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nWriting \"24\" + 6 works in JavaScript, but in Python it raises a TypeError! Always convert first: int(\"24\") + 6.\n\nPractice Task:\nWrite a Python script that takes a user's name and two marks, converts the marks to int, and prints their total and average.",
+          "code": "# WRONG: \"24\" + 6 -> TypeError!\n# RIGHT:\nprint(int(\"24\") + 6)\nprint(\"Score: \" + str(30))",
+          "output": "30\nScore: 30",
+          "narration": "JavaScript की आदत की वजह से अक्सर beginners '24' + 6 लिख देते हैं, जिससे Python में तुरंत TypeError आ जाता है! हमेशा int() या str() से type बराबर कीजिए। और आज का task: user का नाम और दो subjects के marks लेकर उनका total और average print कीजिए!",
+          "startFrame": 2223,
+          "durationFrames": 768
         }
       ]
     },
     {
-      "id": "class-03-dec-2026",
+      "id": "class-16-nov-2026-english",
+      "baseId": "class-16-nov-2026",
+      "lang": "english",
+      "number": 1,
+      "title": "Python Setup, Data Types, Type Conversion & input()",
+      "audioFile": "audio/foundation/class-16-nov-2026-english.mp3",
+      "audioDurationSec": 92.618,
+      "durationFrames": 2815,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 3850,
+          "text": "Welcome to your very first Python class!"
+        },
+        {
+          "startMs": 3800,
+          "endMs": 16664,
+          "text": "Think of Python variables like labeled containers in your kitchen: one holds numbers like int or float, one holds text called a string, and one holds True or False booleans."
+        },
+        {
+          "startMs": 16664,
+          "endMs": 25675,
+          "text": "And unlike JavaScript's curly braces, Python uses clean leading spaces called indentation to group lines of code together."
+        },
+        {
+          "startMs": 25780,
+          "endMs": 30454,
+          "text": "Now let's read this calculator example step by step."
+        },
+        {
+          "startMs": 30404,
+          "endMs": 37995,
+          "text": "Remember one golden rule: input() always returns a string, even when the user types 12!"
+        },
+        {
+          "startMs": 37995,
+          "endMs": 43776,
+          "text": "That's why we wrap it with int(input()) before adding the two numbers."
+        },
+        {
+          "startMs": 43776,
+          "endMs": 51537,
+          "text": "Also notice that bool(0) and an empty string are False, while any non-zero number is True."
+        },
+        {
+          "startMs": 51652,
+          "endMs": 61092,
+          "text": "Python gives you neat shortcuts with strings: plus joins two strings together, and multiplying a string by an integer repeats it!"
+        },
+        {
+          "startMs": 61042,
+          "endMs": 69661,
+          "text": "For example, 'hi' times 3 prints 'hihihi', and triple quotes let you write multi-line text cleanly."
+        },
+        {
+          "startMs": 69772,
+          "endMs": 77584,
+          "text": "Watch out for this JavaScript habit: writing '24' plus 6 raises a TypeError in Python!"
+        },
+        {
+          "startMs": 77534,
+          "endMs": 82300,
+          "text": "Always convert with int() or str() first."
+        },
+        {
+          "startMs": 82300,
+          "endMs": 92625,
+          "text": "For your practice task, ask the user for their name and two subject marks, convert the marks to integers, and print the total and average."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Why Data Types & Indentation? (Lunchbox Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Think of variables like labeled kitchen containers: one holds numbers (int/float), one holds text (str), and one holds Yes/No switches (bool).\n\nAnd unlike JavaScript which uses { } curly braces, Python uses clean spaces (indentation) — like bullet points in a notebook — to show which lines belong inside a block!",
+          "code": "# Python data types\nitems = 5          # int (whole number)\nprice = 49.50      # float (decimal)\nshop = \"WsCube\"    # str (text)\nis_open = True     # bool (capital T / F)",
+          "output": "<class 'int'> <class 'float'> <class 'str'> <class 'bool'>",
+          "narration": "Welcome to your very first Python class! Think of Python variables like labeled containers in your kitchen: one holds numbers like int or float, one holds text called a string, and one holds True or False booleans. And unlike JavaScript's curly braces, Python uses clean leading spaces called indentation to group lines of code together.",
+          "startFrame": 0,
+          "durationFrames": 770
+        },
+        {
+          "title": "Type Conversion & Building a Two-Number Calculator",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. input() ALWAYS gives you text (a string), even if the user types 12!\n2. Wrapping input() inside int(input(...)) converts \"12\" into the number 12.\n3. bool(0) and bool(\"\") are False, while any non-zero number or non-empty text is True.",
+          "code": "num1 = int(input(\"Enter first number: \"))\nnum2 = int(input(\"Enter second number: \"))\nprint(\"Sum:\", num1 + num2)\n\nprint(\"Types:\", type(\"24\"), type(24), type(True))\nprint(\"Falsy checks:\", bool(0), bool(\"\"), bool(-5))",
+          "output": "Sum: 20\nTypes: <class 'str'> <class 'int'> <class 'bool'>\nFalsy checks: False False True",
+          "narration": "Now let's read this calculator example step by step. Remember one golden rule: input() always returns a string, even when the user types 12! That's why we wrap it with int(input()) before adding the two numbers. Also notice that bool(0) and an empty string are False, while any non-zero number is True.",
+          "startFrame": 770,
+          "durationFrames": 776
+        },
+        {
+          "title": "Joining vs Repeating Strings in Python",
+          "badge": "String Tricks",
+          "explanation": "In Python:\n• \"hi\" + \" there\" joins two strings -> \"hi there\"\n• \"hi\" * 3 repeats the string 3 times -> \"hihihi\"\n• Triple quotes '''...''' let you write multi-line messages easily.",
+          "code": "greeting = \"hi\" + \" there\"\ncheer = \"hi\" * 3\nbanner = \"\"\"Welcome\nto Python!\"\"\"\nprint(greeting, \"|\", cheer)\nprint(banner)",
+          "output": "hi there | hihihi\nWelcome\nto Python!",
+          "narration": "Python gives you neat shortcuts with strings: plus joins two strings together, and multiplying a string by an integer repeats it! For example, 'hi' times 3 prints 'hihihi', and triple quotes let you write multi-line text cleanly.",
+          "startFrame": 1546,
+          "durationFrames": 544
+        },
+        {
+          "title": "Common Mistake: String + Number & Practice Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nWriting \"24\" + 6 works in JavaScript, but in Python it raises a TypeError! Always convert first: int(\"24\") + 6.\n\nPractice Task:\nWrite a Python script that takes a user's name and two marks, converts the marks to int, and prints their total and average.",
+          "code": "# WRONG: \"24\" + 6 -> TypeError!\n# RIGHT:\nprint(int(\"24\") + 6)\nprint(\"Score: \" + str(30))",
+          "output": "30\nScore: 30",
+          "narration": "Watch out for this JavaScript habit: writing '24' plus 6 raises a TypeError in Python! Always convert with int() or str() first. For your practice task, ask the user for their name and two subject marks, convert the marks to integers, and print the total and average.",
+          "startFrame": 2090,
+          "durationFrames": 725
+        }
+      ]
+    },
+    {
+      "id": "class-17-nov-2026-hinglish",
+      "baseId": "class-17-nov-2026",
+      "lang": "hinglish",
+      "number": 2,
+      "title": "Python Operators: Arithmetic, Relational, Logical & Membership",
+      "audioFile": "audio/foundation/class-17-nov-2026-hinglish.mp3",
+      "audioDurationSec": 94.37,
+      "durationFrames": 2868,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2137,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2087,
+          "endMs": 8182,
+          "text": "सोचिए आपके पास 20 pizza slices हैं और 3 दोस्त हैं।"
+        },
+        {
+          "startMs": 8182,
+          "endMs": 20953,
+          "text": "20 // 3 बताता है कि हर दोस्त को पूरे 6 slices मिलेंगे (इसे Floor Division कहते हैं), और 20 % 3 बताता है कि डब्बे में 2 slices बच जाएंगे!"
+        },
+        {
+          "startMs": 20953,
+          "endMs": 26945,
+          "text": "और double star (**) power निकालने के काम आता है, जैसे 2 ** 3 = 8।"
+        },
+        {
+          "startMs": 27100,
+          "endMs": 31251,
+          "text": "अब relational और logical operators देखिए।"
+        },
+        {
+          "startMs": 31201,
+          "endMs": 40569,
+          "text": "Python में 10 बराबर string '10' हमेशा False होता है क्योंकि Python value के साथ type भी check करता है!"
+        },
+        {
+          "startMs": 40569,
+          "endMs": 46780,
+          "text": "Logic के लिए हम सीधे English शब्द and, or, और not लिखते हैं।"
+        },
+        {
+          "startMs": 46780,
+          "endMs": 57038,
+          "text": "और 'in' operator check करता है कि कोई अक्षर या शब्द string के अंदर है या नहीं — याद रखिए यह case-sensitive होता है!"
+        },
+        {
+          "startMs": 57196,
+          "endMs": 69349,
+          "text": "एक मज़ेदार बात: जब Python दो strings को compare करता है, तो वह उनकी लंबाई नहीं, बल्कि उनके ASCII number (ord()) देखता है!"
+        },
+        {
+          "startMs": 69299,
+          "endMs": 77005,
+          "text": "Small 'a' का code 97 है और capital 'Z' का 90, इसलिए 'a' > 'Z' True आता है।"
+        },
+        {
+          "startMs": 77164,
+          "endMs": 85979,
+          "text": "याद रखिए: Python में '10' == 10 कभी True नहीं होता, पहले int() से convert करना पड़ता है।"
+        },
+        {
+          "startMs": 85929,
+          "endMs": 94332,
+          "text": "और आज का task: user से उम्र और license पूछकर 'and' operator से driving eligibility print कीजिए!"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Floor Division // vs Normal Division / (Pizza Slices)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Suppose 20 pizza slices are shared among 3 friends:\n• 20 / 3 = 6.666... (exact decimal)\n• 20 // 3 = 6 (whole slices each friend gets — Floor Division!)\n• 20 % 3 = 2 (slices left over in the box — Modulus!)\n• 2 ** 3 = 8 (2 multiplied 3 times — Power!)",
+          "code": "slices = 20\nfriends = 3\nprint(\"Exact:\", slices / friends)\nprint(\"Each gets (//):\", slices // friends)\nprint(\"Leftover (%):\", slices % friends)\nprint(\"Power (**):\", 2 ** 3)",
+          "output": "Exact: 6.666666666666667\nEach gets (//): 6\nLeftover (%): 2\nPower (**): 8",
+          "narration": "नमस्ते दोस्तों! सोचिए आपके पास 20 pizza slices हैं और 3 दोस्त हैं। 20 // 3 बताता है कि हर दोस्त को पूरे 6 slices मिलेंगे (इसे Floor Division कहते हैं), और 20 % 3 बताता है कि डब्बे में 2 slices बच जाएंगे! और double star (**) power निकालने के काम आता है, जैसे 2 ** 3 = 8।",
+          "startFrame": 0,
+          "durationFrames": 810
+        },
+        {
+          "title": "Comparisons, Logical (and/or/not) & Membership (in)",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Python == checks BOTH value and type: 10 == \"10\" is False!\n2. Logical operators use plain English: and, or, not.\n3. Membership operator 'in' checks if a letter/word exists inside text (case-sensitive!).",
+          "code": "print(\"10 == '10':\", 10 == \"10\")\nprint(\"True == 1:\", True == 1)\n\nage, voter_id = 18, False\nprint(\"Can vote (and):\", age >= 18 and voter_id)\nprint(\"Check (or):\", age >= 18 or voter_id)\nprint(\"Has 'e':\", \"e\" in \"Hello\", \"| Has 'O':\", \"O\" in \"Hello\")",
+          "output": "10 == '10': False\nTrue == 1: True\nCan vote (and): False\nCheck (or): True\nHas 'e': True | Has 'O': False",
+          "narration": "अब relational और logical operators देखिए। Python में 10 बराबर string '10' हमेशा False होता है क्योंकि Python value के साथ type भी check करता है! Logic के लिए हम सीधे English शब्द and, or, और not लिखते हैं। और 'in' operator check करता है कि कोई अक्षर या शब्द string के अंदर है या नहीं — याद रखिए यह case-sensitive होता है!",
+          "startFrame": 810,
+          "durationFrames": 903
+        },
+        {
+          "title": "How Python Compares Two Strings (< and >)",
+          "badge": "ASCII Comparison",
+          "explanation": "When comparing \"a\" > \"Z\", Python does NOT check length — it checks each character's ASCII code using ord()!\n\n'a' has ASCII 97, while uppercase 'Z' has ASCII 90, so \"a\" > \"Z\" is True.",
+          "code": "print(\"ord('a'):\", ord(\"a\"), \"ord('Z'):\", ord(\"Z\"))\nprint(\"'a' > 'Z':\", \"a\" > \"Z\")",
+          "output": "ord('a'): 97 ord('Z'): 90\n'a' > 'Z': True",
+          "narration": "एक मज़ेदार बात: जब Python दो strings को compare करता है, तो वह उनकी लंबाई नहीं, बल्कि उनके ASCII number (ord()) देखता है! Small 'a' का code 97 है और capital 'Z' का 90, इसलिए 'a' > 'Z' True आता है।",
+          "startFrame": 1713,
+          "durationFrames": 599
+        },
+        {
+          "title": "Common Mistake & Eligibility Checker Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nExpecting '10' == 10 to be True like JavaScript, or forgetting 'in' is case-sensitive.\n\nPractice Task:\nAsk the user for age and has_license ('yes'/'no'), and print whether they can drive using 'and' and '=='.",
+          "code": "# WRONG: expecting '10' == 10 to be True\n# RIGHT: convert first\nprint(int(\"10\") == 10)  # True",
+          "output": "True",
+          "narration": "याद रखिए: Python में '10' == 10 कभी True नहीं होता, पहले int() से convert करना पड़ता है। और आज का task: user से उम्र और license पूछकर 'and' operator से driving eligibility print कीजिए!",
+          "startFrame": 2312,
+          "durationFrames": 556
+        }
+      ]
+    },
+    {
+      "id": "class-17-nov-2026-english",
+      "baseId": "class-17-nov-2026",
+      "lang": "english",
+      "number": 2,
+      "title": "Python Operators: Arithmetic, Relational, Logical & Membership",
+      "audioFile": "audio/foundation/class-17-nov-2026-english.mp3",
+      "audioDurationSec": 87.986,
+      "durationFrames": 2675,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 1636,
+          "text": "Hello!"
+        },
+        {
+          "startMs": 1586,
+          "endMs": 7029,
+          "text": "Imagine sharing 20 pizza slices equally among 3 friends."
+        },
+        {
+          "startMs": 7029,
+          "endMs": 13396,
+          "text": "20 double-slash 3 gives 6 whole slices per friend — that is floor division!"
+        },
+        {
+          "startMs": 13396,
+          "endMs": 18813,
+          "text": "20 percent 3 gives the 2 leftover slices — that is modulus!"
+        },
+        {
+          "startMs": 18813,
+          "endMs": 24464,
+          "text": "And double-star computes powers, like 2 to the power 3 equals 8."
+        },
+        {
+          "startMs": 24580,
+          "endMs": 29241,
+          "text": "Now let's look at comparison and logical operators."
+        },
+        {
+          "startMs": 29191,
+          "endMs": 36405,
+          "text": "In Python, 10 equals string '10' is False because Python checks both value and type."
+        },
+        {
+          "startMs": 36405,
+          "endMs": 42785,
+          "text": "For logic, Python uses plain English words: and, or, and not."
+        },
+        {
+          "startMs": 42785,
+          "endMs": 50428,
+          "text": "And the 'in' operator checks if a character or word exists inside a string — case-sensitively!"
+        },
+        {
+          "startMs": 50548,
+          "endMs": 62357,
+          "text": "Here is an important detail: when Python compares two strings with greater-than or less-than, it compares their ASCII codes using ord(), not their length."
+        },
+        {
+          "startMs": 62307,
+          "endMs": 71044,
+          "text": "Lowercase 'a' is 97 and uppercase 'Z' is 90, so 'a' greater than 'Z' is True!"
+        },
+        {
+          "startMs": 71164,
+          "endMs": 79471,
+          "text": "Remember: '10' == 10 is never True in Python — convert the string to int first."
+        },
+        {
+          "startMs": 79421,
+          "endMs": 88002,
+          "text": "For your practice task, ask for age and license status and check driving eligibility using the 'and' operator."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Floor Division // vs Normal Division / (Pizza Slices)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Suppose 20 pizza slices are shared among 3 friends:\n• 20 / 3 = 6.666... (exact decimal)\n• 20 // 3 = 6 (whole slices each friend gets — Floor Division!)\n• 20 % 3 = 2 (slices left over in the box — Modulus!)\n• 2 ** 3 = 8 (2 multiplied 3 times — Power!)",
+          "code": "slices = 20\nfriends = 3\nprint(\"Exact:\", slices / friends)\nprint(\"Each gets (//):\", slices // friends)\nprint(\"Leftover (%):\", slices % friends)\nprint(\"Power (**):\", 2 ** 3)",
+          "output": "Exact: 6.666666666666667\nEach gets (//): 6\nLeftover (%): 2\nPower (**): 8",
+          "narration": "Hello! Imagine sharing 20 pizza slices equally among 3 friends. 20 double-slash 3 gives 6 whole slices per friend — that is floor division! 20 percent 3 gives the 2 leftover slices — that is modulus! And double-star computes powers, like 2 to the power 3 equals 8.",
+          "startFrame": 0,
+          "durationFrames": 734
+        },
+        {
+          "title": "Comparisons, Logical (and/or/not) & Membership (in)",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Python == checks BOTH value and type: 10 == \"10\" is False!\n2. Logical operators use plain English: and, or, not.\n3. Membership operator 'in' checks if a letter/word exists inside text (case-sensitive!).",
+          "code": "print(\"10 == '10':\", 10 == \"10\")\nprint(\"True == 1:\", True == 1)\n\nage, voter_id = 18, False\nprint(\"Can vote (and):\", age >= 18 and voter_id)\nprint(\"Check (or):\", age >= 18 or voter_id)\nprint(\"Has 'e':\", \"e\" in \"Hello\", \"| Has 'O':\", \"O\" in \"Hello\")",
+          "output": "10 == '10': False\nTrue == 1: True\nCan vote (and): False\nCheck (or): True\nHas 'e': True | Has 'O': False",
+          "narration": "Now let's look at comparison and logical operators. In Python, 10 equals string '10' is False because Python checks both value and type. For logic, Python uses plain English words: and, or, and not. And the 'in' operator checks if a character or word exists inside a string — case-sensitively!",
+          "startFrame": 734,
+          "durationFrames": 779
+        },
+        {
+          "title": "How Python Compares Two Strings (< and >)",
+          "badge": "ASCII Comparison",
+          "explanation": "When comparing \"a\" > \"Z\", Python does NOT check length — it checks each character's ASCII code using ord()!\n\n'a' has ASCII 97, while uppercase 'Z' has ASCII 90, so \"a\" > \"Z\" is True.",
+          "code": "print(\"ord('a'):\", ord(\"a\"), \"ord('Z'):\", ord(\"Z\"))\nprint(\"'a' > 'Z':\", \"a\" > \"Z\")",
+          "output": "ord('a'): 97 ord('Z'): 90\n'a' > 'Z': True",
+          "narration": "Here is an important detail: when Python compares two strings with greater-than or less-than, it compares their ASCII codes using ord(), not their length. Lowercase 'a' is 97 and uppercase 'Z' is 90, so 'a' greater than 'Z' is True!",
+          "startFrame": 1513,
+          "durationFrames": 618
+        },
+        {
+          "title": "Common Mistake & Eligibility Checker Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nExpecting '10' == 10 to be True like JavaScript, or forgetting 'in' is case-sensitive.\n\nPractice Task:\nAsk the user for age and has_license ('yes'/'no'), and print whether they can drive using 'and' and '=='.",
+          "code": "# WRONG: expecting '10' == 10 to be True\n# RIGHT: convert first\nprint(int(\"10\") == 10)  # True",
+          "output": "True",
+          "narration": "Remember: '10' == 10 is never True in Python — convert the string to int first. For your practice task, ask for age and license status and check driving eligibility using the 'and' operator.",
+          "startFrame": 2131,
+          "durationFrames": 544
+        }
+      ]
+    },
+    {
+      "id": "class-18-nov-2026-hinglish",
+      "baseId": "class-18-nov-2026",
+      "lang": "hinglish",
+      "number": 3,
+      "title": "Conditional Statements: if, elif, else, Nested if & pass",
+      "audioFile": "audio/foundation/class-18-nov-2026-hinglish.mp3",
+      "audioDurationSec": 86.666,
+      "durationFrames": 2637,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2137,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2087,
+          "endMs": 15322,
+          "text": "सोचिए traffic light देखकर आप कैसे फैसला लेते हैं: अगर (if) हरी बत्ती है तो चलो, वरना अगर (elif) पीली है तो धीमे हो जाओ, और नहीं तो (else) रुक जाओ!"
+        },
+        {
+          "startMs": 15322,
+          "endMs": 22667,
+          "text": "Python में बिल्कुल इसी तरह if, elif, और else से program अपना रास्ता चुनता है।"
+        },
+        {
+          "startMs": 22828,
+          "endMs": 33409,
+          "text": "अब nested if देखिए: पहले हम email check करते हैं, और email सही होने पर ही उसके अंदर जाकर password check करते हैं।"
+        },
+        {
+          "startMs": 33359,
+          "endMs": 42676,
+          "text": "ध्यान रखिए, saved_pass को string '1234' रखिए ताकि input() से match हो सके!"
+        },
+        {
+          "startMs": 42676,
+          "endMs": 48410,
+          "text": "नीचे हमने 'in' और 'not in' से एक URL भी validate किया है।"
+        },
+        {
+          "startMs": 48580,
+          "endMs": 55153,
+          "text": "अगर आप कोई if block अभी खाली छोड़ना चाहते हैं, तो सिर्फ pass लिख दीजिए!"
+        },
+        {
+          "startMs": 55103,
+          "endMs": 60477,
+          "text": "बिना pass के खाली छोड़ने पर Python IndentationError दे देगा।"
+        },
+        {
+          "startMs": 60477,
+          "endMs": 68144,
+          "text": "याद रखिए, pass खाली जगह भरने के लिए है, जबकि continue सिर्फ loops में चलता है।"
+        },
+        {
+          "startMs": 68308,
+          "endMs": 76479,
+          "text": "ध्यान रखिए: 1234 == '1234' हमेशा False होता है!"
+        },
+        {
+          "startMs": 76429,
+          "endMs": 86635,
+          "text": "और आज का task: 5 subjects के marks (0 से 100 validate करते हुए) लेकर percentage और grade calculate कीजिए!"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Decision Making (Traffic Light Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Every day you make decisions: IF light is green -> go; ELIF light is yellow -> slow down; ELSE -> stop!\n\nIn Python, we write if, elif (short for else-if), and else, ending each condition line with a colon (:) and indenting the code underneath.",
+          "code": "light = \"yellow\"\nif light == \"green\":\n    print(\"Go\")\nelif light == \"yellow\":\n    print(\"Slow down\")\nelse:\n    print(\"Stop\")",
+          "output": "Slow down",
+          "narration": "नमस्ते दोस्तों! सोचिए traffic light देखकर आप कैसे फैसला लेते हैं: अगर (if) हरी बत्ती है तो चलो, वरना अगर (elif) पीली है तो धीमे हो जाओ, और नहीं तो (else) रुक जाओ! Python में बिल्कुल इसी तरह if, elif, और else से program अपना रास्ता चुनता है।",
+          "startFrame": 0,
+          "durationFrames": 682
+        },
+        {
+          "title": "Nested Login Check & URL Validation",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Nested if: check email first; ONLY if email matches, check password inside.\n2. Keep stored password as a string \"1234\" so it matches input()!\n3. Combine 'in' and 'not in' to validate a website URL cleanly.",
+          "code": "saved_email, saved_pass = \"user@mail.com\", \"1234\"\nemail, pwd = \"user@mail.com\", \"1234\"\n\nif email == saved_email:\n    if pwd == saved_pass:\n        print(\"Login successful!\")\n    else:\n        print(\"Wrong password\")\nelse:\n    print(\"Email not found\")\n\nurl = \"https://wscubetech.com\"\nprint(\"Valid URL:\", \"http\" in url and \".com\" in url and \" \" not in url)",
+          "output": "Login successful!\nValid URL: True",
+          "narration": "अब nested if देखिए: पहले हम email check करते हैं, और email सही होने पर ही उसके अंदर जाकर password check करते हैं। ध्यान रखिए, saved_pass को string '1234' रखिए ताकि input() से match हो सके! नीचे हमने 'in' और 'not in' से एक URL भी validate किया है।",
+          "startFrame": 682,
+          "durationFrames": 773
+        },
+        {
+          "title": "Leaving an Empty Block with pass",
+          "badge": "The pass Keyword",
+          "explanation": "Sometimes you write an 'if' condition now and plan to fill in the code later.\n\nLeaving an indented block completely empty causes an IndentationError — so write 'pass' as a safe placeholder! (Never use 'continue' outside loops.)",
+          "code": "score = 95\nif score >= 90:\n    pass  # TODO: award scholarship badge later\nprint(\"Checked score!\")",
+          "output": "Checked score!",
+          "narration": "अगर आप कोई if block अभी खाली छोड़ना चाहते हैं, तो सिर्फ pass लिख दीजिए! बिना pass के खाली छोड़ने पर Python IndentationError दे देगा। याद रखिए, pass खाली जगह भरने के लिए है, जबकि continue सिर्फ loops में चलता है।",
+          "startFrame": 1455,
+          "durationFrames": 592
+        },
+        {
+          "title": "Common Mistake & Grade Calculator Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nComparing stored integer 1234 with input() string \"1234\" — Python says False!\n\nPractice Task:\nBuild a 5-subject marks percentage & grade calculator (validating each mark is between 0 and 100).",
+          "code": "# WRONG: 1234 == \"1234\" -> False!\n# RIGHT: compare strings or convert input with int()\nprint(\"1234\" == \"1234\")",
+          "output": "True",
+          "narration": "ध्यान रखिए: 1234 == '1234' हमेशा False होता है! और आज का task: 5 subjects के marks (0 से 100 validate करते हुए) लेकर percentage और grade calculate कीजिए!",
+          "startFrame": 2047,
+          "durationFrames": 590
+        }
+      ]
+    },
+    {
+      "id": "class-18-nov-2026-english",
+      "baseId": "class-18-nov-2026",
+      "lang": "english",
+      "number": 3,
+      "title": "Conditional Statements: if, elif, else, Nested if & pass",
+      "audioFile": "audio/foundation/class-18-nov-2026-english.mp3",
+      "audioDurationSec": 75.098,
+      "durationFrames": 2289,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 1636,
+          "text": "Hello!"
+        },
+        {
+          "startMs": 1586,
+          "endMs": 10987,
+          "text": "Think of how you react at a traffic light: IF it is green, go; ELIF it is yellow, slow down; ELSE, stop!"
+        },
+        {
+          "startMs": 10987,
+          "endMs": 19047,
+          "text": "Python uses if, elif, and else with a colon and indentation to let your program make decisions just like that."
+        },
+        {
+          "startMs": 19156,
+          "endMs": 28101,
+          "text": "Now look at nested if statements: first we check the email, and only if the email matches do we check the password inside."
+        },
+        {
+          "startMs": 28051,
+          "endMs": 34665,
+          "text": "Make sure saved_pass is a string '1234' so it matches input()!"
+        },
+        {
+          "startMs": 34665,
+          "endMs": 40785,
+          "text": "Below that, we combine 'in' and 'not in' to validate a URL."
+        },
+        {
+          "startMs": 40900,
+          "endMs": 48413,
+          "text": "If you want to leave an if-block empty while planning your code, write the pass keyword as a placeholder!"
+        },
+        {
+          "startMs": 48363,
+          "endMs": 52126,
+          "text": "Leaving it blank raises an IndentationError."
+        },
+        {
+          "startMs": 52126,
+          "endMs": 57907,
+          "text": "Never confuse pass with continue — continue only works inside loops."
+        },
+        {
+          "startMs": 58012,
+          "endMs": 65355,
+          "text": "Remember: integer 1234 equals string '1234' is always False!"
+        },
+        {
+          "startMs": 65305,
+          "endMs": 75097,
+          "text": "For your practice task, build a 5-subject marks percentage and grade calculator that validates marks between 0 and 100."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Decision Making (Traffic Light Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Every day you make decisions: IF light is green -> go; ELIF light is yellow -> slow down; ELSE -> stop!\n\nIn Python, we write if, elif (short for else-if), and else, ending each condition line with a colon (:) and indenting the code underneath.",
+          "code": "light = \"yellow\"\nif light == \"green\":\n    print(\"Go\")\nelif light == \"yellow\":\n    print(\"Slow down\")\nelse:\n    print(\"Stop\")",
+          "output": "Slow down",
+          "narration": "Hello! Think of how you react at a traffic light: IF it is green, go; ELIF it is yellow, slow down; ELSE, stop! Python uses if, elif, and else with a colon and indentation to let your program make decisions just like that.",
+          "startFrame": 0,
+          "durationFrames": 572
+        },
+        {
+          "title": "Nested Login Check & URL Validation",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Nested if: check email first; ONLY if email matches, check password inside.\n2. Keep stored password as a string \"1234\" so it matches input()!\n3. Combine 'in' and 'not in' to validate a website URL cleanly.",
+          "code": "saved_email, saved_pass = \"user@mail.com\", \"1234\"\nemail, pwd = \"user@mail.com\", \"1234\"\n\nif email == saved_email:\n    if pwd == saved_pass:\n        print(\"Login successful!\")\n    else:\n        print(\"Wrong password\")\nelse:\n    print(\"Email not found\")\n\nurl = \"https://wscubetech.com\"\nprint(\"Valid URL:\", \"http\" in url and \".com\" in url and \" \" not in url)",
+          "output": "Login successful!\nValid URL: True",
+          "narration": "Now look at nested if statements: first we check the email, and only if the email matches do we check the password inside. Make sure saved_pass is a string '1234' so it matches input()! Below that, we combine 'in' and 'not in' to validate a URL.",
+          "startFrame": 572,
+          "durationFrames": 652
+        },
+        {
+          "title": "Leaving an Empty Block with pass",
+          "badge": "The pass Keyword",
+          "explanation": "Sometimes you write an 'if' condition now and plan to fill in the code later.\n\nLeaving an indented block completely empty causes an IndentationError — so write 'pass' as a safe placeholder! (Never use 'continue' outside loops.)",
+          "code": "score = 95\nif score >= 90:\n    pass  # TODO: award scholarship badge later\nprint(\"Checked score!\")",
+          "output": "Checked score!",
+          "narration": "If you want to leave an if-block empty while planning your code, write the pass keyword as a placeholder! Leaving it blank raises an IndentationError. Never confuse pass with continue — continue only works inside loops.",
+          "startFrame": 1224,
+          "durationFrames": 513
+        },
+        {
+          "title": "Common Mistake & Grade Calculator Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nComparing stored integer 1234 with input() string \"1234\" — Python says False!\n\nPractice Task:\nBuild a 5-subject marks percentage & grade calculator (validating each mark is between 0 and 100).",
+          "code": "# WRONG: 1234 == \"1234\" -> False!\n# RIGHT: compare strings or convert input with int()\nprint(\"1234\" == \"1234\")",
+          "output": "True",
+          "narration": "Remember: integer 1234 equals string '1234' is always False! For your practice task, build a 5-subject marks percentage and grade calculator that validates marks between 0 and 100.",
+          "startFrame": 1737,
+          "durationFrames": 552
+        }
+      ]
+    },
+    {
+      "id": "class-19-nov-2026-hinglish",
+      "baseId": "class-19-nov-2026",
+      "lang": "hinglish",
+      "number": 4,
+      "title": "Loops (for, range, while), break/continue & Prime Check",
+      "audioFile": "audio/foundation/class-19-nov-2026-hinglish.mp3",
+      "audioDurationSec": 79.082,
+      "durationFrames": 2409,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2137,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2087,
+          "endMs": 10811,
+          "text": "जब आपको पता हो कि काम कितनी बार करना है, जैसे 10 सीढ़ियाँ चढ़ना, तो for loop और range() लगाइए।"
+        },
+        {
+          "startMs": 10811,
+          "endMs": 18492,
+          "text": "और जब किसी condition तक रुकना हो, जैसे बारिश बंद होने तक छाता पकड़े रहना, तो while loop!"
+        },
+        {
+          "startMs": 18492,
+          "endMs": 25257,
+          "text": "याद रखिए Python में ++ नहीं होता, हमेशा c += 1 लिखते हैं।"
+        },
+        {
+          "startMs": 25420,
+          "endMs": 29364,
+          "text": "Python का एक कमाल का feature है for-else!"
+        },
+        {
+          "startMs": 29314,
+          "endMs": 35758,
+          "text": "Loop के साथ लगा else तभी चलता है जब पूरा loop बिना break हुए खत्म हो।"
+        },
+        {
+          "startMs": 35758,
+          "endMs": 47884,
+          "text": "Prime number check करने में यह बहुत काम आता है — अगर कोई number किसी से divide हो गया तो break मार दो, वरना else में print कर दो कि यह prime है!"
+        },
+        {
+          "startMs": 48052,
+          "endMs": 60849,
+          "text": "break पूरे loop को वहीं रोक देता है, जबकि continue सिर्फ उस एक step को skip करके अगले number पर चला जाता है — जैसे यहाँ 3 skip हुआ और 6 पर loop रुक गया!"
+        },
+        {
+          "startMs": 60964,
+          "endMs": 72988,
+          "text": "एक खतरनाक गलती से बचिए: while loop में कभी भी c += 1 से पहले continue मत लिखिए, वरना counter बढ़ेगा ही नहीं और infinite loop लग जाएगा!"
+        },
+        {
+          "startMs": 72938,
+          "endMs": 79034,
+          "text": "आज का task: 10 से 30 के बीच सभी prime numbers print कीजिए।"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "for vs while Loops (Stairs vs Rain Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "• Use a 'for' loop when you know the exact count (climb 10 stairs -> range(1, 11)).\n• Use a 'while' loop when you repeat UNTIL a condition changes (keep umbrella open WHILE it is raining).",
+          "code": "# Counting down from 5 to 1\nfor i in range(5, 0, -1):\n    print(i, end=\" \")\nprint()\n\n# Factorial with while loop (no ++ in Python!)\nfact, c = 1, 1\nwhile c <= 5:\n    fact *= c\n    c += 1\nprint(\"Factorial 5:\", fact)",
+          "output": "5 4 3 2 1 \nFactorial 5: 120",
+          "narration": "नमस्ते दोस्तों! जब आपको पता हो कि काम कितनी बार करना है, जैसे 10 सीढ़ियाँ चढ़ना, तो for loop और range() लगाइए। और जब किसी condition तक रुकना हो, जैसे बारिश बंद होने तक छाता पकड़े रहना, तो while loop! याद रखिए Python में ++ नहीं होता, हमेशा c += 1 लिखते हैं।",
+          "startFrame": 0,
+          "durationFrames": 760
+        },
+        {
+          "title": "Clean Prime Number Check with for...else",
+          "badge": "Full Code Walkthrough",
+          "explanation": "Python lets you attach an 'else:' block to a for or while loop!\n\nThat 'else' runs ONLY if the loop finishes normally WITHOUT hitting 'break'.\nSo if any divisor divides num cleanly, we print 'not prime' and break; otherwise 'else' prints 'is prime'!",
+          "code": "num = 7\nfor d in range(2, num):\n    if num % d == 0:\n        print(num, \"is not prime\")\n        break\nelse:\n    print(num, \"is prime\")",
+          "output": "7 is prime",
+          "narration": "Python का एक कमाल का feature है for-else! Loop के साथ लगा else तभी चलता है जब पूरा loop बिना break हुए खत्म हो। Prime number check करने में यह बहुत काम आता है — अगर कोई number किसी से divide हो गया तो break मार दो, वरना else में print कर दो कि यह prime है!",
+          "startFrame": 760,
+          "durationFrames": 679
+        },
+        {
+          "title": "Stopping Early (break) vs Skipping One Step (continue)",
+          "badge": "break vs continue",
+          "explanation": "• break exits the entire loop immediately.\n• continue skips only the current iteration and jumps to the next step.",
+          "code": "for n in range(1, 7):\n    if n == 3:\n        continue  # skip 3\n    if n == 6:\n        break     # stop at 6\n    print(n, end=\" \")",
+          "output": "1 2 4 5 ",
+          "narration": "break पूरे loop को वहीं रोक देता है, जबकि continue सिर्फ उस एक step को skip करके अगले number पर चला जाता है — जैसे यहाँ 3 skip हुआ और 6 पर loop रुक गया!",
+          "startFrame": 1439,
+          "durationFrames": 387
+        },
+        {
+          "title": "Common Infinite-Loop Trap & Practice Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nPutting 'continue' BEFORE 'c += 1' inside a while loop! The counter never increases and your program freezes forever.\n\nPractice Task:\nWrite a program using while...else to find all prime numbers between 10 and 30.",
+          "code": "# WRONG: c += 1 after continue -> infinite loop!\n# RIGHT: always increment c before continue\nc = 0\nwhile c < 5:\n    c += 1\n    if c == 3:\n        continue\n    print(c, end=\" \")",
+          "output": "1 2 4 5 ",
+          "narration": "एक खतरनाक गलती से बचिए: while loop में कभी भी c += 1 से पहले continue मत लिखिए, वरना counter बढ़ेगा ही नहीं और infinite loop लग जाएगा! आज का task: 10 से 30 के बीच सभी prime numbers print कीजिए।",
+          "startFrame": 1826,
+          "durationFrames": 583
+        }
+      ]
+    },
+    {
+      "id": "class-19-nov-2026-english",
+      "baseId": "class-19-nov-2026",
+      "lang": "english",
+      "number": 4,
+      "title": "Loops (for, range, while), break/continue & Prime Check",
+      "audioFile": "audio/foundation/class-19-nov-2026-english.mp3",
+      "audioDurationSec": 73.226,
+      "durationFrames": 2235,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 1636,
+          "text": "Hello!"
+        },
+        {
+          "startMs": 1586,
+          "endMs": 8591,
+          "text": "Use a for-loop with range() when you know the exact number of steps, like climbing 10 stairs."
+        },
+        {
+          "startMs": 8591,
+          "endMs": 16352,
+          "text": "Use a while-loop when repeating as long as a condition stays True, like holding an umbrella while it rains."
+        },
+        {
+          "startMs": 16352,
+          "endMs": 23930,
+          "text": "And remember: Python has no ++ operator, so always write c += 1."
+        },
+        {
+          "startMs": 24052,
+          "endMs": 28114,
+          "text": "Python has a super clean feature called for-else!"
+        },
+        {
+          "startMs": 28064,
+          "endMs": 34822,
+          "text": "The else block after a loop runs ONLY if the loop finishes normally without hitting break."
+        },
+        {
+          "startMs": 34822,
+          "endMs": 45499,
+          "text": "That makes prime number checking super easy: if any divisor divides evenly, print not prime and break; otherwise, else prints it is prime!"
+        },
+        {
+          "startMs": 45604,
+          "endMs": 57296,
+          "text": "break stops the entire loop immediately, while continue skips only the current turn and moves to the next item — here 3 is skipped and the loop stops at 6."
+        },
+        {
+          "startMs": 57364,
+          "endMs": 68210,
+          "text": "Avoid this classic trap: never place continue before c += 1 inside a while loop, or the counter freezes in an infinite loop!"
+        },
+        {
+          "startMs": 68160,
+          "endMs": 73225,
+          "text": "For your task, print all prime numbers between 10 and 30."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "for vs while Loops (Stairs vs Rain Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "• Use a 'for' loop when you know the exact count (climb 10 stairs -> range(1, 11)).\n• Use a 'while' loop when you repeat UNTIL a condition changes (keep umbrella open WHILE it is raining).",
+          "code": "# Counting down from 5 to 1\nfor i in range(5, 0, -1):\n    print(i, end=\" \")\nprint()\n\n# Factorial with while loop (no ++ in Python!)\nfact, c = 1, 1\nwhile c <= 5:\n    fact *= c\n    c += 1\nprint(\"Factorial 5:\", fact)",
+          "output": "5 4 3 2 1 \nFactorial 5: 120",
+          "narration": "Hello! Use a for-loop with range() when you know the exact number of steps, like climbing 10 stairs. Use a while-loop when repeating as long as a condition stays True, like holding an umbrella while it rains. And remember: Python has no ++ operator, so always write c += 1.",
+          "startFrame": 0,
+          "durationFrames": 719
+        },
+        {
+          "title": "Clean Prime Number Check with for...else",
+          "badge": "Full Code Walkthrough",
+          "explanation": "Python lets you attach an 'else:' block to a for or while loop!\n\nThat 'else' runs ONLY if the loop finishes normally WITHOUT hitting 'break'.\nSo if any divisor divides num cleanly, we print 'not prime' and break; otherwise 'else' prints 'is prime'!",
+          "code": "num = 7\nfor d in range(2, num):\n    if num % d == 0:\n        print(num, \"is not prime\")\n        break\nelse:\n    print(num, \"is prime\")",
+          "output": "7 is prime",
+          "narration": "Python has a super clean feature called for-else! The else block after a loop runs ONLY if the loop finishes normally without hitting break. That makes prime number checking super easy: if any divisor divides evenly, print not prime and break; otherwise, else prints it is prime!",
+          "startFrame": 719,
+          "durationFrames": 647
+        },
+        {
+          "title": "Stopping Early (break) vs Skipping One Step (continue)",
+          "badge": "break vs continue",
+          "explanation": "• break exits the entire loop immediately.\n• continue skips only the current iteration and jumps to the next step.",
+          "code": "for n in range(1, 7):\n    if n == 3:\n        continue  # skip 3\n    if n == 6:\n        break     # stop at 6\n    print(n, end=\" \")",
+          "output": "1 2 4 5 ",
+          "narration": "break stops the entire loop immediately, while continue skips only the current turn and moves to the next item — here 3 is skipped and the loop stops at 6.",
+          "startFrame": 1366,
+          "durationFrames": 353
+        },
+        {
+          "title": "Common Infinite-Loop Trap & Practice Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nPutting 'continue' BEFORE 'c += 1' inside a while loop! The counter never increases and your program freezes forever.\n\nPractice Task:\nWrite a program using while...else to find all prime numbers between 10 and 30.",
+          "code": "# WRONG: c += 1 after continue -> infinite loop!\n# RIGHT: always increment c before continue\nc = 0\nwhile c < 5:\n    c += 1\n    if c == 3:\n        continue\n    print(c, end=\" \")",
+          "output": "1 2 4 5 ",
+          "narration": "Avoid this classic trap: never place continue before c += 1 inside a while loop, or the counter freezes in an infinite loop! For your task, print all prime numbers between 10 and 30.",
+          "startFrame": 1719,
+          "durationFrames": 516
+        }
+      ]
+    },
+    {
+      "id": "class-20-nov-2026-hinglish",
+      "baseId": "class-20-nov-2026",
+      "lang": "hinglish",
+      "number": 5,
+      "title": "3-Attempt Login (while...else), Nested Loops & Star Patterns",
+      "audioFile": "audio/foundation/class-20-nov-2026-hinglish.mp3",
+      "audioDurationSec": 83.33,
+      "durationFrames": 2536,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2137,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2087,
+          "endMs": 15309,
+          "text": "जैसे ATM में 3 बार गलत PIN डालने पर card lock हो जाता है, बिल्कुल वैसे ही while-else में 3 attempts खत्म होने पर else block 'Account disabled' print कर देता है।"
+        },
+        {
+          "startMs": 15309,
+          "endMs": 27448,
+          "text": "और Nested Loop एक calendar जैसा है: outer loop नई line यानी row संभालता है, और inner loop उस row के सारे stars यानी columns print करता है!"
+        },
+        {
+          "startMs": 27604,
+          "endMs": 31291,
+          "text": "अब दोनों patterns का formula देखिए।"
+        },
+        {
+          "startMs": 31241,
+          "endMs": 38599,
+          "text": "Pyramid में हर row में (4 - r) spaces और (2 * r - 1) stars print होते हैं।"
+        },
+        {
+          "startMs": 38599,
+          "endMs": 48792,
+          "text": "वहीं Hollow Square में हम सिर्फ पहली या आखिरी row और पहले या आखिरी column पर star print करते हैं, और बीच में खाली जगह!"
+        },
+        {
+          "startMs": 48792,
+          "endMs": 54462,
+          "text": "Inner loop में end=' ' लगाने से stars एक ही line में रहते हैं।"
+        },
+        {
+          "startMs": 54628,
+          "endMs": 65724,
+          "text": "Half Pyramid में inner loop की limit outer loop के r पर निर्भर करती है, यानी पहली row में 1 star, दूसरी में 2, और चौथी में 4 stars!"
+        },
+        {
+          "startMs": 65836,
+          "endMs": 75992,
+          "text": "सबसे common गलती: inner loop के बाद खाली print() लिखना भूल जाना, जिससे सारा pattern एक ही line में चिपक जाता है!"
+        },
+        {
+          "startMs": 75942,
+          "endMs": 83300,
+          "text": "और आज का task: range(4, 0, -1) से एक उल्टा pyramid print कीजिए!"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "3-Attempt ATM Lock & Nested Loops (Calendar Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Just like an ATM card locks after 3 wrong PINs, while...else runs 'Account disabled' if all 3 attempts finish without a successful 'break'.\n\nAnd Nested Loops work like a calendar: the outer loop moves row by row (weeks), and the inner loop prints each column (days) across that row!",
+          "code": "attempts = 3\nwhile attempts > 0:\n    pin = \"1234\"  # simulated input\n    if pin == \"1234\":\n        print(\"Login successfully!\")\n        break\n    attempts -= 1\nelse:\n    print(\"Account disabled!\")",
+          "output": "Login successfully!",
+          "narration": "नमस्ते दोस्तों! जैसे ATM में 3 बार गलत PIN डालने पर card lock हो जाता है, बिल्कुल वैसे ही while-else में 3 attempts खत्म होने पर else block 'Account disabled' print कर देता है। और Nested Loop एक calendar जैसा है: outer loop नई line यानी row संभालता है, और inner loop उस row के सारे stars यानी columns print करता है!",
+          "startFrame": 0,
+          "durationFrames": 825
+        },
+        {
+          "title": "Centered Pyramid & Hollow Square Patterns",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Centered Pyramid: row r needs (rows - r) leading spaces and (2 * r - 1) stars.\n2. Hollow Square: print '*' only on the border (r in (1, 4) or c in (1, 4)), otherwise print a space ' '!\n3. end=' ' keeps stars on the same line; a bare print() jumps to the next row.",
+          "code": "for r in range(1, 5):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))\n\nprint(\"--- Hollow Square ---\")\nfor r in range(1, 5):\n    for c in range(1, 5):\n        print(\"*\" if r in (1, 4) or c in (1, 4) else \" \", end=\" \")\n    print()",
+          "output": "   *\n  ***\n *****\n*******\n--- Hollow Square ---\n* * * * \n*     * \n*     * \n* * * * ",
+          "narration": "अब दोनों patterns का formula देखिए। Pyramid में हर row में (4 - r) spaces और (2 * r - 1) stars print होते हैं। वहीं Hollow Square में हम सिर्फ पहली या आखिरी row और पहले या आखिरी column पर star print करते हैं, और बीच में खाली जगह! Inner loop में end=' ' लगाने से stars एक ही line में रहते हैं।",
+          "startFrame": 825,
+          "durationFrames": 811
+        },
+        {
+          "title": "Half Pyramid with Dependent Inner Loop",
+          "badge": "Row-Column Grid",
+          "explanation": "In a Half Pyramid, row 1 has 1 star, row 2 has 2 stars, and row r has r stars — so the inner loop runs range(1, r + 1).",
+          "code": "for r in range(1, 5):\n    for c in range(1, r + 1):\n        print(\"*\", end=\" \")\n    print()",
+          "output": "* \n* * \n* * * \n* * * * ",
+          "narration": "Half Pyramid में inner loop की limit outer loop के r पर निर्भर करती है, यानी पहली row में 1 star, दूसरी में 2, और चौथी में 4 stars!",
+          "startFrame": 1636,
+          "durationFrames": 336
+        },
+        {
+          "title": "Common Mistake & Inverted Pyramid Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nForgetting the bare print() after the inner column loop — all stars collapse onto a single horizontal line!\n\nPractice Task:\nPrint an inverted pyramid (7 stars down to 1 star) using a for loop.",
+          "code": "# Inverted pyramid preview\nfor r in range(4, 0, -1):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))",
+          "output": "*******\n *****\n  ***\n   *",
+          "narration": "सबसे common गलती: inner loop के बाद खाली print() लिखना भूल जाना, जिससे सारा pattern एक ही line में चिपक जाता है! और आज का task: range(4, 0, -1) से एक उल्टा pyramid print कीजिए!",
+          "startFrame": 1972,
+          "durationFrames": 564
+        }
+      ]
+    },
+    {
+      "id": "class-20-nov-2026-english",
+      "baseId": "class-20-nov-2026",
+      "lang": "english",
+      "number": 5,
+      "title": "3-Attempt Login (while...else), Nested Loops & Star Patterns",
+      "audioFile": "audio/foundation/class-20-nov-2026-english.mp3",
+      "audioDurationSec": 73.49,
+      "durationFrames": 2241,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 1636,
+          "text": "Hello!"
+        },
+        {
+          "startMs": 1586,
+          "endMs": 12458,
+          "text": "Just like an ATM locks your card after 3 wrong PIN tries, while-else prints 'Account disabled' if all 3 attempts finish without breaking."
+        },
+        {
+          "startMs": 12458,
+          "endMs": 21638,
+          "text": "And nested loops work like a calendar: the outer loop moves row by row, while the inner loop prints columns across each row."
+        },
+        {
+          "startMs": 21748,
+          "endMs": 25498,
+          "text": "Now look at the formulas for both patterns."
+        },
+        {
+          "startMs": 25448,
+          "endMs": 33325,
+          "text": "In the centered pyramid, row r prints 4 minus r spaces followed by 2 times r minus 1 stars."
+        },
+        {
+          "startMs": 33325,
+          "endMs": 45421,
+          "text": "In the hollow square, we print a star only on the first or last row or column, and a space everywhere inside, using end=' ' to stay on the same line."
+        },
+        {
+          "startMs": 45532,
+          "endMs": 57784,
+          "text": "In a half pyramid, the inner loop depends directly on the outer row r, running from 1 up to r + 1 so row 1 gets 1 star, row 2 gets 2, and so on."
+        },
+        {
+          "startMs": 57844,
+          "endMs": 66060,
+          "text": "Never forget the bare print() after the inner column loop, or your entire pattern will collapse onto a single line!"
+        },
+        {
+          "startMs": 66010,
+          "endMs": 73497,
+          "text": "For your practice task, print an inverted pyramid using range(4, 0, -1)."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "3-Attempt ATM Lock & Nested Loops (Calendar Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Just like an ATM card locks after 3 wrong PINs, while...else runs 'Account disabled' if all 3 attempts finish without a successful 'break'.\n\nAnd Nested Loops work like a calendar: the outer loop moves row by row (weeks), and the inner loop prints each column (days) across that row!",
+          "code": "attempts = 3\nwhile attempts > 0:\n    pin = \"1234\"  # simulated input\n    if pin == \"1234\":\n        print(\"Login successfully!\")\n        break\n    attempts -= 1\nelse:\n    print(\"Account disabled!\")",
+          "output": "Login successfully!",
+          "narration": "Hello! Just like an ATM locks your card after 3 wrong PIN tries, while-else prints 'Account disabled' if all 3 attempts finish without breaking. And nested loops work like a calendar: the outer loop moves row by row, while the inner loop prints columns across each row.",
+          "startFrame": 0,
+          "durationFrames": 649
+        },
+        {
+          "title": "Centered Pyramid & Hollow Square Patterns",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Centered Pyramid: row r needs (rows - r) leading spaces and (2 * r - 1) stars.\n2. Hollow Square: print '*' only on the border (r in (1, 4) or c in (1, 4)), otherwise print a space ' '!\n3. end=' ' keeps stars on the same line; a bare print() jumps to the next row.",
+          "code": "for r in range(1, 5):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))\n\nprint(\"--- Hollow Square ---\")\nfor r in range(1, 5):\n    for c in range(1, 5):\n        print(\"*\" if r in (1, 4) or c in (1, 4) else \" \", end=\" \")\n    print()",
+          "output": "   *\n  ***\n *****\n*******\n--- Hollow Square ---\n* * * * \n*     * \n*     * \n* * * * ",
+          "narration": "Now look at the formulas for both patterns. In the centered pyramid, row r prints 4 minus r spaces followed by 2 times r minus 1 stars. In the hollow square, we print a star only on the first or last row or column, and a space everywhere inside, using end=' ' to stay on the same line.",
+          "startFrame": 649,
+          "durationFrames": 714
+        },
+        {
+          "title": "Half Pyramid with Dependent Inner Loop",
+          "badge": "Row-Column Grid",
+          "explanation": "In a Half Pyramid, row 1 has 1 star, row 2 has 2 stars, and row r has r stars — so the inner loop runs range(1, r + 1).",
+          "code": "for r in range(1, 5):\n    for c in range(1, r + 1):\n        print(\"*\", end=\" \")\n    print()",
+          "output": "* \n* * \n* * * \n* * * * ",
+          "narration": "In a half pyramid, the inner loop depends directly on the outer row r, running from 1 up to r + 1 so row 1 gets 1 star, row 2 gets 2, and so on.",
+          "startFrame": 1363,
+          "durationFrames": 369
+        },
+        {
+          "title": "Common Mistake & Inverted Pyramid Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nForgetting the bare print() after the inner column loop — all stars collapse onto a single horizontal line!\n\nPractice Task:\nPrint an inverted pyramid (7 stars down to 1 star) using a for loop.",
+          "code": "# Inverted pyramid preview\nfor r in range(4, 0, -1):\n    print(\" \" * (4 - r) + \"*\" * (2 * r - 1))",
+          "output": "*******\n *****\n  ***\n   *",
+          "narration": "Never forget the bare print() after the inner column loop, or your entire pattern will collapse onto a single line! For your practice task, print an inverted pyramid using range(4, 0, -1).",
+          "startFrame": 1732,
+          "durationFrames": 509
+        }
+      ]
+    },
+    {
+      "id": "class-02-dec-2026-hinglish",
+      "baseId": "class-02-dec-2026",
+      "lang": "hinglish",
+      "number": 6,
+      "title": "Constructors (__init__), Modules & ATM Project Setup",
+      "audioFile": "audio/foundation/class-02-dec-2026-hinglish.mp3",
+      "audioDurationSec": 154.106,
+      "durationFrames": 4659,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2137,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2087,
+          "endMs": 7422,
+          "text": "चलिए आज का topic बिल्कुल simple तरीके से समझते हैं।"
+        },
+        {
+          "startMs": 7422,
+          "endMs": 11456,
+          "text": "मान लीजिए आपने एक नई गाड़ी खरीदी।"
+        },
+        {
+          "startMs": 11456,
+          "endMs": 19213,
+          "text": "जैसे ही आप चाबी घुमाते हैं, उसका dashboard और meter अपने आप चालू हो जाते हैं, है ना?"
+        },
+        {
+          "startMs": 19213,
+          "endMs": 23749,
+          "text": "आपको अलग से कोई setup बटन नहीं दबाना पड़ता!"
+        },
+        {
+          "startMs": 23749,
+          "endMs": 32319,
+          "text": "Python में double underscore init — जिसे Constructor कहते हैं — बिल्कुल वैसा ही काम करता है।"
+        },
+        {
+          "startMs": 32319,
+          "endMs": 43659,
+          "text": "जैसे ही आप किसी class का नया object बनाते हैं, init अपने आप चल जाता है और उस object का शुरुआती data set कर देता है!"
+        },
+        {
+          "startMs": 43828,
+          "endMs": 47360,
+          "text": "अब पूरा code line by line देखिए।"
+        },
+        {
+          "startMs": 47310,
+          "endMs": 54617,
+          "text": "हमने Student class बनाई और init में तीन चीज़ें लिखीं: self, name, और course।"
+        },
+        {
+          "startMs": 54617,
+          "endMs": 62104,
+          "text": "याद रखिए, self हमेशा position zero पर रहता है — Python उसे खुद भेजता है।"
+        },
+        {
+          "startMs": 62104,
+          "endMs": 70841,
+          "text": "जब हम s1 बराबर Student Aarav, Python लिखते हैं, तो self.name में Aarav save हो जाता है।"
+        },
+        {
+          "startMs": 70841,
+          "endMs": 78392,
+          "text": "और जब s2 बनाते हैं, तो उसकी अलग copy बनती है जिसमें Mohit save होता है।"
+        },
+        {
+          "startMs": 78392,
+          "endMs": 87671,
+          "text": "इसलिए s1.introduce() हमेशा Aarav का data दिखाएगा और s2.introduce() हमेशा Mohit का!"
+        },
+        {
+          "startMs": 87844,
+          "endMs": 96208,
+          "text": "अब सोचिए, अगर एक ही file में हज़ार lines का code लिख दिया जाए, तो उसे ढूँढना कितना मुश्किल होगा!"
+        },
+        {
+          "startMs": 96158,
+          "endMs": 106339,
+          "text": "जैसे हम घर में कपड़े अलग-अलग drawer में रखते हैं, वैसे ही Python में हम अलग files बनाते हैं जिन्हें Modules कहते हैं।"
+        },
+        {
+          "startMs": 106339,
+          "endMs": 121622,
+          "text": "आप built-in module जैसे time को import कर सकते हैं, और अपनी खुद की data folder वाली operations.py file से from data.operations import greet लिखकर function बुला सकते हैं।"
+        },
+        {
+          "startMs": 121780,
+          "endMs": 131240,
+          "text": "एक बहुत आम गलती जो beginners करते हैं: init के अंदर सिर्फ name = name लिख देना और self लगाना भूल जाना!"
+        },
+        {
+          "startMs": 131190,
+          "endMs": 137401,
+          "text": "बिना self के वो variable init खत्म होते ही गायब हो जाता है।"
+        },
+        {
+          "startMs": 137401,
+          "endMs": 141151,
+          "text": "तो हमेशा self.name = name लिखिए।"
+        },
+        {
+          "startMs": 141151,
+          "endMs": 154076,
+          "text": "और आपका आज का task: अपने ATM mini-project का पूरा folder structure — main.py, classes folder, और data folder में accounts.json — तैयार कीजिए!"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Why Do We Need __init__? (Car Key Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Think of a Class like a car blueprint, and an Object like a real car.\n\nWhen you turn the car key, the dashboard lights and fuel gauge turn ON automatically — you don't call a separate setup button!\n\nIn Python, __init__(self, ...) is that automatic startup method. Every time you create a new object like Student(\"Aarav\"), Python runs __init__ on its own to set up that student's data.",
+          "code": "# Without __init__ (manual, error-prone):\ns1 = Student()\ns1.name = \"Aarav\"\n\n# With __init__ (automatic setup!):\nclass Student:\n    def __init__(self, name):\n        self.name = name  # saved on this object",
+          "output": "Object created -> __init__ runs automatically!",
+          "narration": "नमस्ते दोस्तों! चलिए आज का topic बिल्कुल simple तरीके से समझते हैं। मान लीजिए आपने एक नई गाड़ी खरीदी। जैसे ही आप चाबी घुमाते हैं, उसका dashboard और meter अपने आप चालू हो जाते हैं, है ना? आपको अलग से कोई setup बटन नहीं दबाना पड़ता! Python में double underscore init — जिसे Constructor कहते हैं — बिल्कुल वैसा ही काम करता है। जैसे ही आप किसी class का नया object बनाते हैं, init अपने आप चल जाता है और उस object का शुरुआती data set कर देता है!",
+          "startFrame": 0,
+          "durationFrames": 1312
+        },
+        {
+          "title": "Complete Working Example: Independent Objects & self",
+          "badge": "Full Code Walkthrough",
+          "explanation": "Look at how s1 and s2 stay completely separate:\n1. self always refers to the current object being created.\n2. s1 = Student(\"Aarav\", \"Python\") stores name inside s1.name.\n3. s2 = Student(\"Mohit\", \"Node.js\") stores name inside s2.name.\n4. Calling s1.introduce() prints Aarav's details, never Mohit's!",
+          "code": "class Student:\n    def __init__(self, name, course):\n        self.name = name\n        self.course = course\n\n    def introduce(self):\n        print(f\"Hi! I am {self.name}, learning {self.course}.\")\n\ns1 = Student(\"Aarav\", \"Python\")\ns2 = Student(\"Mohit\", \"Node.js\")\n\ns1.introduce()\ns2.introduce()",
+          "output": "Hi! I am Aarav, learning Python.\nHi! I am Mohit, learning Node.js.",
+          "narration": "अब पूरा code line by line देखिए। हमने Student class बनाई और init में तीन चीज़ें लिखीं: self, name, और course। याद रखिए, self हमेशा position zero पर रहता है — Python उसे खुद भेजता है। जब हम s1 बराबर Student Aarav, Python लिखते हैं, तो self.name में Aarav save हो जाता है। और जब s2 बनाते हैं, तो उसकी अलग copy बनती है जिसमें Mohit save होता है। इसलिए s1.introduce() हमेशा Aarav का data दिखाएगा और s2.introduce() हमेशा Mohit का!",
+          "startFrame": 1312,
+          "durationFrames": 1320
+        },
+        {
+          "title": "Splitting Code into Multiple Files (Modules)",
+          "badge": "Modules & Imports",
+          "explanation": "Putting 1,000 lines in one file gets messy fast!\n\nJust like keeping shirts in one drawer and socks in another, Python lets you put helper functions in operations.py and import them into main.py:\n• import operations -> use operations.greet()\n• from operations import greet -> use greet() directly\n• from data.operations import show -> import from a subfolder!",
+          "code": "# File 1: data/operations.py\ndef greet(user):\n    return f\"Welcome to ATM, {user}!\"\n\n# File 2: main.py\nimport time\nfrom data.operations import greet\n\nprint(greet(\"Aarav\"))\nprint(\"Time:\", time.strftime(\"%H:%M:%S\"))",
+          "output": "Welcome to ATM, Aarav!\nTime: 22:05:10",
+          "narration": "अब सोचिए, अगर एक ही file में हज़ार lines का code लिख दिया जाए, तो उसे ढूँढना कितना मुश्किल होगा! जैसे हम घर में कपड़े अलग-अलग drawer में रखते हैं, वैसे ही Python में हम अलग files बनाते हैं जिन्हें Modules कहते हैं। आप built-in module जैसे time को import कर सकते हैं, और अपनी खुद की data folder वाली operations.py file से from data.operations import greet लिखकर function बुला सकते हैं।",
+          "startFrame": 2632,
+          "durationFrames": 1018
+        },
+        {
+          "title": "Common Beginner Mistake & ATM Setup Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nWriting name = name instead of self.name = name inside __init__. Without self., the variable disappears as soon as __init__ finishes!\n\nPractice Task:\nCreate the ATM mini-project folders: main.py, classes/ATMConfig.py, classes/UserConfig.py, data/accounts.json, and data/transactions.json.",
+          "code": "# WRONG: missing 'self.'\ndef __init__(self, name):\n    name = name  # disappears after __init__!\n\n# RIGHT: attach to self\ndef __init__(self, name):\n    self.name = name  # available everywhere in the class!",
+          "output": "Task: Build main.py + classes/ + data/accounts.json",
+          "narration": "एक बहुत आम गलती जो beginners करते हैं: init के अंदर सिर्फ name = name लिख देना और self लगाना भूल जाना! बिना self के वो variable init खत्म होते ही गायब हो जाता है। तो हमेशा self.name = name लिखिए। और आपका आज का task: अपने ATM mini-project का पूरा folder structure — main.py, classes folder, और data folder में accounts.json — तैयार कीजिए!",
+          "startFrame": 3650,
+          "durationFrames": 1009
+        }
+      ]
+    },
+    {
+      "id": "class-02-dec-2026-english",
+      "baseId": "class-02-dec-2026",
+      "lang": "english",
+      "number": 6,
+      "title": "Constructors (__init__), Modules & ATM Project Setup",
+      "audioFile": "audio/foundation/class-02-dec-2026-english.mp3",
+      "audioDurationSec": 130.826,
+      "durationFrames": 3962,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 1636,
+          "text": "Hello!"
+        },
+        {
+          "startMs": 1586,
+          "endMs": 6208,
+          "text": "Let's understand today's topic in the simplest possible way."
+        },
+        {
+          "startMs": 6208,
+          "endMs": 9229,
+          "text": "Imagine you buy a brand-new car."
+        },
+        {
+          "startMs": 9229,
+          "endMs": 18969,
+          "text": "The moment you turn the key, the dashboard lights and speedometer turn on automatically — you don't press a separate button for each part!"
+        },
+        {
+          "startMs": 18969,
+          "endMs": 26143,
+          "text": "In Python, double-underscore init, called a constructor, works the exact same way."
+        },
+        {
+          "startMs": 26143,
+          "endMs": 34724,
+          "text": "The moment you create a new object from a class, Python automatically runs init to set up its starting values!"
+        },
+        {
+          "startMs": 34828,
+          "endMs": 38864,
+          "text": "Now let's read the complete code line by line."
+        },
+        {
+          "startMs": 38814,
+          "endMs": 45142,
+          "text": "Inside class Student, we define init with self, name, and course."
+        },
+        {
+          "startMs": 45142,
+          "endMs": 52955,
+          "text": "Remember, self is always at position zero — Python passes the object itself automatically."
+        },
+        {
+          "startMs": 52955,
+          "endMs": 60884,
+          "text": "When we write s1 equals Student Aarav and Python, self dot name stores Aarav inside s1."
+        },
+        {
+          "startMs": 60884,
+          "endMs": 68007,
+          "text": "When we create s2 with Mohit and Node.js, s2 gets its own separate memory."
+        },
+        {
+          "startMs": 68007,
+          "endMs": 74387,
+          "text": "So s1 dot introduce prints Aarav, and s2 dot introduce prints Mohit!"
+        },
+        {
+          "startMs": 74500,
+          "endMs": 82755,
+          "text": "Now imagine putting one thousand lines of code inside a single file — finding bugs would become a nightmare!"
+        },
+        {
+          "startMs": 82705,
+          "endMs": 91181,
+          "text": "Just like organizing clothes in separate drawers, Python lets us split code into separate files called Modules."
+        },
+        {
+          "startMs": 91181,
+          "endMs": 101246,
+          "text": "You can import built-in modules like time, or import your own helper function from a subfolder using from data dot operations import greet."
+        },
+        {
+          "startMs": 101356,
+          "endMs": 109962,
+          "text": "Here is a classic beginner mistake to avoid: writing name equals name inside init without self dot."
+        },
+        {
+          "startMs": 109912,
+          "endMs": 116058,
+          "text": "Without self dot, that variable vanishes the moment init finishes!"
+        },
+        {
+          "startMs": 116058,
+          "endMs": 119886,
+          "text": "Always write self dot name equals name."
+        },
+        {
+          "startMs": 119886,
+          "endMs": 130824,
+          "text": "For your practice task, create the ATM project folder structure with main dot py, a classes folder, and data slash accounts dot json."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Why Do We Need __init__? (Car Key Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Think of a Class like a car blueprint, and an Object like a real car.\n\nWhen you turn the car key, the dashboard lights and fuel gauge turn ON automatically — you don't call a separate setup button!\n\nIn Python, __init__(self, ...) is that automatic startup method. Every time you create a new object like Student(\"Aarav\"), Python runs __init__ on its own to set up that student's data.",
+          "code": "# Without __init__ (manual, error-prone):\ns1 = Student()\ns1.name = \"Aarav\"\n\n# With __init__ (automatic setup!):\nclass Student:\n    def __init__(self, name):\n        self.name = name  # saved on this object",
+          "output": "Object created -> __init__ runs automatically!",
+          "narration": "Hello! Let's understand today's topic in the simplest possible way. Imagine you buy a brand-new car. The moment you turn the key, the dashboard lights and speedometer turn on automatically — you don't press a separate button for each part! In Python, double-underscore init, called a constructor, works the exact same way. The moment you create a new object from a class, Python automatically runs init to set up its starting values!",
+          "startFrame": 0,
+          "durationFrames": 1042
+        },
+        {
+          "title": "Complete Working Example: Independent Objects & self",
+          "badge": "Full Code Walkthrough",
+          "explanation": "Look at how s1 and s2 stay completely separate:\n1. self always refers to the current object being created.\n2. s1 = Student(\"Aarav\", \"Python\") stores name inside s1.name.\n3. s2 = Student(\"Mohit\", \"Node.js\") stores name inside s2.name.\n4. Calling s1.introduce() prints Aarav's details, never Mohit's!",
+          "code": "class Student:\n    def __init__(self, name, course):\n        self.name = name\n        self.course = course\n\n    def introduce(self):\n        print(f\"Hi! I am {self.name}, learning {self.course}.\")\n\ns1 = Student(\"Aarav\", \"Python\")\ns2 = Student(\"Mohit\", \"Node.js\")\n\ns1.introduce()\ns2.introduce()",
+          "output": "Hi! I am Aarav, learning Python.\nHi! I am Mohit, learning Node.js.",
+          "narration": "Now let's read the complete code line by line. Inside class Student, we define init with self, name, and course. Remember, self is always at position zero — Python passes the object itself automatically. When we write s1 equals Student Aarav and Python, self dot name stores Aarav inside s1. When we create s2 with Mohit and Node.js, s2 gets its own separate memory. So s1 dot introduce prints Aarav, and s2 dot introduce prints Mohit!",
+          "startFrame": 1042,
+          "durationFrames": 1190
+        },
+        {
+          "title": "Splitting Code into Multiple Files (Modules)",
+          "badge": "Modules & Imports",
+          "explanation": "Putting 1,000 lines in one file gets messy fast!\n\nJust like keeping shirts in one drawer and socks in another, Python lets you put helper functions in operations.py and import them into main.py:\n• import operations -> use operations.greet()\n• from operations import greet -> use greet() directly\n• from data.operations import show -> import from a subfolder!",
+          "code": "# File 1: data/operations.py\ndef greet(user):\n    return f\"Welcome to ATM, {user}!\"\n\n# File 2: main.py\nimport time\nfrom data.operations import greet\n\nprint(greet(\"Aarav\"))\nprint(\"Time:\", time.strftime(\"%H:%M:%S\"))",
+          "output": "Welcome to ATM, Aarav!\nTime: 22:05:10",
+          "narration": "Now imagine putting one thousand lines of code inside a single file — finding bugs would become a nightmare! Just like organizing clothes in separate drawers, Python lets us split code into separate files called Modules. You can import built-in modules like time, or import your own helper function from a subfolder using from data dot operations import greet.",
+          "startFrame": 2232,
+          "durationFrames": 806
+        },
+        {
+          "title": "Common Beginner Mistake & ATM Setup Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nWriting name = name instead of self.name = name inside __init__. Without self., the variable disappears as soon as __init__ finishes!\n\nPractice Task:\nCreate the ATM mini-project folders: main.py, classes/ATMConfig.py, classes/UserConfig.py, data/accounts.json, and data/transactions.json.",
+          "code": "# WRONG: missing 'self.'\ndef __init__(self, name):\n    name = name  # disappears after __init__!\n\n# RIGHT: attach to self\ndef __init__(self, name):\n    self.name = name  # available everywhere in the class!",
+          "output": "Task: Build main.py + classes/ + data/accounts.json",
+          "narration": "Here is a classic beginner mistake to avoid: writing name equals name inside init without self dot. Without self dot, that variable vanishes the moment init finishes! Always write self dot name equals name. For your practice task, create the ATM project folder structure with main dot py, a classes folder, and data slash accounts dot json.",
+          "startFrame": 3038,
+          "durationFrames": 924
+        }
+      ]
+    },
+    {
+      "id": "class-03-dec-2026-hinglish",
+      "baseId": "class-03-dec-2026",
+      "lang": "hinglish",
       "number": 7,
       "title": "OOP + JSON File-Handling ATM System",
-      "audioFile": "audio/foundation/class-03-dec-2026.mp3",
-      "audioDurationSec": 58.392,
-      "durationFrames": 1788,
+      "audioFile": "audio/foundation/class-03-dec-2026-hinglish.mp3",
+      "audioDurationSec": 131.666,
+      "durationFrames": 3986,
       "startFrame": 0,
       "captions": [
         {
           "startMs": 100,
-          "endMs": 2307,
-          "text": "हेलो चैंपियंस!"
+          "endMs": 2137,
+          "text": "नमस्ते दोस्तों!"
         },
         {
-          "startMs": 2257,
-          "endMs": 12155,
-          "text": "Class 3 December 2026 में हमने पूरा ATM System code करके दिखाया — वो भी OOPs और JSON file handling के साथ!"
+          "startMs": 2087,
+          "endMs": 11958,
+          "text": "सोचिए आप एक ATM बनाते हैं, user register करता है, और जैसे ही आप terminal बंद करते हैं, सारा data गायब!"
         },
         {
-          "startMs": 12155,
-          "endMs": 28252,
-          "text": "हमने main.py में while True से Login और Register का menu बनाया, ATMConfig में load_data और save_data helpers लिखे जो try-except से accounts.json पढ़ते और लिखते हैं।"
+          "startMs": 11958,
+          "endMs": 17860,
+          "text": "ऐसा इसलिए होता है क्योंकि normal variables RAM में रहते हैं।"
         },
         {
-          "startMs": 28252,
-          "endMs": 43341,
-          "text": "Registration में 4-digit numeric PIN validate किया, time.strftime से timestamp जोड़ा, और 1000000001 से auto-incrementing account number generate किया!"
+          "startMs": 17860,
+          "endMs": 30786,
+          "text": "JSON file बिल्कुल एक बैंक की passbook की तरह काम करती है — जो भी account और balance आप उसमें लिख देंगे, वह computer की hard disk में हमेशा के लिए save रहेगा!"
         },
         {
-          "startMs": 43341,
-          "endMs": 58316,
-          "text": "Login सफल होते ही self.user में User object store हो जाता है, जिसके ज़रिए withdraw करते ही balance घटता है और save_changes() तुरंत JSON file में update save कर देता है!"
+          "startMs": 30940,
+          "endMs": 35065,
+          "text": "अब code को step by step समझते हैं।"
+        },
+        {
+          "startMs": 35015,
+          "endMs": 45955,
+          "text": "सबसे पहले load_data function देखिए: पहली बार जब file बनी ही नहीं होती, तो open करने पर FileNotFoundError आता है।"
+        },
+        {
+          "startMs": 45955,
+          "endMs": 52876,
+          "text": "इसलिए हमने try-except लगाया ताकि error आने पर यह खाली list return करे।"
+        },
+        {
+          "startMs": 52876,
+          "endMs": 66909,
+          "text": "फिर generate_account_number देखता है कि अगर पहला user है तो 1000000001 दे दो, वरना आखिरी account में 1 जोड़ दो।"
+        },
+        {
+          "startMs": 66909,
+          "endMs": 74474,
+          "text": "और PIN के लिए while True loop तब तक चलता है जब तक user 4 digits का number न डाल दे!"
+        },
+        {
+          "startMs": 74644,
+          "endMs": 81449,
+          "text": "Login सफल होते ही हम active user को self.user में store कर लेते हैं।"
+        },
+        {
+          "startMs": 81399,
+          "endMs": 92211,
+          "text": "अब withdraw method में दो ज़रूरी checks लगाते हैं: पहला, amount zero से बड़ा होना चाहिए; दूसरा, amount balance से ज़्यादा नहीं होना चाहिए!"
+        },
+        {
+          "startMs": 92211,
+          "endMs": 105497,
+          "text": "दोनों checks pass होने पर self.user.balance से पैसे घटाते हैं और save_changes() को बुलाकर नया balance तुरंत JSON file में save कर देते हैं।"
+        },
+        {
+          "startMs": 105652,
+          "endMs": 119158,
+          "text": "ध्यान रखिए: अगर आपने self.user.balance तो बदल दिया लेकिन save_changes() call करना भूल गए, तो अगली बार login करने पर पुराना balance ही दिखेगा!"
+        },
+        {
+          "startMs": 119108,
+          "endMs": 131634,
+          "text": "अब आपका task: deposit, change_pin, और check_balance methods पूरा कीजिए और हर लेन-देन को data/transactions.json में save कीजिए!"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Why JSON Files? (Permanent Notebook Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Normal Python variables live in RAM — the moment you close the terminal, every bank account and balance is erased!\n\nWriting to a JSON file is like writing entries in a physical bank passbook: even if you close Python and come back tomorrow, all registered accounts and balances are still saved safely on disk.",
+          "code": "# Variables in RAM -> lost when program exits\nbalance = 5000\n\n# JSON File on Disk -> saved permanently!\n# data/accounts.json\n[\n  { \"account_number\": 1000000001, \"name\": \"Aarav\", \"balance\": 5000 }\n]",
+          "output": "Accounts survive even after restarting main.py!",
+          "narration": "नमस्ते दोस्तों! सोचिए आप एक ATM बनाते हैं, user register करता है, और जैसे ही आप terminal बंद करते हैं, सारा data गायब! ऐसा इसलिए होता है क्योंकि normal variables RAM में रहते हैं। JSON file बिल्कुल एक बैंक की passbook की तरह काम करती है — जो भी account और balance आप उसमें लिख देंगे, वह computer की hard disk में हमेशा के लिए save रहेगा!",
+          "startFrame": 0,
+          "durationFrames": 925
+        },
+        {
+          "title": "Safe JSON Load, Save & 4-Digit PIN Validation",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. load_data() tries opening accounts.json; if it doesn't exist yet, except FileNotFoundError safely returns an empty list [].\n2. generate_account_number() starts at 1000000001 or adds 1 to the last account.\n3. A while True loop keeps asking until len(pin) == 4 and pin.isdigit() are both True.",
+          "code": "import json\n\ndef load_data(path=\"data/accounts.json\"):\n    try:\n        with open(path, \"r\") as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef generate_account_number(data):\n    if len(data) == 0:\n        return 1000000001\n    return data[-1][\"account_number\"] + 1\n\ndef get_valid_pin():\n    while True:\n        pin = input(\"Enter 4-digit PIN: \").strip()\n        if len(pin) == 4 and pin.isdigit():\n            return pin\n        print(\"Invalid! PIN must be 4 digits.\")",
+          "output": "Account #1000000001 created with verified 4-digit PIN",
+          "narration": "अब code को step by step समझते हैं। सबसे पहले load_data function देखिए: पहली बार जब file बनी ही नहीं होती, तो open करने पर FileNotFoundError आता है। इसलिए हमने try-except लगाया ताकि error आने पर यह खाली list return करे। फिर generate_account_number देखता है कि अगर पहला user है तो 1000000001 दे दो, वरना आखिरी account में 1 जोड़ दो। और PIN के लिए while True loop तब तक चलता है जब तक user 4 digits का number न डाल दे!",
+          "startFrame": 925,
+          "durationFrames": 1311
+        },
+        {
+          "title": "Active User Session & Saving Withdrawals to JSON",
+          "badge": "Login & Withdraw",
+          "explanation": "When login succeeds, we save the logged-in User object on self.user.\n\nInside withdraw(amount), we check two safety rules:\n1. amount > 0 (no negative withdrawals!)\n2. amount <= self.user.balance (cannot withdraw more than you have!)\nThen we subtract the amount and call save_changes() to update accounts.json.",
+          "code": "def withdraw(self, amount):\n    if amount <= 0:\n        print(\"Amount must be positive!\")\n        return\n    if amount > self.user.balance:\n        print(\"Insufficient balance!\")\n        return\n    self.user.balance -= amount\n    self.save_changes()\n    print(f\"Withdrawn {amount}. New balance: {self.user.balance}\")",
+          "output": "Withdrawn 500. New balance: 4500",
+          "narration": "Login सफल होते ही हम active user को self.user में store कर लेते हैं। अब withdraw method में दो ज़रूरी checks लगाते हैं: पहला, amount zero से बड़ा होना चाहिए; दूसरा, amount balance से ज़्यादा नहीं होना चाहिए! दोनों checks pass होने पर self.user.balance से पैसे घटाते हैं और save_changes() को बुलाकर नया balance तुरंत JSON file में save कर देते हैं।",
+          "startFrame": 2236,
+          "durationFrames": 930
+        },
+        {
+          "title": "Common Mistake & Transaction History Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nUpdating self.user.balance in memory without calling save_changes() — when the user logs in again, the old balance comes back!\n\nPractice Task:\nComplete deposit, change_pin, and check_balance, and add save_transaction(type, amount) to log every transaction in data/transactions.json.",
+          "code": "# Always persist after modifying self.user!\nself.user.balance += deposit_amount\nself.save_changes()\nself.save_transaction(\"deposit\", deposit_amount)",
+          "output": "Task: Complete deposit, change_pin & transactions.json log",
+          "narration": "ध्यान रखिए: अगर आपने self.user.balance तो बदल दिया लेकिन save_changes() call करना भूल गए, तो अगली बार login करने पर पुराना balance ही दिखेगा! अब आपका task: deposit, change_pin, और check_balance methods पूरा कीजिए और हर लेन-देन को data/transactions.json में save कीजिए!",
+          "startFrame": 3166,
+          "durationFrames": 820
         }
       ]
     },
     {
-      "id": "class-04-dec-2026",
-      "number": 8,
-      "title": "Library Management System & Rental Expiry Logic",
-      "audioFile": "audio/foundation/class-04-dec-2026.mp3",
-      "audioDurationSec": 46.104,
-      "durationFrames": 1419,
+      "id": "class-03-dec-2026-english",
+      "baseId": "class-03-dec-2026",
+      "lang": "english",
+      "number": 7,
+      "title": "OOP + JSON File-Handling ATM System",
+      "audioFile": "audio/foundation/class-03-dec-2026-english.mp3",
+      "audioDurationSec": 114.674,
+      "durationFrames": 3477,
       "startFrame": 0,
       "captions": [
         {
           "startMs": 100,
-          "endMs": 4616,
-          "text": "स्वागत है Class 4 December 2026 में!"
+          "endMs": 1792,
+          "text": "Welcome!"
         },
         {
-          "startMs": 4566,
-          "endMs": 14821,
-          "text": "आज के hands-on lab session में हमने ATM project से एक कदम आगे बढ़कर Library Management System का पूरा blueprint तैयार किया।"
+          "startMs": 1742,
+          "endMs": 10089,
+          "text": "Imagine building an ATM app where a user registers, and the moment you close the terminal, all their money disappears!"
         },
         {
-          "startMs": 14821,
-          "endMs": 26249,
-          "text": "इसमें दो roles हैं: Admin जो students और books को add, update, या remove करता है, और Student जो login करके books rent पर ले सकता है।"
+          "startMs": 10089,
+          "endMs": 15727,
+          "text": "That happens because normal variables live only in temporary memory."
         },
         {
-          "startMs": 26249,
-          "endMs": 30829,
-          "text": "इसमें सबसे मज़ेदार logic है Rental Expiry Check!"
+          "startMs": 15727,
+          "endMs": 26169,
+          "text": "A JSON file works like a real bank passbook on your hard drive — every account and balance you save stays there even after you restart Python."
         },
         {
-          "startMs": 30829,
-          "endMs": 46045,
-          "text": "जब कोई student book rent करता है, तो हम rental start और expiry timestamp save करते हैं, और अगली बार list दिखाते वक्त current time से compare करके expired books को automatically हटा देते हैं!"
+          "startMs": 26284,
+          "endMs": 29591,
+          "text": "Let's walk through the code step by step."
+        },
+        {
+          "startMs": 29541,
+          "endMs": 43200,
+          "text": "First, load_data uses try and except FileNotFoundError so that on the very first run, when the file doesn't exist yet, it safely returns an empty list instead of crashing."
+        },
+        {
+          "startMs": 43200,
+          "endMs": 55166,
+          "text": "Next, generate_account_number starts at 1000000001 for the first user, or adds 1 to the last account."
+        },
+        {
+          "startMs": 55166,
+          "endMs": 62002,
+          "text": "Finally, the while True loop checks that the PIN has length 4 and contains only digits."
+        },
+        {
+          "startMs": 62116,
+          "endMs": 68600,
+          "text": "Once login succeeds, we store the active user object in self dot user."
+        },
+        {
+          "startMs": 68550,
+          "endMs": 80217,
+          "text": "Inside withdraw, we guard against two real-world bugs: first, the amount must be greater than zero; second, it cannot exceed the user's current balance."
+        },
+        {
+          "startMs": 80217,
+          "endMs": 89917,
+          "text": "If both checks pass, we subtract the amount and call save_changes to write the updated balance back to accounts dot json."
+        },
+        {
+          "startMs": 90028,
+          "endMs": 98361,
+          "text": "Watch out for this mistake: updating self dot user dot balance in memory without calling save_changes!"
+        },
+        {
+          "startMs": 98311,
+          "endMs": 103181,
+          "text": "If you forget, the old balance returns on the next login."
+        },
+        {
+          "startMs": 103181,
+          "endMs": 114678,
+          "text": "For your practice task, finish deposit, change_pin, and check_balance, and log every transaction to data slash transactions dot json."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Why JSON Files? (Permanent Notebook Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Normal Python variables live in RAM — the moment you close the terminal, every bank account and balance is erased!\n\nWriting to a JSON file is like writing entries in a physical bank passbook: even if you close Python and come back tomorrow, all registered accounts and balances are still saved safely on disk.",
+          "code": "# Variables in RAM -> lost when program exits\nbalance = 5000\n\n# JSON File on Disk -> saved permanently!\n# data/accounts.json\n[\n  { \"account_number\": 1000000001, \"name\": \"Aarav\", \"balance\": 5000 }\n]",
+          "output": "Accounts survive even after restarting main.py!",
+          "narration": "Welcome! Imagine building an ATM app where a user registers, and the moment you close the terminal, all their money disappears! That happens because normal variables live only in temporary memory. A JSON file works like a real bank passbook on your hard drive — every account and balance you save stays there even after you restart Python.",
+          "startFrame": 0,
+          "durationFrames": 786
+        },
+        {
+          "title": "Safe JSON Load, Save & 4-Digit PIN Validation",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. load_data() tries opening accounts.json; if it doesn't exist yet, except FileNotFoundError safely returns an empty list [].\n2. generate_account_number() starts at 1000000001 or adds 1 to the last account.\n3. A while True loop keeps asking until len(pin) == 4 and pin.isdigit() are both True.",
+          "code": "import json\n\ndef load_data(path=\"data/accounts.json\"):\n    try:\n        with open(path, \"r\") as f:\n            return json.load(f)\n    except FileNotFoundError:\n        return []\n\ndef generate_account_number(data):\n    if len(data) == 0:\n        return 1000000001\n    return data[-1][\"account_number\"] + 1\n\ndef get_valid_pin():\n    while True:\n        pin = input(\"Enter 4-digit PIN: \").strip()\n        if len(pin) == 4 and pin.isdigit():\n            return pin\n        print(\"Invalid! PIN must be 4 digits.\")",
+          "output": "Account #1000000001 created with verified 4-digit PIN",
+          "narration": "Let's walk through the code step by step. First, load_data uses try and except FileNotFoundError so that on the very first run, when the file doesn't exist yet, it safely returns an empty list instead of crashing. Next, generate_account_number starts at 1000000001 for the first user, or adds 1 to the last account. Finally, the while True loop checks that the PIN has length 4 and contains only digits.",
+          "startFrame": 786,
+          "durationFrames": 1075
+        },
+        {
+          "title": "Active User Session & Saving Withdrawals to JSON",
+          "badge": "Login & Withdraw",
+          "explanation": "When login succeeds, we save the logged-in User object on self.user.\n\nInside withdraw(amount), we check two safety rules:\n1. amount > 0 (no negative withdrawals!)\n2. amount <= self.user.balance (cannot withdraw more than you have!)\nThen we subtract the amount and call save_changes() to update accounts.json.",
+          "code": "def withdraw(self, amount):\n    if amount <= 0:\n        print(\"Amount must be positive!\")\n        return\n    if amount > self.user.balance:\n        print(\"Insufficient balance!\")\n        return\n    self.user.balance -= amount\n    self.save_changes()\n    print(f\"Withdrawn {amount}. New balance: {self.user.balance}\")",
+          "output": "Withdrawn 500. New balance: 4500",
+          "narration": "Once login succeeds, we store the active user object in self dot user. Inside withdraw, we guard against two real-world bugs: first, the amount must be greater than zero; second, it cannot exceed the user's current balance. If both checks pass, we subtract the amount and call save_changes to write the updated balance back to accounts dot json.",
+          "startFrame": 1861,
+          "durationFrames": 837
+        },
+        {
+          "title": "Common Mistake & Transaction History Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nUpdating self.user.balance in memory without calling save_changes() — when the user logs in again, the old balance comes back!\n\nPractice Task:\nComplete deposit, change_pin, and check_balance, and add save_transaction(type, amount) to log every transaction in data/transactions.json.",
+          "code": "# Always persist after modifying self.user!\nself.user.balance += deposit_amount\nself.save_changes()\nself.save_transaction(\"deposit\", deposit_amount)",
+          "output": "Task: Complete deposit, change_pin & transactions.json log",
+          "narration": "Watch out for this mistake: updating self dot user dot balance in memory without calling save_changes! If you forget, the old balance returns on the next login. For your practice task, finish deposit, change_pin, and check_balance, and log every transaction to data slash transactions dot json.",
+          "startFrame": 2698,
+          "durationFrames": 779
+        }
+      ]
+    },
+    {
+      "id": "class-04-dec-2026-hinglish",
+      "baseId": "class-04-dec-2026",
+      "lang": "hinglish",
+      "number": 8,
+      "title": "Library Management System & Rental Expiry Logic",
+      "audioFile": "audio/foundation/class-04-dec-2026-hinglish.mp3",
+      "audioDurationSec": 108.362,
+      "durationFrames": 3287,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 2137,
+          "text": "नमस्ते दोस्तों!"
+        },
+        {
+          "startMs": 2087,
+          "endMs": 8324,
+          "text": "सोचिए आप library से 7 दिन के लिए एक किताब rent पर लाते हैं।"
+        },
+        {
+          "startMs": 8324,
+          "endMs": 16585,
+          "text": "अगर 8वें दिन system check करे, तो वह किताब अपने आप आपकी rented list से हट जानी चाहिए, है ना?"
+        },
+        {
+          "startMs": 16585,
+          "endMs": 24342,
+          "text": "आज हम यही automatic rental expiry logic एक Library Management System में बनाना सीखेंगे!"
+        },
+        {
+          "startMs": 24508,
+          "endMs": 27486,
+          "text": "इस code को ध्यान से देखिए।"
+        },
+        {
+          "startMs": 27436,
+          "endMs": 39897,
+          "text": "rent_book function जब book issue करता है, तो वह current time यानी time.time() और 7 दिन बाद का expiry time दोनों number में save करता है।"
+        },
+        {
+          "startMs": 39897,
+          "endMs": 52191,
+          "text": "फिर जब student अपनी किताबें देखता है, तो filter_active_rentals function check करता है: क्या expires_at अभी के time से बड़ा है?"
+        },
+        {
+          "startMs": 52191,
+          "endMs": 59433,
+          "text": "जो किताबें expire हो चुकी हैं, वे अपने आप filter होकर बाहर हो जाती हैं!"
+        },
+        {
+          "startMs": 59596,
+          "endMs": 70744,
+          "text": "यहाँ हमने एक छोटा test किया: BK-100 दस सेकंड पहले expire हो चुकी है, और BK-101 अभी active है।"
+        },
+        {
+          "startMs": 70694,
+          "endMs": 78065,
+          "text": "जैसे ही हमारा filter चलता है, output में सिर्फ BK-101 बचती है।"
+        },
+        {
+          "startMs": 78065,
+          "endMs": 83684,
+          "text": "यही clean list आप वापस JSON file में save कर सकते हैं!"
+        },
+        {
+          "startMs": 83836,
+          "endMs": 97084,
+          "text": "एक बात हमेशा याद रखिए: expiry check करने के लिए कभी भी date को normal string में save करके compare मत कीजिए, वरना नया साल आते ही comparison गलत हो जाएगा!"
+        },
+        {
+          "startMs": 97034,
+          "endMs": 101493,
+          "text": "हमेशा time.time() के numbers compare करें।"
+        },
+        {
+          "startMs": 101493,
+          "endMs": 108323,
+          "text": "और आज का task: पूरा Library Management System JSON file handling के साथ बनाइए!"
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Library Rental Expiry (Library Card Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Think of renting a book from a real library: you get a due date stamped on the card (say, 7 days from today).\n\nIf you check your rented books list after 8 days, that book's rental period has expired! In Python, we store exact timestamps using time.time() so the program can automatically remove expired books.",
+          "code": "# 1 day = 86,400 seconds\n# 7 days = 7 * 86400 seconds\nimport time\nnow = time.time()\nseven_days_later = now + (7 * 86400)",
+          "output": "Current timestamp + 7 days stored cleanly as numbers",
+          "narration": "नमस्ते दोस्तों! सोचिए आप library से 7 दिन के लिए एक किताब rent पर लाते हैं। अगर 8वें दिन system check करे, तो वह किताब अपने आप आपकी rented list से हट जानी चाहिए, है ना? आज हम यही automatic rental expiry logic एक Library Management System में बनाना सीखेंगे!",
+          "startFrame": 0,
+          "durationFrames": 732
+        },
+        {
+          "title": "Admin vs Student Roles & Expiry Filter Function",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Admin Role: add, update, or remove books, and manage students.\n2. Student Role: register, login, borrow a book, and view active rentals.\n3. filter_active_rentals(rentals) checks each rental's expires_at timestamp against time.time() and keeps only non-expired books.",
+          "code": "import time\n\ndef rent_book(book_id, student_email, days=7):\n    now = time.time()\n    return {\n        \"book_id\": book_id,\n        \"student_email\": student_email,\n        \"rented_at\": now,\n        \"expires_at\": now + (days * 86400),\n    }\n\ndef filter_active_rentals(rentals):\n    now = time.time()\n    return [r for r in rentals if r[\"expires_at\"] > now]\n\nitems = [rent_book(\"BK-101\", \"aarav@mail.com\", 7)]\nprint(\"Active:\", len(filter_active_rentals(items)))",
+          "output": "Active: 1",
+          "narration": "इस code को ध्यान से देखिए। rent_book function जब book issue करता है, तो वह current time यानी time.time() और 7 दिन बाद का expiry time दोनों number में save करता है। फिर जब student अपनी किताबें देखता है, तो filter_active_rentals function check करता है: क्या expires_at अभी के time से बड़ा है? जो किताबें expire हो चुकी हैं, वे अपने आप filter होकर बाहर हो जाती हैं!",
+          "startFrame": 732,
+          "durationFrames": 1053
+        },
+        {
+          "title": "Verifying Expired vs Active Rentals",
+          "badge": "Testing Expiry",
+          "explanation": "Let's test with one expired book (expires_at in the past: now - 10) and one active book (expires_at in the future: now + 86400).\n\nfilter_active_rentals() returns only the active book, keeping your JSON file clean!",
+          "code": "import time\nnow = time.time()\nrentals = [\n    {\"book_id\": \"BK-100\", \"expires_at\": now - 10},     # expired\n    {\"book_id\": \"BK-101\", \"expires_at\": now + 86400},  # active\n]\nactive = [r for r in rentals if r[\"expires_at\"] > now]\nprint(active)",
+          "output": "[{'book_id': 'BK-101', 'expires_at': ...}]",
+          "narration": "यहाँ हमने एक छोटा test किया: BK-100 दस सेकंड पहले expire हो चुकी है, और BK-101 अभी active है। जैसे ही हमारा filter चलता है, output में सिर्फ BK-101 बचती है। यही clean list आप वापस JSON file में save कर सकते हैं!",
+          "startFrame": 1785,
+          "durationFrames": 727
+        },
+        {
+          "title": "Common Mistake & Library Project Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nStoring formatted strings like \"04-12-2026\" and comparing them — string comparison fails across months and years!\n\nPractice Task:\nBuild the complete Library Management System (Admin + Student flows + JSON persistence + automatic rental expiry).",
+          "code": "# WRONG: string comparison can fail!\n# \"05-01-2027\" > \"04-12-2026\" -> compares '05' vs '04' only!\n\n# RIGHT: always compare numeric time.time() timestamps\nif rental[\"expires_at\"] > time.time():\n    print(\"Still valid!\")",
+          "output": "Task: Build full Library Management System with JSON",
+          "narration": "एक बात हमेशा याद रखिए: expiry check करने के लिए कभी भी date को normal string में save करके compare मत कीजिए, वरना नया साल आते ही comparison गलत हो जाएगा! हमेशा time.time() के numbers compare करें। और आज का task: पूरा Library Management System JSON file handling के साथ बनाइए!",
+          "startFrame": 2512,
+          "durationFrames": 775
+        }
+      ]
+    },
+    {
+      "id": "class-04-dec-2026-english",
+      "baseId": "class-04-dec-2026",
+      "lang": "english",
+      "number": 8,
+      "title": "Library Management System & Rental Expiry Logic",
+      "audioFile": "audio/foundation/class-04-dec-2026-english.mp3",
+      "audioDurationSec": 89.09,
+      "durationFrames": 2710,
+      "startFrame": 0,
+      "captions": [
+        {
+          "startMs": 100,
+          "endMs": 1636,
+          "text": "Hello!"
+        },
+        {
+          "startMs": 1586,
+          "endMs": 5870,
+          "text": "Imagine borrowing a book from a library for 7 days."
+        },
+        {
+          "startMs": 5870,
+          "endMs": 13656,
+          "text": "On day 8, the system should automatically know the rental has expired and remove it from your active list!"
+        },
+        {
+          "startMs": 13656,
+          "endMs": 21169,
+          "text": "Today we will design a two-role Library Management System with automatic time-based rental expiry."
+        },
+        {
+          "startMs": 21292,
+          "endMs": 24065,
+          "text": "Look closely at this code."
+        },
+        {
+          "startMs": 24015,
+          "endMs": 34666,
+          "text": "When rent_book issues a book, it saves both rented_at and expires_at as numeric Unix timestamps using time dot time."
+        },
+        {
+          "startMs": 34666,
+          "endMs": 48090,
+          "text": "Later, when the student views their books, filter_active_rentals checks whether expires_at is still greater than the current time, automatically dropping any expired rentals!"
+        },
+        {
+          "startMs": 48196,
+          "endMs": 57688,
+          "text": "Here is a quick test with two rentals: BK-100 expired 10 seconds ago, while BK-101 is still active."
+        },
+        {
+          "startMs": 57638,
+          "endMs": 66622,
+          "text": "When our filter runs, only BK-101 remains, and you can save that clean list straight back to your JSON file."
+        },
+        {
+          "startMs": 66724,
+          "endMs": 77296,
+          "text": "One golden rule: never compare dates stored as formatted strings like day-month-year, because string comparison breaks across months and years!"
+        },
+        {
+          "startMs": 77246,
+          "endMs": 81999,
+          "text": "Always compare numeric timestamps from time dot time."
+        },
+        {
+          "startMs": 81999,
+          "endMs": 89108,
+          "text": "For your task, build the complete Library Management System using OOP and JSON files."
+        }
+      ],
+      "stepsTiming": [
+        {
+          "title": "Library Rental Expiry (Library Card Analogy)",
+          "badge": "Real-Life Analogy",
+          "explanation": "Think of renting a book from a real library: you get a due date stamped on the card (say, 7 days from today).\n\nIf you check your rented books list after 8 days, that book's rental period has expired! In Python, we store exact timestamps using time.time() so the program can automatically remove expired books.",
+          "code": "# 1 day = 86,400 seconds\n# 7 days = 7 * 86400 seconds\nimport time\nnow = time.time()\nseven_days_later = now + (7 * 86400)",
+          "output": "Current timestamp + 7 days stored cleanly as numbers",
+          "narration": "Hello! Imagine borrowing a book from a library for 7 days. On day 8, the system should automatically know the rental has expired and remove it from your active list! Today we will design a two-role Library Management System with automatic time-based rental expiry.",
+          "startFrame": 0,
+          "durationFrames": 636
+        },
+        {
+          "title": "Admin vs Student Roles & Expiry Filter Function",
+          "badge": "Full Code Walkthrough",
+          "explanation": "1. Admin Role: add, update, or remove books, and manage students.\n2. Student Role: register, login, borrow a book, and view active rentals.\n3. filter_active_rentals(rentals) checks each rental's expires_at timestamp against time.time() and keeps only non-expired books.",
+          "code": "import time\n\ndef rent_book(book_id, student_email, days=7):\n    now = time.time()\n    return {\n        \"book_id\": book_id,\n        \"student_email\": student_email,\n        \"rented_at\": now,\n        \"expires_at\": now + (days * 86400),\n    }\n\ndef filter_active_rentals(rentals):\n    now = time.time()\n    return [r for r in rentals if r[\"expires_at\"] > now]\n\nitems = [rent_book(\"BK-101\", \"aarav@mail.com\", 7)]\nprint(\"Active:\", len(filter_active_rentals(items)))",
+          "output": "Active: 1",
+          "narration": "Look closely at this code. When rent_book issues a book, it saves both rented_at and expires_at as numeric Unix timestamps using time dot time. Later, when the student views their books, filter_active_rentals checks whether expires_at is still greater than the current time, automatically dropping any expired rentals!",
+          "startFrame": 636,
+          "durationFrames": 807
+        },
+        {
+          "title": "Verifying Expired vs Active Rentals",
+          "badge": "Testing Expiry",
+          "explanation": "Let's test with one expired book (expires_at in the past: now - 10) and one active book (expires_at in the future: now + 86400).\n\nfilter_active_rentals() returns only the active book, keeping your JSON file clean!",
+          "code": "import time\nnow = time.time()\nrentals = [\n    {\"book_id\": \"BK-100\", \"expires_at\": now - 10},     # expired\n    {\"book_id\": \"BK-101\", \"expires_at\": now + 86400},  # active\n]\nactive = [r for r in rentals if r[\"expires_at\"] > now]\nprint(active)",
+          "output": "[{'book_id': 'BK-101', 'expires_at': ...}]",
+          "narration": "Here is a quick test with two rentals: BK-100 expired 10 seconds ago, while BK-101 is still active. When our filter runs, only BK-101 remains, and you can save that clean list straight back to your JSON file.",
+          "startFrame": 1443,
+          "durationFrames": 556
+        },
+        {
+          "title": "Common Mistake & Library Project Task",
+          "badge": "Mistake & Task",
+          "explanation": "Common Mistake:\nStoring formatted strings like \"04-12-2026\" and comparing them — string comparison fails across months and years!\n\nPractice Task:\nBuild the complete Library Management System (Admin + Student flows + JSON persistence + automatic rental expiry).",
+          "code": "# WRONG: string comparison can fail!\n# \"05-01-2027\" > \"04-12-2026\" -> compares '05' vs '04' only!\n\n# RIGHT: always compare numeric time.time() timestamps\nif rental[\"expires_at\"] > time.time():\n    print(\"Still valid!\")",
+          "output": "Task: Build full Library Management System with JSON",
+          "narration": "One golden rule: never compare dates stored as formatted strings like day-month-year, because string comparison breaks across months and years! Always compare numeric timestamps from time dot time. For your task, build the complete Library Management System using OOP and JSON files.",
+          "startFrame": 1999,
+          "durationFrames": 711
         }
       ]
     }

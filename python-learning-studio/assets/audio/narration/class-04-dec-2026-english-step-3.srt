@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:10,672
+One golden rule: never compare dates stored as formatted strings like day-month-year, because string comparison breaks across months and years!
+
+2
+00:00:10,622 --> 00:00:15,375
+Always compare numeric timestamps from time dot time.
+
+3
+00:00:15,375 --> 00:00:22,484
+For your task, build the complete Library Management System using OOP and JSON files.
+

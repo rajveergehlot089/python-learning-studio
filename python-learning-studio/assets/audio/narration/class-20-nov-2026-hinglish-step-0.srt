@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:02,137
+नमस्ते दोस्तों!
+
+2
+00:00:02,087 --> 00:00:15,309
+जैसे ATM में 3 बार गलत PIN डालने पर card lock हो जाता है, बिल्कुल वैसे ही while-else में 3 attempts खत्म होने पर else block 'Account disabled' print कर देता है।
+
+3
+00:00:15,309 --> 00:00:27,448
+और Nested Loop एक calendar जैसा है: outer loop नई line यानी row संभालता है, और inner loop उस row के सारे stars यानी columns print करता है!
+

@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:11,196
+Half Pyramid में inner loop की limit outer loop के r पर निर्भर करती है, यानी पहली row में 1 star, दूसरी में 2, और चौथी में 4 stars!
+

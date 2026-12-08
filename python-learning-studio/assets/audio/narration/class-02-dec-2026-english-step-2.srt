@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:08,355
+Now imagine putting one thousand lines of code inside a single file — finding bugs would become a nightmare!
+
+2
+00:00:08,305 --> 00:00:16,781
+Just like organizing clothes in separate drawers, Python lets us split code into separate files called Modules.
+
+3
+00:00:16,781 --> 00:00:26,846
+You can import built-in modules like time, or import your own helper function from a subfolder using from data dot operations import greet.
+

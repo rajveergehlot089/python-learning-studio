@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:09,560
+एक बहुत आम गलती जो beginners करते हैं: init के अंदर सिर्फ name = name लिख देना और self लगाना भूल जाना!
+
+2
+00:00:09,510 --> 00:00:15,721
+बिना self के वो variable init खत्म होते ही गायब हो जाता है।
+
+3
+00:00:15,721 --> 00:00:19,471
+तो हमेशा self.name = name लिखिए।
+
+4
+00:00:19,471 --> 00:00:32,396
+और आपका आज का task: अपने ATM mini-project का पूरा folder structure — main.py, classes folder, और data folder में accounts.json — तैयार कीजिए!
+

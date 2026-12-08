@@ -1,0 +1,52 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 2137,
+    "text": "नमस्ते दोस्तों!"
+  },
+  {
+    "startMs": 2087,
+    "endMs": 10811,
+    "text": "जब आपको पता हो कि काम कितनी बार करना है, जैसे 10 सीढ़ियाँ चढ़ना, तो for loop और range() लगाइए।"
+  },
+  {
+    "startMs": 10811,
+    "endMs": 18492,
+    "text": "और जब किसी condition तक रुकना हो, जैसे बारिश बंद होने तक छाता पकड़े रहना, तो while loop!"
+  },
+  {
+    "startMs": 18492,
+    "endMs": 25257,
+    "text": "याद रखिए Python में ++ नहीं होता, हमेशा c += 1 लिखते हैं।"
+  },
+  {
+    "startMs": 25420,
+    "endMs": 29364,
+    "text": "Python का एक कमाल का feature है for-else!"
+  },
+  {
+    "startMs": 29314,
+    "endMs": 35758,
+    "text": "Loop के साथ लगा else तभी चलता है जब पूरा loop बिना break हुए खत्म हो।"
+  },
+  {
+    "startMs": 35758,
+    "endMs": 47884,
+    "text": "Prime number check करने में यह बहुत काम आता है — अगर कोई number किसी से divide हो गया तो break मार दो, वरना else में print कर दो कि यह prime है!"
+  },
+  {
+    "startMs": 48052,
+    "endMs": 60849,
+    "text": "break पूरे loop को वहीं रोक देता है, जबकि continue सिर्फ उस एक step को skip करके अगले number पर चला जाता है — जैसे यहाँ 3 skip हुआ और 6 पर loop रुक गया!"
+  },
+  {
+    "startMs": 60964,
+    "endMs": 72988,
+    "text": "एक खतरनाक गलती से बचिए: while loop में कभी भी c += 1 से पहले continue मत लिखिए, वरना counter बढ़ेगा ही नहीं और infinite loop लग जाएगा!"
+  },
+  {
+    "startMs": 72938,
+    "endMs": 79034,
+    "text": "आज का task: 10 से 30 के बीच सभी prime numbers print कीजिए।"
+  }
+]

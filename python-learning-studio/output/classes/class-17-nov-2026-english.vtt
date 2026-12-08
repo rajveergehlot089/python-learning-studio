@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.636
+Hello!
+
+00:00:01.586 --> 00:00:07.029
+Imagine sharing 20 pizza slices equally among 3 friends.
+
+00:00:07.029 --> 00:00:13.396
+20 double-slash 3 gives 6 whole slices per friend — that is floor division!
+
+00:00:13.396 --> 00:00:18.813
+20 percent 3 gives the 2 leftover slices — that is modulus!
+
+00:00:18.813 --> 00:00:24.464
+And double-star computes powers, like 2 to the power 3 equals 8.
+
+00:00:24.580 --> 00:00:29.241
+Now let's look at comparison and logical operators.
+
+00:00:29.191 --> 00:00:36.405
+In Python, 10 equals string '10' is False because Python checks both value and type.
+
+00:00:36.405 --> 00:00:42.785
+For logic, Python uses plain English words: and, or, and not.
+
+00:00:42.785 --> 00:00:50.428
+And the 'in' operator checks if a character or word exists inside a string — case-sensitively!
+
+00:00:50.548 --> 00:01:02.357
+Here is an important detail: when Python compares two strings with greater-than or less-than, it compares their ASCII codes using ord(), not their length.
+
+00:01:02.307 --> 00:01:11.044
+Lowercase 'a' is 97 and uppercase 'Z' is 90, so 'a' greater than 'Z' is True!
+
+00:01:11.164 --> 00:01:19.471
+Remember: '10' == 10 is never True in Python — convert the string to int first.
+
+00:01:19.421 --> 00:01:28.002
+For your practice task, ask for age and license status and check driving eligibility using the 'and' operator.

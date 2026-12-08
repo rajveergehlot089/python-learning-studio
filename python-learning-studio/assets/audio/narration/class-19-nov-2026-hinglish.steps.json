@@ -1,0 +1,42 @@
+[
+  {
+    "title": "for vs while Loops (Stairs vs Rain Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "• Use a 'for' loop when you know the exact count (climb 10 stairs -> range(1, 11)).\n• Use a 'while' loop when you repeat UNTIL a condition changes (keep umbrella open WHILE it is raining).",
+    "code": "# Counting down from 5 to 1\nfor i in range(5, 0, -1):\n    print(i, end=\" \")\nprint()\n\n# Factorial with while loop (no ++ in Python!)\nfact, c = 1, 1\nwhile c <= 5:\n    fact *= c\n    c += 1\nprint(\"Factorial 5:\", fact)",
+    "output": "5 4 3 2 1 \nFactorial 5: 120",
+    "narration": "नमस्ते दोस्तों! जब आपको पता हो कि काम कितनी बार करना है, जैसे 10 सीढ़ियाँ चढ़ना, तो for loop और range() लगाइए। और जब किसी condition तक रुकना हो, जैसे बारिश बंद होने तक छाता पकड़े रहना, तो while loop! याद रखिए Python में ++ नहीं होता, हमेशा c += 1 लिखते हैं।",
+    "startFrame": 0,
+    "durationFrames": 760
+  },
+  {
+    "title": "Clean Prime Number Check with for...else",
+    "badge": "Full Code Walkthrough",
+    "explanation": "Python lets you attach an 'else:' block to a for or while loop!\n\nThat 'else' runs ONLY if the loop finishes normally WITHOUT hitting 'break'.\nSo if any divisor divides num cleanly, we print 'not prime' and break; otherwise 'else' prints 'is prime'!",
+    "code": "num = 7\nfor d in range(2, num):\n    if num % d == 0:\n        print(num, \"is not prime\")\n        break\nelse:\n    print(num, \"is prime\")",
+    "output": "7 is prime",
+    "narration": "Python का एक कमाल का feature है for-else! Loop के साथ लगा else तभी चलता है जब पूरा loop बिना break हुए खत्म हो। Prime number check करने में यह बहुत काम आता है — अगर कोई number किसी से divide हो गया तो break मार दो, वरना else में print कर दो कि यह prime है!",
+    "startFrame": 760,
+    "durationFrames": 679
+  },
+  {
+    "title": "Stopping Early (break) vs Skipping One Step (continue)",
+    "badge": "break vs continue",
+    "explanation": "• break exits the entire loop immediately.\n• continue skips only the current iteration and jumps to the next step.",
+    "code": "for n in range(1, 7):\n    if n == 3:\n        continue  # skip 3\n    if n == 6:\n        break     # stop at 6\n    print(n, end=\" \")",
+    "output": "1 2 4 5 ",
+    "narration": "break पूरे loop को वहीं रोक देता है, जबकि continue सिर्फ उस एक step को skip करके अगले number पर चला जाता है — जैसे यहाँ 3 skip हुआ और 6 पर loop रुक गया!",
+    "startFrame": 1439,
+    "durationFrames": 387
+  },
+  {
+    "title": "Common Infinite-Loop Trap & Practice Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nPutting 'continue' BEFORE 'c += 1' inside a while loop! The counter never increases and your program freezes forever.\n\nPractice Task:\nWrite a program using while...else to find all prime numbers between 10 and 30.",
+    "code": "# WRONG: c += 1 after continue -> infinite loop!\n# RIGHT: always increment c before continue\nc = 0\nwhile c < 5:\n    c += 1\n    if c == 3:\n        continue\n    print(c, end=\" \")",
+    "output": "1 2 4 5 ",
+    "narration": "एक खतरनाक गलती से बचिए: while loop में कभी भी c += 1 से पहले continue मत लिखिए, वरना counter बढ़ेगा ही नहीं और infinite loop लग जाएगा! आज का task: 10 से 30 के बीच सभी prime numbers print कीजिए।",
+    "startFrame": 1826,
+    "durationFrames": 583
+  }
+]

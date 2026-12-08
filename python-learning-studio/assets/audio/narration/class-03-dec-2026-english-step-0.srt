@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:01,792
+Welcome!
+
+2
+00:00:01,742 --> 00:00:10,089
+Imagine building an ATM app where a user registers, and the moment you close the terminal, all their money disappears!
+
+3
+00:00:10,089 --> 00:00:15,727
+That happens because normal variables live only in temporary memory.
+
+4
+00:00:15,727 --> 00:00:26,169
+A JSON file works like a real bank passbook on your hard drive — every account and balance you save stays there even after you restart Python.
+

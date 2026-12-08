@@ -55,17 +55,21 @@ export function VideoPlayerView({
   const [searchQuery, setSearchQuery] = useState('');
   const [rightTab, setRightTab] = useState<'chapters' | 'transcript'>('chapters');
   const [videoSourceId, setVideoSourceId] = useState<'masterclass' | string>('masterclass');
+  const [classLang, setClassLang] = useState<'hinglish' | 'english'>('hinglish');
 
   const foundationClasses = foundationClassesJson.classes;
   const activeFoundation = foundationClasses.find((c) => c.id === videoSourceId) ?? null;
+  const hasMultiLang = Boolean(
+    activeFoundation && 'steps' in activeFoundation && Array.isArray((activeFoundation as { steps?: unknown[] }).steps) && (activeFoundation as { steps: unknown[] }).steps.length > 0
+  );
 
   const activeVideoSrc = activeFoundation
-    ? `/video/classes/${activeFoundation.id}.mp4`
+    ? `/video/classes/${activeFoundation.id}${hasMultiLang ? `-${classLang}` : ''}.mp4`
     : videoSourceId === 'masterclass-hinglish'
       ? '/video/python-masterclass-hinglish-1080p.mp4'
       : '/video/python-masterclass-1080p.mp4';
   const activeVttSrc = activeFoundation
-    ? `/video/classes/${activeFoundation.id}.vtt`
+    ? `/video/classes/${activeFoundation.id}${hasMultiLang ? `-${classLang}` : ''}.vtt`
     : videoSourceId === 'masterclass-hinglish'
       ? '/video/python-masterclass-hinglish.vtt'
       : '/video/python-masterclass.vtt';
@@ -257,6 +261,34 @@ export function VideoPlayerView({
           </button>
         ))}
       </div>
+
+      {hasMultiLang && (
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Voiceover Language:</span>
+          <button
+            type="button"
+            className={`btn btn-sm ${classLang === 'hinglish' ? 'btn-primary' : ''}`}
+            onClick={() => {
+              setClassLang('hinglish');
+              setVideoError(false);
+              setIsPlaying(false);
+            }}
+          >
+            Hinglish (Teacher)
+          </button>
+          <button
+            type="button"
+            className={`btn btn-sm ${classLang === 'english' ? 'btn-primary' : ''}`}
+            onClick={() => {
+              setClassLang('english');
+              setVideoError(false);
+              setIsPlaying(false);
+            }}
+          >
+            Simple English (Beginner)
+          </button>
+        </div>
+      )}
 
       <div className="video-layout">
         {/* Left: Video Player + Active Scene Details */}

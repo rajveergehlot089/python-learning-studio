@@ -1,0 +1,57 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 2137,
+    "text": "नमस्ते दोस्तों!"
+  },
+  {
+    "startMs": 2087,
+    "endMs": 15322,
+    "text": "सोचिए traffic light देखकर आप कैसे फैसला लेते हैं: अगर (if) हरी बत्ती है तो चलो, वरना अगर (elif) पीली है तो धीमे हो जाओ, और नहीं तो (else) रुक जाओ!"
+  },
+  {
+    "startMs": 15322,
+    "endMs": 22667,
+    "text": "Python में बिल्कुल इसी तरह if, elif, और else से program अपना रास्ता चुनता है।"
+  },
+  {
+    "startMs": 22828,
+    "endMs": 33409,
+    "text": "अब nested if देखिए: पहले हम email check करते हैं, और email सही होने पर ही उसके अंदर जाकर password check करते हैं।"
+  },
+  {
+    "startMs": 33359,
+    "endMs": 42676,
+    "text": "ध्यान रखिए, saved_pass को string '1234' रखिए ताकि input() से match हो सके!"
+  },
+  {
+    "startMs": 42676,
+    "endMs": 48410,
+    "text": "नीचे हमने 'in' और 'not in' से एक URL भी validate किया है।"
+  },
+  {
+    "startMs": 48580,
+    "endMs": 55153,
+    "text": "अगर आप कोई if block अभी खाली छोड़ना चाहते हैं, तो सिर्फ pass लिख दीजिए!"
+  },
+  {
+    "startMs": 55103,
+    "endMs": 60477,
+    "text": "बिना pass के खाली छोड़ने पर Python IndentationError दे देगा।"
+  },
+  {
+    "startMs": 60477,
+    "endMs": 68144,
+    "text": "याद रखिए, pass खाली जगह भरने के लिए है, जबकि continue सिर्फ loops में चलता है।"
+  },
+  {
+    "startMs": 68308,
+    "endMs": 76479,
+    "text": "ध्यान रखिए: 1234 == '1234' हमेशा False होता है!"
+  },
+  {
+    "startMs": 76429,
+    "endMs": 86635,
+    "text": "और आज का task: 5 subjects के marks (0 से 100 validate करते हुए) लेकर percentage और grade calculate कीजिए!"
+  }
+]

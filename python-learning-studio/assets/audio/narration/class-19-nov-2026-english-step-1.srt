@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:04,162
+Python has a super clean feature called for-else!
+
+2
+00:00:04,112 --> 00:00:10,870
+The else block after a loop runs ONLY if the loop finishes normally without hitting break.
+
+3
+00:00:10,870 --> 00:00:21,547
+That makes prime number checking super easy: if any divisor divides evenly, print not prime and break; otherwise, else prints it is prime!
+

@@ -1,0 +1,47 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 1636,
+    "text": "Hello!"
+  },
+  {
+    "startMs": 1586,
+    "endMs": 12458,
+    "text": "Just like an ATM locks your card after 3 wrong PIN tries, while-else prints 'Account disabled' if all 3 attempts finish without breaking."
+  },
+  {
+    "startMs": 12458,
+    "endMs": 21638,
+    "text": "And nested loops work like a calendar: the outer loop moves row by row, while the inner loop prints columns across each row."
+  },
+  {
+    "startMs": 21748,
+    "endMs": 25498,
+    "text": "Now look at the formulas for both patterns."
+  },
+  {
+    "startMs": 25448,
+    "endMs": 33325,
+    "text": "In the centered pyramid, row r prints 4 minus r spaces followed by 2 times r minus 1 stars."
+  },
+  {
+    "startMs": 33325,
+    "endMs": 45421,
+    "text": "In the hollow square, we print a star only on the first or last row or column, and a space everywhere inside, using end=' ' to stay on the same line."
+  },
+  {
+    "startMs": 45532,
+    "endMs": 57784,
+    "text": "In a half pyramid, the inner loop depends directly on the outer row r, running from 1 up to r + 1 so row 1 gets 1 star, row 2 gets 2, and so on."
+  },
+  {
+    "startMs": 57844,
+    "endMs": 66060,
+    "text": "Never forget the bare print() after the inner column loop, or your entire pattern will collapse onto a single line!"
+  },
+  {
+    "startMs": 66010,
+    "endMs": 73497,
+    "text": "For your practice task, print an inverted pyramid using range(4, 0, -1)."
+  }
+]

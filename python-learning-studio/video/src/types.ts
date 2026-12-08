@@ -4,6 +4,17 @@ export interface CaptionItem {
   text: string;
 }
 
+export interface StepTiming {
+  title: string;
+  badge: string;
+  explanation: string;
+  code: string;
+  output: string;
+  narration: string;
+  startFrame: number;
+  durationFrames: number;
+}
+
 export interface SceneTiming {
   id: string;
   number: number;
@@ -15,6 +26,9 @@ export interface SceneTiming {
   startSec: number;
   startFrame: number;
   captions: CaptionItem[];
+  lang?: "hinglish" | "english";
+  baseId?: string;
+  stepsTiming?: StepTiming[];
 }
 
 export interface TimingManifest {

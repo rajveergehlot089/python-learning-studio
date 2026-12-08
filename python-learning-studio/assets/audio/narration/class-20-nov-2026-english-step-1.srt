@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:03,850
+Now look at the formulas for both patterns.
+
+2
+00:00:03,800 --> 00:00:11,677
+In the centered pyramid, row r prints 4 minus r spaces followed by 2 times r minus 1 stars.
+
+3
+00:00:11,677 --> 00:00:23,773
+In the hollow square, we print a star only on the first or last row or column, and a space everywhere inside, using end=' ' to stay on the same line.
+

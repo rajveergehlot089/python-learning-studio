@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:08,706
+Here is a classic beginner mistake to avoid: writing name equals name inside init without self dot.
+
+2
+00:00:08,656 --> 00:00:14,802
+Without self dot, that variable vanishes the moment init finishes!
+
+3
+00:00:14,802 --> 00:00:18,630
+Always write self dot name equals name.
+
+4
+00:00:18,630 --> 00:00:29,568
+For your practice task, create the ATM project folder structure with main dot py, a classes folder, and data slash accounts dot json.
+

@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:13,606
+ध्यान रखिए: अगर आपने self.user.balance तो बदल दिया लेकिन save_changes() call करना भूल गए, तो अगली बार login करने पर पुराना balance ही दिखेगा!
+
+2
+00:00:13,556 --> 00:00:26,082
+अब आपका task: deposit, change_pin, और check_balance methods पूरा कीजिए और हर लेन-देन को data/transactions.json में save कीजिए!
+

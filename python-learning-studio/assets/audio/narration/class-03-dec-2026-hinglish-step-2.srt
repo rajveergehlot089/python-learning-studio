@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:06,905
+Login सफल होते ही हम active user को self.user में store कर लेते हैं।
+
+2
+00:00:06,855 --> 00:00:17,667
+अब withdraw method में दो ज़रूरी checks लगाते हैं: पहला, amount zero से बड़ा होना चाहिए; दूसरा, amount balance से ज़्यादा नहीं होना चाहिए!
+
+3
+00:00:17,667 --> 00:00:30,953
+दोनों checks pass होने पर self.user.balance से पैसे घटाते हैं और save_changes() को बुलाकर नया balance तुरंत JSON file में save कर देते हैं।
+

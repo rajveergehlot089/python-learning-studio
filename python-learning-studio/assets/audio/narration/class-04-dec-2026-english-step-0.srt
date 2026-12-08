@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:01,636
+Hello!
+
+2
+00:00:01,586 --> 00:00:05,870
+Imagine borrowing a book from a library for 7 days.
+
+3
+00:00:05,870 --> 00:00:13,656
+On day 8, the system should automatically know the rental has expired and remove it from your active list!
+
+4
+00:00:13,656 --> 00:00:21,169
+Today we will design a two-role Library Management System with automatic time-based rental expiry.
+

@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:09,540
+Python gives you neat shortcuts with strings: plus joins two strings together, and multiplying a string by an integer repeats it!
+
+2
+00:00:09,490 --> 00:00:18,109
+For example, 'hi' times 3 prints 'hihihi', and triple quotes let you write multi-line text cleanly.
+

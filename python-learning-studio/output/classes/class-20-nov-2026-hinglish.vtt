@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:02.137
+नमस्ते दोस्तों!
+
+00:00:02.087 --> 00:00:15.309
+जैसे ATM में 3 बार गलत PIN डालने पर card lock हो जाता है, बिल्कुल वैसे ही while-else में 3 attempts खत्म होने पर else block 'Account disabled' print कर देता है।
+
+00:00:15.309 --> 00:00:27.448
+और Nested Loop एक calendar जैसा है: outer loop नई line यानी row संभालता है, और inner loop उस row के सारे stars यानी columns print करता है!
+
+00:00:27.604 --> 00:00:31.291
+अब दोनों patterns का formula देखिए।
+
+00:00:31.241 --> 00:00:38.599
+Pyramid में हर row में (4 - r) spaces और (2 * r - 1) stars print होते हैं।
+
+00:00:38.599 --> 00:00:48.792
+वहीं Hollow Square में हम सिर्फ पहली या आखिरी row और पहले या आखिरी column पर star print करते हैं, और बीच में खाली जगह!
+
+00:00:48.792 --> 00:00:54.462
+Inner loop में end=' ' लगाने से stars एक ही line में रहते हैं।
+
+00:00:54.628 --> 00:01:05.724
+Half Pyramid में inner loop की limit outer loop के r पर निर्भर करती है, यानी पहली row में 1 star, दूसरी में 2, और चौथी में 4 stars!
+
+00:01:05.836 --> 00:01:15.992
+सबसे common गलती: inner loop के बाद खाली print() लिखना भूल जाना, जिससे सारा pattern एक ही line में चिपक जाता है!
+
+00:01:15.942 --> 00:01:23.300
+और आज का task: range(4, 0, -1) से एक उल्टा pyramid print कीजिए!

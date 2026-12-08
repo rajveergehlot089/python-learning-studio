@@ -1,0 +1,67 @@
+[
+  {
+    "startMs": 100,
+    "endMs": 2137,
+    "text": "नमस्ते दोस्तों!"
+  },
+  {
+    "startMs": 2087,
+    "endMs": 6649,
+    "text": "Python की पहली class में आपका स्वागत है।"
+  },
+  {
+    "startMs": 6649,
+    "endMs": 19368,
+    "text": "सोचिए रसोई के अलग-अलग डिब्बों की तरह: एक में संख्या (int या float), एक में नाम या text (string), और एक में हाँ या ना (True/False) रखा जाता है!"
+  },
+  {
+    "startMs": 19368,
+    "endMs": 31507,
+    "text": "और JavaScript के curly braces की जगह Python में सिर्फ indentation यानी आगे की खाली जगह से पता चलता है कि कौन सी line किस block के अंदर है।"
+  },
+  {
+    "startMs": 31660,
+    "endMs": 35308,
+    "text": "अब यह पूरा calculator code देखिए।"
+  },
+  {
+    "startMs": 35258,
+    "endMs": 43145,
+    "text": "याद रखिए: input() function हमेशा string वापस देता है, चाहे user 12 ही क्यों न टाइप करे!"
+  },
+  {
+    "startMs": 43145,
+    "endMs": 50477,
+    "text": "इसलिए जोड़ने से पहले हम int(input()) लिखकर उसे number में बदलते हैं।"
+  },
+  {
+    "startMs": 50477,
+    "endMs": 57088,
+    "text": "साथ ही bool(0) और खाली string False होते हैं, जबकि बाकी सब True!"
+  },
+  {
+    "startMs": 57244,
+    "endMs": 69526,
+    "text": "Python में strings के साथ दो मज़ेदार काम होते हैं: plus से दो strings जुड़ जाती हैं, और star यानी multiply से वही string बार-बार repeat हो जाती है!"
+  },
+  {
+    "startMs": 69476,
+    "endMs": 73999,
+    "text": "जैसे 'hi' * 3 लिखने पर 'hihihi' print होता है।"
+  },
+  {
+    "startMs": 74164,
+    "endMs": 84758,
+    "text": "JavaScript की आदत की वजह से अक्सर beginners '24' + 6 लिख देते हैं, जिससे Python में तुरंत TypeError आ जाता है!"
+  },
+  {
+    "startMs": 84708,
+    "endMs": 90133,
+    "text": "हमेशा int() या str() से type बराबर कीजिए।"
+  },
+  {
+    "startMs": 90133,
+    "endMs": 98406,
+    "text": "और आज का task: user का नाम और दो subjects के marks लेकर उनका total और average print कीजिए!"
+  }
+]

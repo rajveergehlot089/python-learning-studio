@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.636
+Hello!
+
+00:00:01.586 --> 00:00:06.208
+Let's understand today's topic in the simplest possible way.
+
+00:00:06.208 --> 00:00:09.229
+Imagine you buy a brand-new car.
+
+00:00:09.229 --> 00:00:18.969
+The moment you turn the key, the dashboard lights and speedometer turn on automatically — you don't press a separate button for each part!
+
+00:00:18.969 --> 00:00:26.143
+In Python, double-underscore init, called a constructor, works the exact same way.
+
+00:00:26.143 --> 00:00:34.724
+The moment you create a new object from a class, Python automatically runs init to set up its starting values!
+
+00:00:34.828 --> 00:00:38.864
+Now let's read the complete code line by line.
+
+00:00:38.814 --> 00:00:45.142
+Inside class Student, we define init with self, name, and course.
+
+00:00:45.142 --> 00:00:52.955
+Remember, self is always at position zero — Python passes the object itself automatically.
+
+00:00:52.955 --> 00:01:00.884
+When we write s1 equals Student Aarav and Python, self dot name stores Aarav inside s1.
+
+00:01:00.884 --> 00:01:08.007
+When we create s2 with Mohit and Node.js, s2 gets its own separate memory.
+
+00:01:08.007 --> 00:01:14.387
+So s1 dot introduce prints Aarav, and s2 dot introduce prints Mohit!
+
+00:01:14.500 --> 00:01:22.755
+Now imagine putting one thousand lines of code inside a single file — finding bugs would become a nightmare!
+
+00:01:22.705 --> 00:01:31.181
+Just like organizing clothes in separate drawers, Python lets us split code into separate files called Modules.
+
+00:01:31.181 --> 00:01:41.246
+You can import built-in modules like time, or import your own helper function from a subfolder using from data dot operations import greet.
+
+00:01:41.356 --> 00:01:49.962
+Here is a classic beginner mistake to avoid: writing name equals name inside init without self dot.
+
+00:01:49.912 --> 00:01:56.058
+Without self dot, that variable vanishes the moment init finishes!
+
+00:01:56.058 --> 00:01:59.886
+Always write self dot name equals name.
+
+00:01:59.886 --> 00:02:10.824
+For your practice task, create the ATM project folder structure with main dot py, a classes folder, and data slash accounts dot json.

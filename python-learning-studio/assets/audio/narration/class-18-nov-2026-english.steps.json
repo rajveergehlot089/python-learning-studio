@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Decision Making (Traffic Light Analogy)",
+    "badge": "Real-Life Analogy",
+    "explanation": "Every day you make decisions: IF light is green -> go; ELIF light is yellow -> slow down; ELSE -> stop!\n\nIn Python, we write if, elif (short for else-if), and else, ending each condition line with a colon (:) and indenting the code underneath.",
+    "code": "light = \"yellow\"\nif light == \"green\":\n    print(\"Go\")\nelif light == \"yellow\":\n    print(\"Slow down\")\nelse:\n    print(\"Stop\")",
+    "output": "Slow down",
+    "narration": "Hello! Think of how you react at a traffic light: IF it is green, go; ELIF it is yellow, slow down; ELSE, stop! Python uses if, elif, and else with a colon and indentation to let your program make decisions just like that.",
+    "startFrame": 0,
+    "durationFrames": 572
+  },
+  {
+    "title": "Nested Login Check & URL Validation",
+    "badge": "Full Code Walkthrough",
+    "explanation": "1. Nested if: check email first; ONLY if email matches, check password inside.\n2. Keep stored password as a string \"1234\" so it matches input()!\n3. Combine 'in' and 'not in' to validate a website URL cleanly.",
+    "code": "saved_email, saved_pass = \"user@mail.com\", \"1234\"\nemail, pwd = \"user@mail.com\", \"1234\"\n\nif email == saved_email:\n    if pwd == saved_pass:\n        print(\"Login successful!\")\n    else:\n        print(\"Wrong password\")\nelse:\n    print(\"Email not found\")\n\nurl = \"https://wscubetech.com\"\nprint(\"Valid URL:\", \"http\" in url and \".com\" in url and \" \" not in url)",
+    "output": "Login successful!\nValid URL: True",
+    "narration": "Now look at nested if statements: first we check the email, and only if the email matches do we check the password inside. Make sure saved_pass is a string '1234' so it matches input()! Below that, we combine 'in' and 'not in' to validate a URL.",
+    "startFrame": 572,
+    "durationFrames": 652
+  },
+  {
+    "title": "Leaving an Empty Block with pass",
+    "badge": "The pass Keyword",
+    "explanation": "Sometimes you write an 'if' condition now and plan to fill in the code later.\n\nLeaving an indented block completely empty causes an IndentationError — so write 'pass' as a safe placeholder! (Never use 'continue' outside loops.)",
+    "code": "score = 95\nif score >= 90:\n    pass  # TODO: award scholarship badge later\nprint(\"Checked score!\")",
+    "output": "Checked score!",
+    "narration": "If you want to leave an if-block empty while planning your code, write the pass keyword as a placeholder! Leaving it blank raises an IndentationError. Never confuse pass with continue — continue only works inside loops.",
+    "startFrame": 1224,
+    "durationFrames": 513
+  },
+  {
+    "title": "Common Mistake & Grade Calculator Task",
+    "badge": "Mistake & Task",
+    "explanation": "Common Mistake:\nComparing stored integer 1234 with input() string \"1234\" — Python says False!\n\nPractice Task:\nBuild a 5-subject marks percentage & grade calculator (validating each mark is between 0 and 100).",
+    "code": "# WRONG: 1234 == \"1234\" -> False!\n# RIGHT: compare strings or convert input with int()\nprint(\"1234\" == \"1234\")",
+    "output": "True",
+    "narration": "Remember: integer 1234 equals string '1234' is always False! For your practice task, build a 5-subject marks percentage and grade calculator that validates marks between 0 and 100.",
+    "startFrame": 1737,
+    "durationFrames": 552
+  }
+]

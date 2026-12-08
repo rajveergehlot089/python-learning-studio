@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:04,761
+Now let's look at comparison and logical operators.
+
+2
+00:00:04,711 --> 00:00:11,925
+In Python, 10 equals string '10' is False because Python checks both value and type.
+
+3
+00:00:11,925 --> 00:00:18,305
+For logic, Python uses plain English words: and, or, and not.
+
+4
+00:00:18,305 --> 00:00:25,948
+And the 'in' operator checks if a character or word exists inside a string — case-sensitively!
+
