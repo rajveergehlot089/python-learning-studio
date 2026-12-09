@@ -47,7 +47,7 @@ export function VideoPlayerView({
   const [playbackRate, setPlaybackRate] = useState(1);
   const [volume, setVolume] = useState(1);
   const [isMuted, setIsMuted] = useState(false);
-  const [captionsEnabled, setCaptionsEnabled] = useState(true);
+  const [captionsEnabled, setCaptionsEnabled] = useState(false);
   const [videoError, setVideoError] = useState(false);
   const [activeSceneIdx, setActiveSceneIdx] = useState(
     Math.min(Math.max(0, savedSceneIndex || 0), scenesData.scenes.length - 1),
@@ -100,7 +100,7 @@ export function VideoPlayerView({
     const video = videoRef.current;
     if (!video || !video.textTracks || video.textTracks.length === 0) return;
     video.textTracks[0].mode = captionsEnabled ? 'showing' : 'hidden';
-  }, [captionsEnabled]);
+  }, [captionsEnabled, activeVideoSrc]);
 
   const handleLoadedMetadata = () => {
     const video = videoRef.current;
@@ -348,7 +348,6 @@ export function VideoPlayerView({
                   src={activeVttSrc}
                   srcLang="en"
                   label="English"
-                  default
                 />
               </video>
             )}
@@ -485,7 +484,7 @@ export function VideoPlayerView({
             <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 10, marginBottom: 12 }}>
               <div>
                 <span className="badge badge-accent" style={{ marginRight: 8 }}>
-                  {activeFoundation ? `Class Video ${activeFoundation.number} / 5` : `Scene ${activeScene.number} / ${scenes.length}`}
+                  {activeFoundation ? `Class Video ${activeFoundation.number} / ${foundationClasses.length}` : `Scene ${activeScene.number} / ${scenes.length}`}
                 </span>
                 <span className="badge">{displayItem.classRef}</span>
               </div>

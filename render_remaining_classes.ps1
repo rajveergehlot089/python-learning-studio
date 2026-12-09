@@ -17,9 +17,14 @@ foreach ($scene in $lmsManifest.scenes) {
     if ($scene.number -ge 16) {
         $cid = $scene.id
         $outMp4 = "..\output\lms-classes\$cid.mp4"
-        Write-Host "Rendering $cid.mp4..." -ForegroundColor Yellow
-        npx remotion render src/index.ts $cid $outMp4 --codec h264 --audio-codec aac
-        Copy-Item -Force $outMp4 "..\web\public\video\lms-classes\$cid.mp4"
+        $webMp4 = "..\web\public\video\lms-classes\$cid.mp4"
+        if (-not (Test-Path $webMp4)) {
+            Write-Host "Rendering $cid.mp4..." -ForegroundColor Yellow
+            npx remotion render src/index.ts $cid $outMp4 --codec h264 --audio-codec aac
+            Copy-Item -Force $outMp4 $webMp4
+        } else {
+            Write-Host "Skipping $cid.mp4 (already rendered)." -ForegroundColor DarkGray
+        }
     }
 }
 Pop-Location
@@ -37,9 +42,14 @@ foreach ($cls in $pyManifest.classes) {
     if ($cls.number -ge 1) {
         $cid = $cls.id
         $outMp4 = "..\output\classes\$cid.mp4"
-        Write-Host "Rendering $cid.mp4..." -ForegroundColor Yellow
-        npx remotion render src/index.ts $cid $outMp4 --codec h264 --audio-codec aac
-        Copy-Item -Force $outMp4 "..\web\public\video\classes\$cid.mp4"
+        $webMp4 = "..\web\public\video\classes\$cid.mp4"
+        if (-not (Test-Path $webMp4)) {
+            Write-Host "Rendering $cid.mp4..." -ForegroundColor Yellow
+            npx remotion render src/index.ts $cid $outMp4 --codec h264 --audio-codec aac
+            Copy-Item -Force $outMp4 $webMp4
+        } else {
+            Write-Host "Skipping $cid.mp4 (already rendered)." -ForegroundColor DarkGray
+        }
     }
 }
 Pop-Location
