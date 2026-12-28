@@ -60,6 +60,21 @@ def ensure_dirs() -> None:
         d.mkdir(parents=True, exist_ok=True)
 
 
+def clean_for_tts(text: str) -> str:
+    """Normalize tech acronyms, dunder methods, and operators for natural Edge TTS speech."""
+    text = text.replace("**", "").replace("`", "")
+    text = re.sub(r"__init__", "double underscore init", text)
+    text = re.sub(r"\.json\b", " dot jay-son", text, flags=re.IGNORECASE)
+    text = re.sub(r"\bJSON\b", "jay-son", text)
+    text = re.sub(r"\bjson\b", "jay-son", text)
+    text = re.sub(r"\bOOP\b", "O-O-P", text)
+    text = re.sub(r"\bAPI\b", "A-P-I", text)
+    text = re.sub(r"\bself\.([A-Za-z_][A-Za-z0-9_]*)\b", r"self dot \1", text)
+    text = re.sub(r"\s=\s", " equals ", text)
+    text = re.sub(r"\s\*\s", " times ", text)
+    return text
+
+
 async def synthesize_scene(
     scene_id: str,
     text: str,
@@ -68,6 +83,7 @@ async def synthesize_scene(
     max_attempts: int = 3,
 ) -> None:
     """Synthesize a single scene's narration MP3 and SRT via edge-tts."""
+    text = clean_for_tts(text)
     last_err: Exception | None = None
     for attempt in range(1, max_attempts + 1):
         try:

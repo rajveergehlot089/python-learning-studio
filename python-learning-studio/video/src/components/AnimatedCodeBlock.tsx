@@ -154,7 +154,10 @@ export const AnimatedCodeBlock: React.FC<AnimatedCodeBlockProps> = ({
   );
   const activeLine = Math.round(activeLineFloat);
 
-  const fontSize = lines.length > 9 ? 21 : lines.length > 7 ? 23 : 25;
+  const maxLineLen = Math.max(...lines.map((l) => l.length), 0);
+  const byLines = lines.length > 9 ? 21 : lines.length > 7 ? 23 : 25;
+  const byWidth = maxLineLen > 64 ? 17 : maxLineLen > 54 ? 19 : maxLineLen > 46 ? 21 : 25;
+  const fontSize = Math.min(byLines, byWidth);
 
   return (
     <div

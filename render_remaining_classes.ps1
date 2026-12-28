@@ -6,6 +6,7 @@ $PythonRoot = "D:\New Drive E\wscube\python-learning-studio"
 
 Write-Host "=== 1. Generating Multi-Language Hinglish + Simple English Audio & Manifests (Backend) ===" -ForegroundColor Cyan
 & $PyExe "$BackendRoot\scripts\audio\generate_lms_assets.py"
+if ($LASTEXITCODE -ne 0) { throw "Backend audio generation failed with exit code $LASTEXITCODE" }
 
 Write-Host "=== 2. Rendering All Backend LMS Classes 1-50 (Hinglish + Simple English 1080p MP4) ===" -ForegroundColor Cyan
 New-Item -ItemType Directory -Force -Path "$BackendRoot\output\lms-classes" | Out-Null
@@ -31,6 +32,7 @@ Pop-Location
 
 Write-Host "=== 3. Generating Multi-Language Hinglish + Simple English Audio & Manifests (Python) ===" -ForegroundColor Cyan
 & $PyExe "$PythonRoot\scripts\audio\generate_foundation_assets.py"
+if ($LASTEXITCODE -ne 0) { throw "Python audio generation failed with exit code $LASTEXITCODE" }
 
 Write-Host "=== 4. Rendering Python Classes 2-4 Dec (1080p MP4) ===" -ForegroundColor Cyan
 New-Item -ItemType Directory -Force -Path "$PythonRoot\output\classes" | Out-Null

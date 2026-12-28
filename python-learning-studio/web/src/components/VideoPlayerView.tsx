@@ -210,7 +210,7 @@ export function VideoPlayerView({
       <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 12 }}>
         <div>
           <span className="badge badge-accent" style={{ marginBottom: 6 }}>
-            15-Scene Masterclass Video
+            {scenes.length}-Scene Masterclass Video
           </span>
           <h1 className="section-title" style={{ margin: 0, fontSize: '1.5rem' }}>
             {scenesData.courseTitle}
