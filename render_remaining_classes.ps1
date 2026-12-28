@@ -7,7 +7,7 @@ $PythonRoot = "D:\New Drive E\wscube\python-learning-studio"
 Write-Host "=== 1. Generating Multi-Language Hinglish + Simple English Audio & Manifests (Backend) ===" -ForegroundColor Cyan
 & $PyExe "$BackendRoot\scripts\audio\generate_lms_assets.py"
 
-Write-Host "=== 2. Rendering All Backend LMS Classes 1-46 (Hinglish + Simple English 1080p MP4) ===" -ForegroundColor Cyan
+Write-Host "=== 2. Rendering All Backend LMS Classes 1-50 (Hinglish + Simple English 1080p MP4) ===" -ForegroundColor Cyan
 New-Item -ItemType Directory -Force -Path "$BackendRoot\output\lms-classes" | Out-Null
 New-Item -ItemType Directory -Force -Path "$BackendRoot\web\public\video\lms-classes" | Out-Null
 
@@ -69,7 +69,7 @@ Pop-Location
 Write-Host "=== 7. Pushing Both Repositories to GitHub ===" -ForegroundColor Cyan
 Push-Location $BackendRoot
 git add -A
-git commit -m "Add LMS Backend Classes 1-46 notes and Hinglish + English videos"
+git commit -m "Add LMS Backend Classes 1-50 notes and Hinglish + English videos"
 git push
 Pop-Location
 
